@@ -1,0 +1,20 @@
+{
+  "updated": "2026-12-18T00:00:00.000Z",
+  "links": [
+    { "title": "Gmail", "url": "https://mail.google.com" },
+    { "title": "Календарь", "url": "https://calendar.google.com" },
+    { "title": "Claude", "url": "https://claude.ai" },
+    { "title": "GitHub", "url": "https://github.com/ozakharov1979-maker" },
+    { "title": "Mercado Pago Devs", "url": "https://www.mercadopago.com.ar/developers" }
+  ],
+  "tasks": {
+    "inbox": [],
+    "reading": [],
+    "later": []
+  },
+  "goals": {
+    "year": [],
+    "quarter": [],
+    "month": []
+  }
+}

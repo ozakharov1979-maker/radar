@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar — Олег Захаров</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%232f6f6a'/><circle cx='50' cy='50' r='26' fill='none' stroke='%23f6f4ef' stroke-width='6'/><circle cx='50' cy='50' r='7' fill='%23f6f4ef'/></svg>">
+<style>
+  :root{
+    --bg:#f6f4ef; --card:#ffffff; --ink:#23262b; --muted:#7a7f87; --line:#e7e3da;
+    --accent:#2f6f6a; --accent-soft:#e4efed; --warm:#b5733a; --warm-soft:#f6ebe0;
+    --up:#2f7a4f; --down:#b2473e; --radius:14px;
+    --font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:15px;line-height:1.45;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  .wrap{max-width:1240px;margin:0 auto;padding:28px 22px 40px}
+  header{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+  .hello h1{font-size:28px;font-weight:650;margin:0 0 4px;letter-spacing:-.01em}
+  .hello .sub{color:var(--muted);font-size:14px}
+  .clock{text-align:right}
+  .clock .t{font-size:40px;font-weight:300;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1}
+  .clock .z{color:var(--muted);font-size:12px;margin-top:6px}
+  .links{display:flex;gap:8px;flex-wrap:wrap;margin:-6px 0 20px}
+  .links a{font-size:13px;text-decoration:none;background:var(--card);border:1px solid var(--line);padding:5px 11px;border-radius:999px;color:var(--ink)}
+  .links a:hover{border-color:var(--accent);color:var(--accent)}
+  .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 18px 16px;min-width:0}
+  .c4{grid-column:span 4}.c5{grid-column:span 5}.c6{grid-column:span 6}.c7{grid-column:span 7}.c8{grid-column:span 8}.c12{grid-column:span 12}
+  @media (max-width:980px){.c4,.c5,.c6,.c7,.c8{grid-column:span 12}}
+  .card h2{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600;margin:0 0 12px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+  .card h2 .meta{text-transform:none;letter-spacing:0;font-weight:400;font-size:12px}
+  .muted{color:var(--muted)}
+  .small{font-size:12.5px}
+  .empty{color:var(--muted);font-size:13.5px;padding:6px 0}
+
+  /* weather */
+  .wx-now{display:flex;align-items:center;gap:14px}
+  .wx-icon{font-size:44px;line-height:1}
+  .wx-temp{font-size:38px;font-weight:300;line-height:1}
+  .wx-desc{font-size:14px}
+  .wx-stats{display:flex;gap:14px;margin:12px 0 14px;font-size:13px;color:var(--muted);flex-wrap:wrap}
+  .wx-stats b{color:var(--ink);font-weight:550}
+  .wx-days{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+  .wx-day{background:var(--bg);border-radius:10px;padding:8px 10px;font-size:13px}
+  .wx-day .d{color:var(--muted);font-size:12px}
+  .wx-day .r{font-variant-numeric:tabular-nums}
+
+  /* rates */
+  .rate{display:flex;justify-content:space-between;align-items:baseline;padding:9px 0;border-bottom:1px dashed var(--line)}
+  .rate:last-child{border-bottom:0}
+  .rate .pair{font-weight:550}
+  .rate .pair span{display:block;font-weight:400;color:var(--muted);font-size:12px}
+  .rate .val{font-size:20px;font-variant-numeric:tabular-nums;text-align:right}
+  .rate .val span{display:block;font-size:12px;color:var(--muted)}
+  .up{color:var(--up)!important}.down{color:var(--down)!important}
+
+  /* focus */
+  .focus-input{width:100%;border:0;border-bottom:2px solid var(--accent-soft);font:inherit;font-size:18px;font-weight:550;padding:4px 0 8px;background:transparent;color:var(--ink);outline:none}
+  .focus-input:focus{border-bottom-color:var(--accent)}
+  textarea.notes{width:100%;min-height:118px;margin-top:12px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;font-size:14px;resize:vertical;background:#fcfbf8;color:var(--ink);outline:none}
+  textarea.notes:focus{border-color:var(--accent)}
+
+  /* tasks */
+  .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+  @media (max-width:640px){.cols{grid-template-columns:1fr}}
+  .col h3{font-size:13px;font-weight:600;margin:0 0 6px;display:flex;justify-content:space-between}
+  .col h3 .n{color:var(--muted);font-weight:400}
+  ul.items{list-style:none;margin:0;padding:0}
+  ul.items li{display:flex;gap:8px;align-items:flex-start;padding:6px 0;border-bottom:1px solid #f1eee7;font-size:14px}
+  ul.items li .txt{flex:1;word-break:break-word}
+  ul.items li .due{font-size:12px;color:var(--muted);white-space:nowrap}
+  ul.items li .due.late{color:var(--down)}
+  ul.items li.done .txt{text-decoration:line-through;color:var(--muted)}
+  ul.items input[type=checkbox]{margin-top:3px;accent-color:var(--accent)}
+  .x{border:0;background:none;color:#c3bfb6;cursor:pointer;font-size:15px;padding:0 2px;line-height:1}
+  .x:hover{color:var(--down)}
+  .add{display:flex;gap:6px;margin-top:8px}
+  .add input{flex:1;min-width:0;border:1px solid var(--line);border-radius:8px;padding:6px 9px;font:inherit;font-size:13.5px;background:#fcfbf8;outline:none}
+  .add input[type=date]{flex:0 0 132px;width:132px}
+  .add input:focus{border-color:var(--accent)}
+  .btn{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:6px 11px;font:inherit;font-size:13px;cursor:pointer;color:var(--ink)}
+  .btn:hover{border-color:var(--accent);color:var(--accent)}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  .btn.primary:hover{opacity:.92;color:#fff}
+  .sync{display:none;margin-top:14px;padding:10px 12px;border-radius:10px;background:var(--warm-soft);font-size:13px;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  .sync.show{display:flex}
+
+  /* year progress */
+  .bar{height:6px;background:var(--bg);border-radius:99px;overflow:hidden;margin-top:6px}
+  .bar i{display:block;height:100%;background:var(--accent);border-radius:99px}
+
+  /* agent feeds */
+  .feed-item{padding:8px 0;border-bottom:1px solid #f1eee7}
+  .feed-item:last-child{border-bottom:0}
+  .feed-item .h{font-weight:550;font-size:14px}
+  .feed-item .b{font-size:13.5px;color:#4a4f57;margin-top:2px}
+  @media (max-width:640px){.clock{text-align:left}}
+  .pill{white-space:nowrap;display:inline-block;font-size:11px;padding:2px 8px;border-radius:99px;background:var(--accent-soft);color:var(--accent);font-weight:600;letter-spacing:.02em}
+  .pill.off{background:var(--warm-soft);color:var(--warm)}
+
+  /* news */
+  .tabs{display:flex;gap:6px;flex-wrap:wrap}
+  .tab{border:1px solid var(--line);background:transparent;border-radius:999px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer;color:var(--muted)}
+  .tab.on{background:var(--ink);border-color:var(--ink);color:#fff}
+  .news{columns:2;column-gap:28px;margin-top:12px}
+  @media (max-width:760px){.news{columns:1}}
+  .news a{display:block;break-inside:avoid;text-decoration:none;padding:8px 0;border-bottom:1px solid #f1eee7}
+  .news a:hover .nt{color:var(--accent)}
+  .news .nt{font-size:14px}
+  .news .ns{font-size:12px;color:var(--muted);margin-top:2px}
+  footer{margin-top:26px;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="hello">
+      <h1 id="greet">Доброе утро, Олег</h1>
+      <div class="sub" id="today">—</div>
+    </div>
+    <div class="clock">
+      <div class="t" id="clock">--:--</div>
+      <div class="z">Буэнос-Айрес · UTC−3</div>
+    </div>
+  </header>
+
+  <nav class="links" id="links"></nav>
+
+  <main class="grid">
+
+    <!-- Фокус дня -->
+    <section class="card c4">
+      <h2>Фокус дня <span class="meta" id="focusSaved"></span></h2>
+      <input class="focus-input" id="focus" placeholder="Главное на сегодня…" autocomplete="off">
+      <textarea class="notes" id="notes" placeholder="Заметки дня: мысли, договорённости, что не забыть…"></textarea>
+      <div class="small muted" style="margin-top:6px">Хранится только в этом браузере, по дню.</div>
+    </section>
+
+    <!-- Погода -->
+    <section class="card c4">
+      <h2>Погода <span class="meta" id="wxUpd"></span></h2>
+      <div class="wx-now">
+        <div class="wx-icon" id="wxIcon">·</div>
+        <div>
+          <div class="wx-temp" id="wxTemp">--°</div>
+          <div class="wx-desc muted" id="wxDesc">загрузка…</div>
+        </div>
+      </div>
+      <div class="wx-stats">
+        <div>Ощущ. <b id="wxFeel">--</b></div>
+        <div>Влажн. <b id="wxHum">--</b></div>
+        <div>Ветер <b id="wxWind">--</b></div>
+      </div>
+      <div class="wx-days" id="wxDays"></div>
+    </section>
+
+    <!-- Курсы -->
+    <section class="card c4">
+      <h2>Курсы <span class="meta" id="fxUpd"></span></h2>
+      <div id="rates">
+        <div class="rate"><div class="pair">USD / ARS<span>официальный, BCRA</span></div><div class="val" id="ars">—</div></div>
+        <div class="rate"><div class="pair">USD / UZS<span>сум</span></div><div class="val" id="uzs">—</div></div>
+        <div class="rate"><div class="pair">USD / BYN<span>бел. рубль</span></div><div class="val" id="byn">—</div></div>
+      </div>
+    </section>
+
+    <!-- Задачи -->
+    <section class="card c7">
+      <h2>Задачи <span class="meta" id="dataSrc"></span></h2>
+      <div class="cols" id="tasks"></div>
+      <div class="sync" id="sync">
+        <span>Есть правки, которых нет в репозитории. Скачай <b>data.json</b> и закоммить его.</span>
+        <span style="display:flex;gap:6px">
+          <button class="btn" id="resetLocal" title="Отбросить локальные правки и взять версию из репозитория">Отменить</button>
+          <button class="btn primary" id="exportData">Скачать data.json</button>
+        </span>
+      </div>
+    </section>
+
+    <!-- Цели -->
+    <section class="card c5">
+      <h2>Цели <span class="meta" id="yearLeft"></span></h2>
+      <div class="bar"><i id="yearBar" style="width:0"></i></div>
+      <div id="goals" style="margin-top:12px"></div>
+    </section>
+
+    <!-- Гермес -->
+    <section class="card c6">
+      <h2>Гермес · утренняя сводка <span class="meta" id="hermesMeta"></span></h2>
+      <div id="hermes"><div class="empty">📡 Ждёт первой сводки…</div></div>
+    </section>
+
+    <!-- Секретарь -->
+    <section class="card c6">
+      <h2>Секретарь · повестка <span class="meta" id="secMeta"></span></h2>
+      <div id="secretary"><div class="empty">Секретарь не подключён.</div></div>
+    </section>
+
+    <!-- Новости -->
+    <section class="card c12">
+      <h2>Новости <span class="meta" id="newsMeta"></span></h2>
+      <div class="tabs" id="newsTabs"></div>
+      <div class="news" id="news"><div class="empty">Загрузка…</div></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <span>Radar · личный дашборд</span>
+    <span id="foot"></span>
+  </footer>
+</div>
+
+<script>
+(() => {
+  const TZ = 'America/Argentina/Buenos_Aires';
+  const LAT = -34.6037, LON = -58.3816;
+  const LS_DATA = 'radar.data.v1';
+  const LS_FOCUS = 'radar.focus.';
+  const LS_NEWS_TAB = 'radar.newsTab';
+
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const store = {
+    get(k){ try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } },
+    set(k,v){ try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+    del(k){ try { localStorage.removeItem(k); } catch {} }
+  };
+  const getJSON = async (url, opts={}) => {
+    const r = await fetch(url, {cache:'no-store', ...opts});
+    if (!r.ok) throw new Error(r.status + ' ' + url);
+    return r.json();
+  };
+  // текущее время в Буэнос-Айресе как «наивная» дата
+  const baNow = () => new Date(new Date().toLocaleString('en-US', {timeZone: TZ}));
+  const ymd = d => d.getFullYear() + '-' + String(d.getMonth()+1).padStart(2,'0') + '-' + String(d.getDate()).padStart(2,'0');
+  const hm = d => d.toLocaleTimeString('ru-RU', {hour:'2-digit', minute:'2-digit', timeZone: TZ});
+  const fmtDate = s => { if(!s) return ''; const d = new Date(s + 'T12:00:00'); return d.toLocaleDateString('ru-RU', {day:'numeric', month:'short'}).replace('.', ''); };
+  const ago = iso => {
+    if (!iso) return '';
+    const m = Math.round((Date.now() - new Date(iso).getTime())/60000);
+    if (isNaN(m)) return '';
+    if (m < 1) return 'только что';
+    if (m < 60) return m + ' мин назад';
+    const h = Math.round(m/60);
+    if (h < 24) return h + ' ч назад';
+    return Math.round(h/24) + ' дн назад';
+  };
+
+  /* ---------- Часы, приветствие, дата ---------- */
+  function tick(){
+    const d = baNow();
+    $('clock').textContent = d.toLocaleTimeString('ru-RU', {hour:'2-digit', minute:'2-digit'});
+    const h = d.getHours();
+    $('greet').textContent = (h < 5 ? 'Доброй ночи' : h < 12 ? 'Доброе утро' : h < 18 ? 'Добрый день' : 'Добрый вечер') + ', Олег';
+    const start = new Date(d.getFullYear(), 0, 1), end = new Date(d.getFullYear()+1, 0, 1);
+    const dayOfYear = Math.floor((d - start)/864e5) + 1;
+    const total = Math.round((end - start)/864e5);
+    const week = isoWeek(d);
+    const dateStr = d.toLocaleDateString('ru-RU', {weekday:'long', day:'numeric', month:'long'});
+    $('today').textContent = dateStr.charAt(0).toUpperCase() + dateStr.slice(1) + ' · неделя ' + week + ' · день ' + dayOfYear + ' из ' + total;
+    $('yearBar').style.width = (dayOfYear/total*100).toFixed(1) + '%';
+    $('yearLeft').textContent = 'до конца года ' + (total - dayOfYear) + ' дн';
+  }
+  function isoWeek(d){
+    const t = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()));
+    const day = t.getUTCDay() || 7; t.setUTCDate(t.getUTCDate() + 4 - day);
+    const y0 = new Date(Date.UTC(t.getUTCFullYear(),0,1));
+    return Math.ceil(((t - y0)/864e5 + 1)/7);
+  }
+
+  /* ---------- Погода (Open-Meteo, без ключа) ---------- */
+  const WX = c => (
+    c === 0 ? ['☀️','Ясно'] : c === 1 ? ['🌤','Преимущественно ясно'] : c === 2 ? ['⛅','Переменная облачность'] :
+    c === 3 ? ['☁️','Пасмурно'] : (c === 45 || c === 48) ? ['🌫','Туман'] : (c >= 51 && c <= 57) ? ['🌦','Морось'] :
+    (c >= 61 && c <= 67) ? ['🌧','Дождь'] : (c >= 71 && c <= 77) ? ['🌨','Снег'] : (c >= 80 && c <= 82) ? ['🌦','Ливни'] :
+    (c === 85 || c === 86) ? ['🌨','Снегопад'] : c >= 95 ? ['⛈','Гроза'] : ['·','—']
+  );
+  async function loadWeather(){
+    try{
+      const u = `https://api.open-meteo.com/v1/forecast?latitude=${LAT}&longitude=${LON}`
+        + `&current=temperature_2m,apparent_temperature,relative_humidity_2m,wind_speed_10m,weather_code`
+        + `&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max`
+        + `&timezone=${encodeURIComponent(TZ)}&forecast_days=4&wind_speed_unit=kmh`;
+      const w = await getJSON(u);
+      const c = w.current, [ic, desc] = WX(c.weather_code);
+      $('wxIcon').textContent = ic;
+      $('wxTemp').textContent = Math.round(c.temperature_2m) + '°';
+      const today = w.daily;
+      $('wxDesc').textContent = desc + ' · ' + Math.round(today.temperature_2m_min[0]) + '…' + Math.round(today.temperature_2m_max[0]) + '°'
+        + (today.precipitation_probability_max[0] != null ? ' · осадки ' + today.precipitation_probability_max[0] + '%' : '');
+      $('wxFeel').textContent = Math.round(c.apparent_temperature) + '°';
+      $('wxHum').textContent = Math.round(c.relative_humidity_2m) + '%';
+      $('wxWind').textContent = Math.round(c.wind_speed_10m) + ' км/ч';
+      $('wxDays').innerHTML = [1,2,3].map(i => {
+        const d = new Date(today.time[i] + 'T12:00:00');
+        const wd = d.toLocaleDateString('ru-RU', {weekday:'short'});
+        const [di] = WX(today.weather_code[i]);
+        return `<div class="wx-day"><div class="d">${esc(wd)} ${d.getDate()}</div>
+          <div class="r">${di} ${Math.round(today.temperature_2m_min[i])}…${Math.round(today.temperature_2m_max[i])}°</div>
+          <div class="d">💧 ${today.precipitation_probability_max[i] ?? '—'}%</div></div>`;
+      }).join('');
+      $('wxUpd').textContent = hm(new Date());
+    }catch(e){ $('wxDesc').textContent = 'нет данных'; console.warn(e); }
+  }
+
+  /* ---------- Курсы ---------- */
+  const nf = (v, dg=2) => Number(v).toLocaleString('ru-RU', {minimumFractionDigits:dg, maximumFractionDigits:dg});
+  const delta = (now, prev, dg) => {
+    if (prev == null || !isFinite(prev) || prev === 0) return '';
+    const p = (now - prev)/prev*100;
+    if (Math.abs(p) < 0.005) return '<span>без изменений</span>';
+    return `<span class="${p>0?'up':'down'}">${p>0?'▲':'▼'} ${nf(Math.abs(p),2)}% к вчера</span>`;
+  };
+  async function loadRates(){
+    // USD/ARS — dolarapi.com (официальный курс)
+    try{
+      const a = await getJSON('https://dolarapi.com/v1/dolares/oficial');
+      let prevArs = null;
+      try {
+        // вчерашний официальный — argentinadatos.com (история)
+        const hist = await getJSON('https://api.argentinadatos.com/v1/cotizaciones/dolares/oficial');
+        const before = hist.filter(h => h.fecha < ymd(baNow())).pop();
+        if (before) prevArs = before.venta;
+      } catch {}
+      $('ars').innerHTML = nf(a.venta) + `<span>покупка ${nf(a.compra)}</span>` + delta(a.venta, prevArs);
+    }catch(e){ $('ars').textContent = 'н/д'; console.warn(e); }
+
+    // USD/UZS, USD/BYN — fawazahmed0 currency-api (+ вчерашний день для дельты)
+    const base = d => [
+      `https://cdn.jsdelivr.net/npm/@fawazahmed0/currency-api@${d}/v1/currencies/usd.json`,
+      `https://${d}.currency-api.pages.dev/v1/currencies/usd.json`
+    ];
+    const tryAll = async urls => { for (const u of urls){ try { return await getJSON(u); } catch {} } throw new Error('fx'); };
+    try{
+      const cur = await tryAll(base('latest'));
+      let prev = null;
+      try { const y = new Date(cur.date + 'T12:00:00'); y.setDate(y.getDate()-1); prev = await tryAll(base(ymd(y))); } catch {}
+      $('uzs').innerHTML = nf(cur.usd.uzs, 0) + delta(cur.usd.uzs, prev?.usd?.uzs);
+      $('byn').innerHTML = nf(cur.usd.byn, 4) + delta(cur.usd.byn, prev?.usd?.byn);
+      $('fxUpd').textContent = 'на ' + fmtDate(cur.date);
+    }catch(e){ $('uzs').textContent = 'н/д'; $('byn').textContent = 'н/д'; console.warn(e); }
+  }
+
+  /* ---------- Фокус и заметки (localStorage, по дням) ---------- */
+  function initFocus(){
+    const key = LS_FOCUS + ymd(baNow());
+    const saved = store.get(key) || {};
+    $('focus').value = saved.focus || '';
+    $('notes').value = saved.notes || '';
+    let t;
+    const save = () => { clearTimeout(t); t = setTimeout(() => {
+      store.set(key, {focus: $('focus').value, notes: $('notes').value});
+      $('focusSaved').textContent = 'сохранено ' + hm(new Date());
+    }, 400); };
+    $('focus').addEventListener('input', save);
+    $('notes').addEventListener('input', save);
+  }
+
+  /* ---------- Данные: задачи, цели, ссылки (data.json + локальные правки) ---------- */
+  const LISTS = [['inbox','Inbox'],['reading','Читаю'],['later','Later']];
+  const HORIZONS = [['year','На год'],['quarter','На квартал'],['month','На месяц']];
+  let data = null, repoData = null;
+
+  function normalize(d){
+    d = d || {};
+    d.tasks = d.tasks || {}; d.goals = d.goals || {};
+    LISTS.forEach(([k]) => d.tasks[k] = d.tasks[k] || []);
+    HORIZONS.forEach(([k]) => d.goals[k] = d.goals[k] || []);
+    d.links = d.links || [];
+    return d;
+  }
+  async function loadData(){
+    try { repoData = normalize(await getJSON('data.json')); } catch(e){ repoData = normalize({}); console.warn(e); }
+    const local = store.get(LS_DATA);
+    if (local && local.updated && (!repoData.updated || local.updated > repoData.updated)) {
+      data = normalize(local);
+    } else {
+      data = repoData; store.del(LS_DATA);
+    }
+    renderAll();
+  }
+  function commit(){
+    data.updated = new Date().toISOString();
+    store.set(LS_DATA, data);
+    renderAll();
+  }
+  const uid = () => Math.random().toString(36).slice(2, 9);
+
+  function renderAll(){ renderLinks(); renderTasks(); renderGoals(); renderSync(); }
+
+  function renderLinks(){
+    $('links').innerHTML = data.links.map(l => `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.title)}</a>`).join('');
+  }
+
+  function renderTasks(){
+    const today = ymd(baNow());
+    $('tasks').innerHTML = LISTS.map(([k, title]) => {
+      const items = data.tasks[k];
+      const open = items.filter(i => !i.done).length;
+      return `<div class="col"><h3>${title} <span class="n">${open}</span></h3>
+        <ul class="items">${items.map(i => `
+          <li class="${i.done?'done':''}">
+            <input type="checkbox" data-act="toggle" data-list="${k}" data-id="${esc(i.id)}" ${i.done?'checked':''}>
+            <span class="txt">${i.url ? `<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.text)}</a>` : esc(i.text)}</span>
+            ${i.due ? `<span class="due ${!i.done && i.due < today ? 'late':''}">${fmtDate(i.due)}</span>` : ''}
+            <button class="x" title="Удалить" data-act="del" data-list="${k}" data-id="${esc(i.id)}">×</button>
+          </li>`).join('') || '<li class="muted small" style="border:0">пусто</li>'}
+        </ul>
+        <form class="add" data-list="${k}"><input name="t" placeholder="Добавить…" autocomplete="off"></form>
+      </div>`;
+    }).join('');
+  }
+
+  function renderGoals(){
+    const today = ymd(baNow());
+    const any = HORIZONS.some(([k]) => data.goals[k].length);
+    $('goals').innerHTML = HORIZONS.map(([k, title]) => `
+      <div style="margin-bottom:12px">
+        <div class="small" style="font-weight:600;margin-bottom:2px">${title}</div>
+        <ul class="items">${data.goals[k].map(g => `
+          <li class="${g.done?'done':''}">
+            <input type="checkbox" data-act="gtoggle" data-h="${k}" data-id="${esc(g.id)}" ${g.done?'checked':''}>
+            <span class="txt">${esc(g.text)}</span>
+            ${g.due ? `<span class="due ${!g.done && g.due < today ? 'late':''}">до ${fmtDate(g.due)}</span>` : ''}
+            <button class="x" title="Удалить" data-act="gdel" data-h="${k}" data-id="${esc(g.id)}">×</button>
+          </li>`).join('')}
+        </ul>
+        <form class="add" data-h="${k}"><input name="t" placeholder="Новая цель…" autocomplete="off"><input name="d" type="date" title="Дедлайн"></form>
+      </div>`).join('') + (any ? '' : '<div class="empty">Целей пока нет — добавь первую.</div>');
+  }
+
+  function renderSync(){
+    const dirty = !!store.get(LS_DATA);
+    $('sync').classList.toggle('show', dirty);
+    $('dataSrc').textContent = dirty ? 'локальные правки' : (data.updated ? 'из репо · ' + ago(data.updated) : '');
+  }
+
+  document.addEventListener('click', e => {
+    const el = e.target.closest('[data-act]'); if (!el) return;
+    const {act, list, h, id} = el.dataset;
+    if (act === 'toggle'){ const it = data.tasks[list].find(i => i.id === id); if (it){ it.done = !it.done; commit(); } }
+    if (act === 'del'){ data.tasks[list] = data.tasks[list].filter(i => i.id !== id); commit(); }
+    if (act === 'gtoggle'){ const g = data.goals[h].find(i => i.id === id); if (g){ g.done = !g.done; commit(); } }
+    if (act === 'gdel'){ data.goals[h] = data.goals[h].filter(i => i.id !== id); commit(); }
+  });
+  document.addEventListener('submit', e => {
+    const f = e.target.closest('form.add'); if (!f) return;
+    e.preventDefault();
+    const text = f.t.value.trim(); if (!text) return;
+    if (f.dataset.list){
+      const item = {id: uid(), text};
+      if (/^https?:\/\//.test(text)) { item.url = text; }
+      data.tasks[f.dataset.list].unshift(item);
+    } else {
+      data.goals[f.dataset.h].push({id: uid(), text, due: f.d.value || undefined});
+    }
+    commit();
+    const again = document.querySelector(`form.add[data-${f.dataset.list ? 'list' : 'h'}="${f.dataset.list || f.dataset.h}"] input`);
+    again && again.focus();
+  });
+  $('exportData').addEventListener('click', () => {
+    const blob = new Blob([JSON.stringify(data, null, 2) + '\n'], {type:'application/json'});
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'data.json'; a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+  });
+  $('resetLocal').addEventListener('click', () => {
+    if (!confirm('Отбросить локальные правки и загрузить версию из репозитория?')) return;
+    store.del(LS_DATA); data = repoData; renderAll();
+  });
+
+  /* ---------- Гермес (feed.json) ---------- */
+  async function loadHermes(){
+    try{
+      const f = await getJSON('feed.json');
+      const items = f.items || [];
+      if (!items.length && !f.summary) throw 0;
+      $('hermesMeta').innerHTML = f.generated ? `<span class="pill">обновлено ${esc(ago(f.generated))}</span>` : '';
+      $('hermes').innerHTML = (f.summary ? `<div class="feed-item"><div class="b" style="color:var(--ink)">${esc(f.summary)}</div></div>` : '')
+        + items.map(i => `<div class="feed-item">
+            <div class="h">${i.url ? `<a href="${esc(i.url)}" target="_blank" rel="noopener">${esc(i.title)}</a>` : esc(i.title)}</div>
+            ${i.text ? `<div class="b">${esc(i.text)}</div>` : ''}</div>`).join('');
+    }catch{
+      $('hermesMeta').innerHTML = '<span class="pill off">нет данных</span>';
+    }
+  }
+
+  /* ---------- Секретарь (agenda.json) ---------- */
+  async function loadSecretary(){
+    try{
+      const a = await getJSON('agenda.json');
+      const ev = a.events || [], td = a.todo || [];
+      if (!ev.length && !td.length) throw 0;
+      $('secMeta').innerHTML = a.generated ? `<span class="pill">обновлено ${esc(ago(a.generated))}</span>` : '';
+      $('secretary').innerHTML =
+        (ev.length ? `<div class="small" style="font-weight:600;margin-bottom:2px">Встречи</div>` + ev.map(e => `
+          <div class="feed-item"><div class="h">${esc(e.time || '')} ${e.time ? '· ' : ''}${esc(e.title)}</div>${e.note ? `<div class="b">${esc(e.note)}</div>` : ''}</div>`).join('') : '')
+        + (td.length ? `<div class="small" style="font-weight:600;margin:10px 0 2px">Ответить / сделать</div>` + td.map(t => `
+          <div class="feed-item"><div class="h">${esc(t.title)}</div>${t.from ? `<div class="b">${esc(t.from)}</div>` : ''}</div>`).join('') : '');
+    }catch{
+      $('secMeta').innerHTML = '<span class="pill off">CFG</span>';
+    }
+  }
+
+  /* ---------- Новости (news.json — собирает GitHub Action) ---------- */
+  let news = null;
+  async function loadNews(){
+    try{
+      news = await getJSON('news.json');
+      const secs = news.sections || [];
+      if (!secs.length) throw 0;
+      let cur = store.get(LS_NEWS_TAB);
+      if (!secs.find(s => s.id === cur)) cur = secs[0].id;
+      $('newsMeta').textContent = news.generated ? 'собрано ' + ago(news.generated) : '';
+      const draw = () => {
+        $('newsTabs').innerHTML = secs.map(s => `<button class="tab ${s.id===cur?'on':''}" data-tab="${esc(s.id)}">${esc(s.title)}</button>`).join('');
+        const s = secs.find(x => x.id === cur);
+        $('news').innerHTML = (s.items || []).map(n => `<a href="${esc(n.url)}" target="_blank" rel="noopener">
+            <div class="nt">${esc(n.title)}</div><div class="ns">${esc(n.source || '')}${n.date ? ' · ' + esc(ago(n.date)) : ''}</div></a>`).join('')
+          || '<div class="empty">Нет свежих новостей.</div>';
+      };
+      $('newsTabs').onclick = e => { const b = e.target.closest('[data-tab]'); if (!b) return; cur = b.dataset.tab; store.set(LS_NEWS_TAB, cur); draw(); };
+      draw();
+    }catch{
+      $('news').innerHTML = '<div class="empty">news.json ещё не собран — запусти workflow «Update news» в GitHub Actions.</div>';
+    }
+  }
+
+  /* ---------- Старт ---------- */
+  tick(); setInterval(tick, 1000);
+  initFocus();
+  loadData(); loadWeather(); loadRates(); loadHermes(); loadSecretary(); loadNews();
+  setInterval(() => { loadWeather(); loadRates(); }, 15*60*1000);
+  setInterval(() => { loadHermes(); loadSecretary(); loadNews(); }, 30*60*1000);
+  $('foot').textContent = 'открыто ' + hm(new Date());
+})();
+</script>
+</body>
+</html>
