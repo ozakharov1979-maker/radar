@@ -1,69 +1,69 @@
 {
-  "generated": "2026-12-18T23:53:27.176Z",
+  "generated": "2026-12-19T10:08:19.703Z",
   "sections": [
     {
       "id": "ai",
       "title": "AI и LLM",
       "items": [
         {
-          "title": "МТС Web Services запускает программу развития ИИ-продуктов",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUW9vVTBhMU5ZOHRkQm41bmUtaDJBaVZLNDJYWUlFOXJRVEpHcm02Unk1UXdVM2FRUWxBNHc0QkRqclV2NEgxYkU0b0N1amtaam5ldlp6YWx6N1ItVU1IeFR4aG01SDUxTzJ1NmVLWUlqbEh6bUd1cERqaFZDQmdGNThwUGY0MDhqZFZXbDA0T21FZlpjNE05RWtTa1hHZ0Nt?oc=5",
-          "source": "TelecomDaily",
-          "date": "2026-12-18T23:20:32.000Z"
-        },
-        {
-          "title": "Акции Anthropic взлетели на 13% за день. Его капитализация впервые превысила $2 трлн",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbnBWdE9KaWVYTGw1R043SXlsMHQtVkxPMzlpSmxPdUVONkpzbVFNZjRJanRRTGJEUE1FbUk2ODJocHV6UE51QktuS0RiUlphOTEyM2dYQ2psaDN4S0V6MUlWd1IxcEZlSWlPb0txU2pBWWVyQmVHSXJmOEEtMThXQ0VoSE1IUVNVTlJsX3ZqNy1hR3Rnc2RfVEwwOEdYLVBLNTh3LVE4RkF6MVZTeEZEdEFCTGU?oc=5",
-          "source": "Oninvest",
-          "date": "2026-12-18T23:10:33.000Z"
-        },
-        {
-          "title": "Модели OpenAI оптимизируют инференс на незнакомом оборудовании Etched",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTzItNDU2MXoxcXF4ZXRJcTE3eVd3R05IVDMzWHZuMEx5d1kwNjV5bV84YTZsVjdSR0dRNTctZmtfdXpYU1l2bUlTNFhsOVJPN1NWUDVOdEZwNWluTjZSM2VueDJ5VFh5Y3JTc1ZfTm9JSjRXaEo3ZUMxWHhCZDdIWTR4N2kwRWhMN3RibkNINE4?oc=5",
-          "source": "Unite.AI",
-          "date": "2026-12-18T22:57:10.000Z"
-        },
-        {
-          "title": "Huawei намерена удвоить (до 2 млн единиц) поставки процессоров для ИИ в 2027 году",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUlFsQUhuTktrY3plRG5zX1pwZ3ZPRmM1Vk9TazJkdC1MaW5xQ1JxVjJuZmQ4aTM0UUxKbGNGY3ZLM21JcFp3X2pUMUdlRXB6anJRYVRDZDVSTWZ3WkVqbkF2OHhXNmhDQUJFSC1TWTY2N29zbWpmc0hiZ3N4QTFKakRYd0FSWUlkVWloMkZHSFBFOGVPSUs0ZndWTFFiQ3Q1WUE?oc=5",
-          "source": "cisoclub",
-          "date": "2026-12-18T22:30:47.000Z"
-        },
-        {
-          "title": "Президент США готов работать с конгрессом и КНР над контролем за ИИ",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5menU2dzZDNmNIcC1uTmpLcDZxMVlsU1FnQ3k0dG1DbDI3RXVvQ2JKOHg1SkkwQjd1TTB1LWxZeTltcGdkdk9FWmlnYWNYd9IBS0FVX3lxTE85b1VRZEtYTmtBTFdEMnFBNWNGc3Q0M2FmcnJZWlVEMDBBMWFvXzNvVUd2cDdHRnZIcmZDSjd5V1MzbGtnaEVaN2J2Yw?oc=5",
-          "source": "Интерфакс",
-          "date": "2026-12-18T22:01:00.000Z"
-        },
-        {
-          "title": "Кто заплатит за знания, которыми питается искусственный интеллект?",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAzaEdiUXQ2QlVPSE52aEFTNVdOc256OWM0MmN0TmxWb1pHdXFBVnVkeV9YUGdhRDVsWWRueVNVNnUzcDY5MHBtME8yZ25KQ2g5QmdNZ0ZfMA?oc=5",
-          "source": "UN News",
-          "date": "2026-12-18T21:48:58.000Z"
-        },
-        {
-          "title": "74% родителей рассказали, что их дети уже пользуются искусственным интеллектом",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XdHFVZy0yQnhCeUZ4SWtOcWhkQXdvaGJncnd5dkpCNmJqVHpXSVZWZ3FrazZyNFluRkFKVjFXSHFwVllXNEVTQ21uc0t3R1do?oc=5",
-          "source": "voronezhnews.ru",
-          "date": "2026-12-18T21:33:45.000Z"
-        },
-        {
-          "title": "Каждый второй учитель стал использовать нейросети после повышения квалификации",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS3QybGNaUVBEQi14Rnp1UDlUTkdxWkNCQkxjNEQway1QZUJfaHBJN0V4RjlyNWRKX3lIQnNMNDFsYjZORHMyNEdZamFvd2ZYZ2tPd3JWcG1renFrVmltbEZDYkdjZUQ2UFhTVzRmMDZudl9SclhONzVqRzNJRnRVUGRxOG16Z1dKamktMVpMcWJteXRIV3NkdGlraGVHbmhUQ1N5WUxTTQ?oc=5",
-          "source": "Правмир",
-          "date": "2026-12-18T21:32:28.000Z"
-        },
-        {
-          "title": "Жестокое обращение с ИИ может вызвать недоверие к людям и угрожать им, считают ученые",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSXhRTzRCRWMyeS1GYm1Hb0U2cVV2ZWFmSnVycTlPTzF1VW90S1c5SUpRaTJYZTA1Rzc5WWRxYkN1WlplSGstdUw2dEV0dGZJRmdhcUVGbThVdEU2WGpibzBlUEZaTmhDS2l3clVWRFYtODNzcnJfZFZ6ZURkX3NOS0hSNFUtaHdFZFRTd2Y2c01PcXZCWl9EVy1JZENMbUY0NjBNSGxicHNzZnVsV1JIdmd2b21idEVIY0ItZjZLeWNpRWdY?oc=5",
-          "source": "Компьютерра",
-          "date": "2026-12-18T21:22:30.000Z"
-        },
-        {
-          "title": "Anthropic собрала сотни биологических гипотез с помощью Claude и выделит до $100 млн на их проверку",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNM1FLdmJTNEhidHFyNjh6VVdET2JUeTRWbE9JTFREV2YxcG1idzRMZzJvQmtmeXJsMldkV0xwYXV1Z056TXlUM24wTzd2NFBwQVJrNVFXd2dOempaREVpTnZqMWRMTXhCWDNwc3JnYWl1Qld5c1J0V3NudFlHSHlwaGFQdFhwMG9BaTBkQk12SnhkMWdzM3hIUi1CQnJpWkVQOERGY3g5ZVNfbWVuNzVGd19KdEJsYWZNWGhVZnlpa3EwMkdXVExwNTQtYlo4OV9IY3AtVHFtWmpRUdIB3wFBVV95cUxORUJaOEZVaElDTTA1bzh6N3hJOVdkUGM4MWYtdmRqYUhBcVNFd014b0xLbnZkZTFVUUg4RmF1Y2stc3hsRmZkWW96bnVTQmdQTDBWVlcxTXF2NV9MZjFVRC0wT0lOaXU1NVRHNm9paGYtbmlBRzZDLUNDTTRzVkVvLXJyWlF1OEU3Z2RGeTM0SDJiQmpWbGNwQ0M2VWVtQnI2TE44MlBKYXdYblZBMU9lQ3V2TjdxMmd0MGJOdlg1WUNtMEFwNmp0bV9FUlZMVFI1QS1FR2VoYW4ySHMxLU9z?oc=5",
+          "title": "Больше не придется постоянно смотреть в смартфон: Samsung готовит умные очки с цветным экраном и...",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQ0FUbzhLOWhPMmFLcW5zWGhjZEUwVHdBTi1UcTQyYWxJSXJ5MnN4ZnBrNG5DZkFkRDJ3VlBpLW02X3BFd0FTMTAyaE5jM2pocTBMS2V6TE1oUEFLZnV2MU5nMWR1TzdPOXJYMmJ3OXVXMzZlZU1vaFFDaFRxYWVOMUxoV1pEdFU1dzlISEU2NkZmZ2dfcm1ObTFPOVFpWWNPTl9xWEpiRXV2bWVkeXBhSTEyZUFVSi15UDRWM2I2TU9HaXEzOExpYVBCQ3VnTS0xaG0zQzFBZXBXYkxWY205MlR5RVotZUdWY0hMbkgwcFA5RVVC0gH6AUFVX3lxTE82X013cEVTYk9VdVo0dHFnbzZnUEpWNHJGQ21VRTZGMmx5NkNVNE55UHl2dkt6OGxFMDdfcjluR2tzVjF2S1ljd01zVjAxR3JOSXpwcEdXZVY5WVR1dmFCbzkzN1VLUk80ZGM2bEdobFVmbmhyczVxaXVSV3ZkanNicFk3anBFX3gyRjJ4anRhYjR0NjJ5eTY1aUxNdUhpWHEwbzJCSk92WXp0YTZ4d0kwdVR3bV9qUmZBeHdXUlBJOUpFVUtLckRWTFRrZzdQRnlFOVE3LXRfNXY0d0VZTmRvZUx1MTZFRUNfMGxORXpjMmZSaGlBaDlybGc?oc=5",
           "source": "iXBT.com",
-          "date": "2026-12-18T20:48:00.000Z"
+          "date": "2026-12-19T09:59:19.000Z"
+        },
+        {
+          "title": "Anthropic ограничит возможности Claude по разработке более мощных моделей искусственного интеллекта",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQUZqb0ZTSG5ZRkZnUzFHLWZJaTRUQ1NKNWhudS00MGRMdGFnSlVrbGpVdTUwS0NxaFc2X09KM2c1S01rZmtRTk5kYjFZZDhVT2F0Rk9jRVpOSFIzTVp6djJub3NCYVNJZGFxUG9ESHNlMF81RVVyNS1hb0RZc056UzB2SG5NMlVzUTlDMHpKd1hwRDhaWF9VQk9fb0NSQnRNRW00UHdIakRoZU4wQ1B5ZmFiOVZDLWt0TTlldHlJc3IyUWRwVkE?oc=5",
+          "source": "New-Science.ru",
+          "date": "2026-12-19T09:48:31.000Z"
+        },
+        {
+          "title": "EFF призвала Google предоставить пользователям возможность отключить ИИ в поиске",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42cVhVbUxRd1NqbVFnaURBMlR5VkNPeVRTaXJLeE1LZFpXb0NiZC1JRTFxS2J1YTNxbnIyNkFaQS1WRXY1OTBjbmpKcVZpUdIBWEFVX3lxTE5ULThHNGJwSmI3T09heWRRVlFTc2VzMDNwSG1IQjBPSnFPeWY4NFNzdFd2NUhOdUxFcGVlQVAzakZaMl9fOE1oNHQ5LTdMS2dCUUxPaDM0dUY?oc=5",
+          "source": "Хабр",
+          "date": "2026-12-19T09:47:58.000Z"
+        },
+        {
+          "title": "Результативная волейболистка совершила резонансный камбэк в «Омичку»",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE91Ri1QWEVKeTlodXF5RTN2bXVCR1c4VTdKbXc0VHJDc3hxdGg1ZjhfdUl2ZTJJdERQQ2FLam9rQmd1TlBmdXJJTA?oc=5",
+          "source": "omskinform.ru",
+          "date": "2026-12-19T09:45:33.000Z"
+        },
+        {
+          "title": "Economist: искусственный интеллект может избавить людей от необходимости работать",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQclFJYnQtYlBTUkNkY2d2ZUFjODllZG1aUnpPNXJ6Z0hZbmtTOTZYUlFYZXZJaEUzejNnTHgwaEo4Ymd6LVVCeDBaU0JOTVVodG9TcVVJb04tTjRuV29raHdKRjZ1VndjbDdKVF9sYklWUU1pZGsxTTJjQ1BaQmwxWEZWWUxoYzByLWg5REo3WkJ6cV9jbXZwTlVBQUYxQTdfSENVNHBwR2NDMlhqZnEwYjZjRHJjTEFUT0x30gG_AUFVX3lxTE8tUnJ5VjBDSmY3b0d4N0FKbWtINnpPMVpxcVFqbmlQbV8yZUdpZzN1Smo4Q3RGdVJUV05JOFZDanZtQXZJeWlmdWdKdEJSQXlEVnlVdVQxZ2V3NGl3aHVSQnZHZ1hxQ2lyS1JITzRnc1V6T3R2NjZ3RDYwUkFHRU5kdU93TkxuclVPWm8tTzlTb1N3Mk1yd1pYUDNHOGRlTU5mT2E1Rm9KZF9IVmlGeEplbDR4QllqUnZaZmVJSzlN?oc=5",
+          "source": "EADaily",
+          "date": "2026-12-19T09:34:00.000Z"
+        },
+        {
+          "title": "Anthropic решила ограничить возможности новых моделей Claude Opus в исследовании ИИ",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFA0RG8xUU9BeGhzNU9od1VNYTJSS2U1VTFhLTJsNlNsUW5ZUlowakwzVGFyeFNmY2pTQ0FaV194RnVEMmc?oc=5",
+          "source": "Runet.news",
+          "date": "2026-12-19T09:30:14.000Z"
+        },
+        {
+          "title": "В школах Ростовской области введут курс по искусственному интеллекту",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS3pZak51dUsxX1RIZHhBbkJJbXVJTlVCZTdvRzZyNHNSN1BvQmZDcEs5UkN3cDBXZ0ZubE80azhWQ2NNX1J3MnNUUS1kcFJ5a0d2ZkJycVhUQUZpV0hRRkdLZ0tGdTAyVVRpTVZ3MDJYMzBfN1REREdhSVNKY09OUTRZTDY4X0kyTjFKWVpZMzNDNXloZG0xTXVmdnNPdDFXLWlfc21LY3dYYVlxREZoYjFIbw?oc=5",
+          "source": "АБН24",
+          "date": "2026-12-19T09:20:50.000Z"
+        },
+        {
+          "title": "Сбежавший из Google сотрудник предупредил о «Чернобыле» в сфере ИИ",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQUgzQlFmOE90S2t4TkxHUVhteF9IVmtObjl1YWZMMkEzNzNRZ3Y0d0VIMlFBdjYwVEx3czV5cTR1NDJtNlVObTF6STZLc0pDZzFlNjAzMzBwV21RdGVRbnhnSlZyZ2xISURwRVZ3QjBXZmw5TGlXWlIxUnlzMVptaUtaMEM2aG9oWjlEd2h4UW15QnNoSmNiSlln0gGfAUFVX3lxTE4wb25ldlJ6akUwYXhaMURGaXo4blpCQ3dzdDZrYmZZaENkMFo0TG5vZk8ycWNOOWc2UjBrVmVkdThtZ3lKa2dmMjVEeXpnZ1YzX19ZYUVwVWVKdFo0Q1VOOVBtVnhTWThFX0hPeVZlbThpX0ExWmR6Zmt0QkJNNmI3MmVRYlRhV2JuYUl3NWZVVElMZ1NVcHJmZlBvYmxYTQ?oc=5",
+          "source": "NEWS.ru",
+          "date": "2026-12-19T09:15:00.000Z"
+        },
+        {
+          "title": "Единственный экземпляр в мире: Петербургские учёные расшифруют редкий словарь с помощью ИИ",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZWM4RThXaGdzdTBuT04wZVNQWnVsbnZNLU5kMzM0czJheFhmNHVKVkc5QlB5R2txeHc0Q3JGMkk3SlNob3FHbmxwRGtPbDNyTkVXTUw5N242QXYwY3Z6NWd6ZjJ4T3puRXpELTFrVmdiVnMzWV80MzMzTFoyMERubU5xTk9yQmtGeEQzUkgwamRLVVBLZzNGZG5WRkJVZw?oc=5",
+          "source": "Life.ru",
+          "date": "2026-12-19T09:12:55.000Z"
+        },
+        {
+          "title": "Мессенджер «Макс» получит встроенный искусственный интеллект в 2027 году",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObU93eldNXy1PckxvT3hVWmt4X3BiSE5RMjBtSHVYOWxVYzJleFY5aDY3QmMyXzItQ2JubmNKd1djSVNsVXpOTzFaemJleE9ZQzlPa2x4Z1RoWG5Zb2d3TDMyZHlnLXdXQnllVW1KX1BCY3lJaER3NFhfbW1teUF5cHlOSUd3T2d3WEtxNmVaQ0pzQkx2VUtKUlBsQm1zUmVoVmY3SjJVd2V0aEp3Qko5QjVLNkJvR3J60gG-AUFVX3lxTFB3MnNuaFJBZ0htQmJzTVllWERtZ0RlVEJSN0h6VS1GSWk3RzNsQ1BKLS1aNXJtdlFJY3RtZEV1MTgzMWR3WUpzNVljZlFacDZ3YUUxZGx4YjU3cTYtU2xhVGZkUnRSZ0xKMTFEZjhhcGpuZ2piU2FrMXJ4NG96SHdzVGF0dTBzTHRXdlR2MFRVLTBzMWJsSGZYTGJtUVVrdmsxV09YR2tjY05YS28yakFDd0ZQejdCNzkzazltY0E?oc=5",
+          "source": "evening-kazan",
+          "date": "2026-12-19T09:10:00.000Z"
         }
       ]
     },
@@ -71,6 +71,48 @@
       "id": "fintech",
       "title": "Финтех и платежи",
       "items": [
+        {
+          "title": "Conoce a Fondeadora, la Fintech mexicana que evoluciona los servicios financieros digitales",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPQTdBRkZBLXdIcjVpSXBvN0UtaHcxUEVoM1JmN0xiZUM0ZkhDV2FQcm04VGpSbHZDYmctZWF6bk12NlYwbUplTU9jTndtRnFpRFRnVHU5TVZMWTkzd1RQMUNRYU5ROGJVS3VfNGxIV2k1cnphTThjWTYzRms2SjA3SkVVOW0xRGxJcV9jR3JfMFBRVnBBVkxjOTZLSDZjZXROd3czSFY4T2xPTmVaQzdJS0dZSXM5aDctbEhvRV9ad2dXYjBQQmc?oc=5",
+          "source": "Latam Fintech Hub",
+          "date": "2026-12-19T02:38:40.000Z"
+        },
+        {
+          "title": "El cerco financiero sobre Beligoy: la Justicia rastrea una transferencia de $420 millones de la AFA",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUlA2TExIQ2JwQUZudmlPTjBNVlpWcFpqR2U5dTA0MnFZOU1GTkwxNWhLTWRvOGZBdFlVTllwdGRVeXltMjNqMnBtYnUtUEpkZHZpT2dRRXZnS2RYR1FYd3ZSV3ZkWi03eV9pd2dPSEY0TVdRLU41cVA4alNxN1A0R2FkTGR2cDJVUlRHbkpQbGxRODV3c3B0ZTEzclZ4TERIS2RSYmFfSkxITjM2TGlVNHVIWm5TQmlic1NwYUJrU2Y2UTJwVHR4cE93aGZvRlFfZ01EQ3dpLWFGX1ozN0tjYXNBUFR0VUF1S0N4NG1yOWJfaDh4SHVhLdIBhwJBVV95cUxOeWE1TjcwWFJwMi1GMTdsbElweUtQQzlLRjhPaTNKNnBSRGpHdkhacU5kdUZVRy1XTjVlS3I0aXFTSGNlS2I5c3dPWUo5QlFlSW00M1Fmd09PNUxzV0sycTRiR1JsQ3RzOHVPSERLLV8wTEJKQzBmcGhUNUtjVWNybVY0YnV2V0pON1dVaTlyNTJWNWdyVUtRdUNLTnNtdFdacnBwMU4yN19CNEtmYklJUWNYb29YVGhBR01aaF9tVGpDUGhmNWhBcWp1N0ZGQ2szTlc0UWhSeHFOaFV5QlpfdVdTMnV3REVkR1d0SzFxd05NMzlVS0t3V2xyV0ZjS1BPZUVJNkV3VQ?oc=5",
+          "source": "Agencia Noticias Argentinas",
+          "date": "2026-12-19T01:43:11.000Z"
+        },
+        {
+          "title": "Investigan el patrimonio del director de Arbitraje de la AFA",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV3ZQS3VrS21xVjdlaGJIemVqNm9RS0ZHbGZoazJYNV80Q2VRVjZTZzMybmh1dTZ2T1FnVllJOFZwUWxSeVFKUGZDajdrcGR6cG4zSzEySUF4MXhtRXlDNi11bk05c1c0dVVWZzVCVHRUbFRpeExBaWFLTlM1M05SVUQ3cXJhdzcxNnpvdG1Cdk9oS0dWVHpudHU2ZENMNENONFMzVXF2ZWpnZDNQbGFPM2QyX1dVQmJyQko4cTBDRQ?oc=5",
+          "source": "Diario Huarpe",
+          "date": "2026-12-19T01:29:12.000Z"
+        },
+        {
+          "title": "Billeteras virtuales: cuánto se puede ganar por día con $500.000",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMDhmTU1PRW1IU1A4MXBqWE83cFQ1ZHFSZTN1dk1Da0JZRU9pY21OZWhXN2tENzJfZmJiRVdyRG9FdGEtSnRxbU1iX1pCQkRKVG1ZVkluSjNrZ25iVXZJdnNsQnN5VTNyaWV4NGZ5ejAxbUhYT0YwbGxXYXVTWDltR2ZVUy1KeVNsUkZLNjlXbGJnRTRxdnVtTFJzb2QxMm5TekZQampiaTFCWGFn0gGyAUFVX3lxTE1Kd28xYW1fZGNUSG5tb2tXWDY5ZDZnNXEyRjNHWm9lSUtHZ0hxZmdqZ2VHMXhDNlZ4clFaX0ZmeVhFWGlOd2lRaG9KcUc4Y0RkVUJMbWh0Y01PTmMwNGZuMkhORWdMN2hPM3Fzd1dxbjYtd2RFQjNZLTBHdER0QVlBQ01lUDZCVUQ0bzM5eHVhQ1EtQi1wbFd4ZHFQRC1Fb09UWEU1Z0JjUEZPRVNlLXZiWXc?oc=5",
+          "source": "iProfesional",
+          "date": "2026-12-19T00:49:25.000Z"
+        },
+        {
+          "title": "Transferencias en enero de 2027: desde qué montos los bancos deberán informar a ARCA",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRGpKWTJmYmxlZDhaNDFUY1dOWWl4bXVNOGRUakdhWlJXTWNaUlZlR1BxTzViZWRlNzBoeUxxVG1GbUV5ci1rcUdtbE4xOW1BT3F4SHlULU96WjhQQ2ZaandEUUxuWHFpZjlVdXhTWm9NaW9fV0JVOENBMFFTVXlnOFA4ZjNIYnY4anJlcXZEbHhYc1FRSHo5TEViaHAtR0FzakZ5WWJvNEdzMXJzQUE0N28yR0lNSVdSbkVJ0gG0AUFVX3lxTE5yVGltMkxVLVBLQ2dsQURIdDdXeXJwVG5UY000T3pTUFFscEl1SE5mTUg4aVlkUkdDYkp0U3BrZXYwOEJuMXNTLXEzV21CRk9velpHOWZjeVNqU1NHcHQyRWk4NDdMazN6bENfSW4yZlF4S2V5TE4wc2ZoU1JYSkVQQTVpVVpFN1lmaHdqU1ZBcWpZVFJiTDNQQkF6N1VzQmJfdE1PTHhoUWM2YmI0cFNEWVZMQg?oc=5",
+          "source": "Elonce.com",
+          "date": "2026-12-18T23:52:52.000Z"
+        },
+        {
+          "title": "El fiscal Ramiro González formuló la acción penal contra Federico Beligoy por presunto lavado de activos",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbTJFUFI5N2p1VXBSZnZiMW5mcFl2bWM0ZC01RzZsdGlqLXA1WEtRVWM1Wno0N3JJNkxjYjkyRExtNkpsSTFpckR4QUc2VE9yZ2UzdVNmTV82VjJwWmQzWVBzMDR0OGRMaEdDSWxEbkZxTWlEMl9aMDBUNFYydzdqcUhGZHg0UWhRaDlfSjI5YTBJT1J5Y21EMGNDWFFscDB0eVNkS3JPWGZsRVhLdTZ5a0h5cnJqVFdCSFIzZUV6M3ZwZjJvZHkzcW9wWk9VaWN1aG92Um91Qnl4aEZFZ3d1ODZ2SXRmd9IBgAJBVV95cUxOT09UT3dkdXhJOWpOWVlRNTJUdHE3TnBUQ0p2WEFreUhwenlJRnR1dDFaSkZLazRkVVlidVkxaUtjZjhmMVVNZ08zZ2RpYXl3UDVvanYtOEZuaHF4MGs4ZmtnUU9Mb3B6cnk3WFY3bHBLYVVhVWFFZkItdmRWdklvMUlTQmduUDJQRFNLZ3NUNnJnRS1xOXhqamRYT1hISjU1NzZWOEMwaHFqOFpRNzRrZUVNMWQwaWp1X2FIbkFPODlCSXJ2c2dmWjJ5bjM2LTVuS250cDJ1N3FfNEN6c3k0MmZ6OHVxYnRrcjAtVHJoV2pQYmxRVGxSWHIwRmhvNWRf?oc=5",
+          "source": "Infobae",
+          "date": "2026-12-18T23:27:00.000Z"
+        },
+        {
+          "title": "Visa, Mercado Pago y todas las opciones para pagar el tren sin SUBE",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORlByaEt5VHl5RW1NdGZ3VGZDLUlCcTdvSnM2R2lNV1F4VUFuNFZIODgzdFBjZVZHcHdSS0FwV2Y4d0ZuRGgwODZJaWRhWlFTVUhPUWRCNkItdTNFTE5lWTViOTNVdmxhcjlrWHBxWVdFOEFuckNVMXpRQUZrNzdHMGl2WmxTS3V3aFJYTERRTXpYZ1pyOE9ONG92UV9CU0NMemI4WmFyVmUtLWdlY1phSF9WUdIBuAFBVV95cUxQeGJKa3d5ZFRYbzNBQjJtUFo2c2R4N3NxaElDdEtsNGVRcFNZaFF1YzV1UnJBcVNRdWdVbGNJRE9qdjdZLVNiVjVQVzZxOEpzTWxvbHBEUFVFSzIxekdfTEVGNVFEUVBoWFVqNVU2S2dua1FOOVJieEx2WVhJbGdUQzdvMGZIWERJcE5CMWFFYXJXM3JudzlWM0FfbVhpcG5SdDJUY18ybWI0N3NPUE1UWU9LTXdSaDR0?oc=5",
+          "source": "iProfesional",
+          "date": "2026-12-18T22:10:00.000Z"
+        },
         {
           "title": "Mercado Pago llega al negocio bancario y reabre la disputa con los bancos tradicionales por los depósitos",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTXpzaXFlbkNXbWJRbGhGazFvc01pel9OUHhXbGdFdkVDNENyYlN0b3RDMWlXRVFTaGNDZTAwT3RiYVFCckV6R0JZVk9pWk00ek5HM2J5VGRMaFRDYkRTeFpwcTlSUUlpM1hVSl94U0JMMk50cVhzOHNpN3V5dUkydjZ3Q2pEcVBLVHVacWx6N3dXYjdCM2M4TWQ5amlnWWp0Y2YyNFkxWlROdWlHTTFBOW5NRF9zY052emFIeld6ZnVaNVJOOEpsU0V6bGZWUdIB0wFBVV95cUxQNFFDejVzWE1wNl9aM0xkampiU0txRHQwMEVjeE5EcE1odElZMTRBemkzRXhLeTQyRFRLQkF6eUIyYmZqUG9NMWJjQklXUV9iRDVCUzhFN1Q1cm1GVnVtRzYyUmVkX2NJWUpxVC1LNEtsMEFYS3Izdmt5YmVoNERZbzZISUpaVVhNMVFsU2RBbnJxT2Z2TUlvYTlBeTdqREVjWnZDV3JmdE1STXdZeVBrdGZwTjNYU2xXQ1R0RE0weW84ZWZxQ0c2UHZXbGVMWFBuN2p3?oc=5",
@@ -88,48 +130,6 @@
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMmR4a2lwQ1lmQXhPR2hRcHd6LVZlT3hiay1zYkpFVU9scXVNMloxNXVDU1BKZ3JKNUVVdWp2MVo0VmxPbzZ1OE5FcUw4dVJxS3dnQkEzVUhZdWVjYjRkWUd0Z3FRZC1uSEt1MGtaU0otYm9OU2VXN0dSQ3VyTHZHRXF3ZWlZMDZ1U3NWN2Voa052eHg5TXl5RTJKdzRLTlNvQ2l6Rlh0WTN2elFlbTJSczBZTHpWTHhWWUHSAbMBQVVfeXFMTkE3V1dFeXVUNndfYVRQeG10eG80MF81WHRDd2pQT2pKMHdWZmdhdG1TOGN1SElsVDEyUmNaZFZuREsxSTJuVkNGRU1nckpjZU8yd0lCTl90RzJQQmdtcDB4WUVabXZfR0w1TTlmM01tcDZVNmZVSnRPUE5jczREbFNYa0djb3MxU2hjS0NrNksySWxVV0twUFdoenI4ejMxU091YjBwN08xenk1YzEyc0l1YUU?oc=5",
           "source": "BAE Negocios",
           "date": "2026-12-18T14:02:00.000Z"
-        },
-        {
-          "title": "Los trenes del AMBA ya aceptan todos los medios de pago: las 8 opciones disponibles",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdlBvM2d1cG1SN0FOYkI3ZFNXU1BCSFgyRFE0MGgxWU83TUZ4UWtjRWtBQkN5aVIwZktkYUJRb1Ata3hfZDh6bEpxRGFZRVBqMVZ1azk2OEZGOGtwNDY2eFpQMjhTT3FaczNSRzBqVlFrMVRDUDRWZkVDdkRpVjBUaGx6NFp0eEVGaWFGYzZVQkR5NENFT3l1OWdDNDlkekliQllKM25UM3paNlBpbkR4Zkd6QWNBODkza0RxQdIBtgFBVV95cUxNUy1EYVkwcDRjMzNjY1ZUTU4yN1A0U3J1clJkQ3NGMFVBREdXdXhndFhQYzhMeTVyQklCZkpWUGU0SVhxMlpjX2ZVNGdVdnlmYTV2Tm9Md1FrOThDOE03Zm8ybi1rX1l0QWNaUkFoUjlQMkhxT1ZTeE03NS1yUEl2MVN4V3JqdGZHZUgyNTc5aEJ5bjFrbXFZaVVWRmRMWkxLMHByWHdMTmV4S3M2RW5vencwejV5QQ?oc=5",
-          "source": "BAE Negocios",
-          "date": "2026-12-18T13:52:00.000Z"
-        },
-        {
-          "title": "Las cuotas del crédito en entidades no bancarias ya absorben el 40% de los salarios",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeXRuV3BrNjR0NWVsaUJDTjU2QU10QWljYll5WEFyZVlLVHBTMkxGaWNDaHZQbVc5NUJNRXhTb1hvWHhLcHNYaF8xUTdYVkhWUm1ad1JUYkxRTUw4NlVsdjA2YmFqR0toM0dSWGdkeE05QW1nQ0NKRk1XMkhMVnlNdTRjeGZ1a2dVSTR0SEszN1BHTTdDY0haNklUOWRvUWNPNHYwTmhwUlBXaEVNQVN6NHY1bkF6bWZJbTJyTTN0X0ZpSjVw?oc=5",
-          "source": "Semanario de Junín",
-          "date": "2026-12-18T12:11:44.000Z"
-        },
-        {
-          "title": "Préstamos en billeteras y financieras: el BCRA cambia las reglas desde 2027",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUXJ5VWN0Qzl6RWd2ZS1la01YQ0I2MjJRRW5ENTh4aGxKMngtbm1PU0E1WV8xcFRuY3VBZHVMN09iVWg5YU9zLUFPSzR0ZGVTZ2N0TVpMUUlXanhkLTNtWnhYR0hsdnpCbGI3SWhfMFc3cTN6OE8zU3YtdEJxMllNWXFHek1lVms3VVpHRGRJYzNFc1czbUptcnIyR0JEb2JBRk9IckxGLU1wb05lUWJjUmln0gG3AUFVX3lxTFBONEtsVDJRLXJKNmVLYlVQbjdRQUFWdW9fWng0QlRNT0FEREVyOUlnZFM3b1Q0Z0RzYzRuMGJtUEVvOVIxQmlnQWV3QTlDYlpkdUZwMXFueGx5Q2Y5MWpOd3R4Y2ZVY1FQam5pSExYenNMTlFYQWE3RVUwcUpJejQ3c3YzUHY0SlhrbmNBM0xLNkprZmZXWFRUUWxTcktfY2EyUU1SS182Si03bkZHblRaQTBmY2c1MA?oc=5",
-          "source": "iProUP",
-          "date": "2026-12-18T10:06:24.000Z"
-        },
-        {
-          "title": "Juguetes para Navidad: cuánto cuestan y cuáles son los más pedidos en Tucumán",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbTRneEFhS0p6Ty1keVFIdEZ3Q0YwUHRDbk5Mc2dLek9vZ1ptRy1SWTUwTGg1dTgwUkJySnUxVFVYd0VvUlRsX1NOb2cwb0VKbm1kblVaUGY3RDJIREtFZnU1bHRaSktTMkJfRGUyeTc5eDhtUl9qM2ZBX0d4RkpJa0FhQmVyNldEWVlCaDFaazhQb2lKYTJ2RmZlT2pqVWZ0MUlyR3cyMUVjRE1QOVFpSmpoWkxoMGlpQ2NDOWFyTdIBxAFBVV95cUxNeUZYZUlZRlM5WVlUbXgyNUNsYkcxbkwxZUlCMWxGQmNRbXVseUFsX1ExOUxkalkxR0dyU3BzWkJPSkd0LURvRG1taG9ZbmlFLXZkSHp5eEx4NENIazU0QlgyTnhiTWhPc09Ia2J3U29FSXFRdVdBaWdjNkZSSEVzZmJZLW1VTE94MGp3elNnbUZ0Yk5ReWF6RmxaU3h2cVlFNW5DTTVodHA0aXRKcURSRE9qX2Ezd3BfbFkyUHJGNUtxazJu?oc=5",
-          "source": "La Gaceta",
-          "date": "2026-12-18T09:15:51.000Z"
-        },
-        {
-          "title": "Suman medios de pago en las líneas ferroviarias y el Tren Universitario",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPcC1IMXFNVFZ3LUZ1VEJKUGtnOVJhSndldnU2WFlvWDhEdDVUMmNRSnI4YnpvQ1BPYk5aN3dXVFZCdkpOd0lZZ1NLRnhIX2JYVkRGX293ZGl4N2VtWE4wSDlRZUtVeklELXlwa0ZndmhuNmFWZ052OWJuUXhBdWhFeHViQW10Vm94M3VacFFaZWxNZFpQZ0ZxNTFnazdVWWdjem55TXd1RTZ4c285Q2tURnlXcGthazl0bTRnMndpcjRnUQ?oc=5",
-          "source": "Diario El Día de La Plata",
-          "date": "2026-12-18T05:32:40.000Z"
-        },
-        {
-          "title": "Billeteras virtuales: cuál es el porcentaje de atraso en los pagos entre los sanjuaninos",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTjYxUE1NVldHMm5URlc4bzBCMEl0Ul9iSnlyM0VuNlY1NDlGcHd4YWxiS2ZDN2ktUE1ycjFOSk1ENVV2LUNIbVlEMzg3UUs0QnZDSmRyYWZFZko5NVQ3WFc5Zk9xc3JQTlg2WURqTkd4M0ZIWE9YXzNLUTBBTVM2Nll0WDdLUEg1SXVYRWlUNkpNalk4U1k0MGktUllIVG91UWJURDNxc1MtWUxnQkVJS0F2UHgxN3pNZ08tcVV0RTMyWGxndHBSYWxZY1o2VThrdTg3VDhn?oc=5",
-          "source": "Tiempo de San Juan",
-          "date": "2026-12-17T23:20:00.000Z"
-        },
-        {
-          "title": "RDEco: cómo impacta la llegada de Mercado Pago al sistema bancario",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVUo2RjY5X0VMN2tnMXBtRzBFd0U4ZVNGNUJ1R3hoMmJRdGpIMnBKWFVzbXZIeWo3UWg2ejQ4bXh1RXJGaDF4NXpKcERaRzAtVW5YODc3Ul9IWnBfQWhhelk3NDduS2xPaGZ6LVNIakJJX2czQzEyNWFmUkxQcFp4RVo4dGQxc00xNkFTSm5wTHRZeHRqb2p4NC1ZMFFFem9xY3FESUppdVZERG8zU1hLQTNB?oc=5",
-          "source": "Perfil",
-          "date": "2026-12-17T22:56:40.000Z"
         }
       ]
     },
@@ -137,6 +137,12 @@
       "id": "arg",
       "title": "Экономика Аргентины",
       "items": [
+        {
+          "title": "Dólar hoy: a cuánto cotiza este sábado 19 de diciembre de 2026",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTV8zNi1Sam1fZy1KbUdzMnR0MVpBTEczQUNDcmRUd1RjRHJXZGQ4azY0M21UMXpfY29NdEpSMmlPUjJxUWliNjA2NXB0eWtvMTRsazJwMkk4Y0lYYlNxNUFMaGZXM1dsMDZCakNsZXhMczZhdnVCMDZsTzVVcGQ5WUF6ZUV5VTA4WUpCWFhCM1d6RnBxbzloaTRUZmR3WEU?oc=5",
+          "source": "La 100",
+          "date": "2026-12-19T03:20:16.000Z"
+        },
         {
           "title": "El dólar oficial subió a $1.650 y cerró la semana en alza",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVjNsSVlwc2hvMFo1cFlsY3Vmb1NHNTFVQUoyTWliTno0T1dJQWNlczI4WV9FT3UwdnZvbU40eXdmbzJiaGRZeXcxZ1pEUTlRS0Jud1VUaFJSRGtyUGVtd1hjNk1mOUFzUnVnYzZuR2wtQUZ3TGxjc0hhSzdBd1hGbk1ZQ0tPc0dDTU5pSFFibw?oc=5",
@@ -157,7 +163,7 @@
         },
         {
           "title": "Dólar hoy: el oficial sorprendió y anotó su primera baja semanal en más de dos meses",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbV9qT1BaSkxrdWUtSVpDWDkzMjhJdmdtUVFNREtpZkdNRWJHcjRiUzZZUFktdTBiR0VCNHZidktUMlBJSldhbHg1VXBIQTNiX2w0LXpFb1FnSFdFeGoyTWV4aDlKM0VJb282ZjNUZ0prWV9NNmVBVC1MV2IwV0k2b3dyVE04aUg1eXBoYlpCVXZ6bUw2Z3NzUW5jN3dQLU5hektadzlrSzFfeVBUekxBTmYtbVBDbHVmbG9KUmd3cFI5dw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbV9qT1BaSkxrdWUtSVpDWDkzMjhJdmdtUVFNREtpZkdNRWJHcjRiUzZZUFktdTBiR0VCNHZidktUMlBJSldhbHg1VXBIQTNiX2w0LXpFb1FnSFdFeGoyTWV4aDlKM0VJb282ZjNUZ0prWV9NNmVBVC1MV2IwV0k2b3dyVE04aUg1eXBoYlpCVXZ6bUw2Z3NzUW5jN3dQLU5hektadzlrSzFfeVBUekxBTmYtbVBDbHVmbG9KUmd3cFI5d9IBxwFBVV95cUxNR21ucWJQTUNBOGxVVHM1NWlQMzk5ZTFMYU5DbHhBZDlRN1B4VGZTY2huRl9QWjZZRnV2S25kVlcyWjBKb3l0Z0RoTDAyQXRxNHdMTHd3RU5TcWNIMEtIWXN3YzdxcVB2LWd5bkhLNDlmN2xwajVxbXEzVFoxdVlNU0xBVmFzdGNZaWdTaXpSR1Q4TlEwbEFKcXdXU295VnBlZENackYyblBpeUUwN0RmRjlzQjlXSnpOR3VxaUZ6cDRpMUF5Qms0?oc=5",
           "source": "La Gaceta",
           "date": "2026-12-18T21:55:24.000Z"
         },
@@ -182,7 +188,7 @@
         {
           "title": "El riesgo país cae a menos de 800 puntos",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcmVmVjhiR0U4Uk5WZ0lqR0VubllIS3BzVTlVMnJVYl9pLWRjak5YUUtHc01FQW9LOEYxTG9JeFpDTnNVRUdaZTk2eFlkNFIzX1hzTWl0WXl2VWplX29zZ0ZBT0k5akhBblVVM3d5N3QwRnNSa3ZfVWUtcmFaMm5RU0c3SnBTT01nLXBzNnhaTHJxaWFsbWFNM2tlRGd4aGNXWjdZcjdmZFY?oc=5",
-          "source": "lagacetaonline.com.ar",
+          "source": "laGacetaOnline",
           "date": "2026-12-18T20:32:13.000Z"
         },
         {
@@ -190,12 +196,6 @@
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYlBxWFktVFJCTUxmcFItUjNfb3BWMGZoZjVBck4xQS1zc2NJckM5ZGgtY2pJMV83Q0RrZzc2dmxFUUNOZUZSOGpMRjFhbzZ1d1NJc3V6a05hYjdwdUtLMGhlRzRIM0Z6VFlIOEdqemQyYjhVTmQ2b2EybFlrZldZM29ib0dGRy1sTlpvQWlXcFM4Rm1VdEEzcTZSc3E0eDdBSkRMVS1GeTAtRjFSSVdrVUU2TGpKeWlGSmFSeFVtdEw0cllIS0lTX9IB1wFBVV95cUxNZVE5NGMyQkt1MTJlWUV5ek8yN2RDZHlDS0dWbXdJQnBSbmtWR1pRZXRHa0dFNlgyLW56RmZ6RTV2UldCdDllQ2Jsalo3SVJnVlF1bVYzQmxPOXBiemp2U1pOMmlQS3lqamtGUURmeGttVFV6RTE2WnNyR3BzMHNtbHJScXlVOWxtUXRUbTZUY0RablluZ19KZkwydVlxVWxXMGVjMWlCUEp4QmExR291ZkVENU14eVVBLUc2blNpUDlxZjBXMjdEVzZBZ01LeE5QeHBpZ2VrMA?oc=5",
           "source": "Agencia Noticias Argentinas",
           "date": "2026-12-18T19:54:08.000Z"
-        },
-        {
-          "title": "Riesgo país y dólar hoy: el indicador perfora los 800 puntos y el oficial cierra en $1.650",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS2lsUTZhNWNWQklpQnlnb24tbVlZRWdlVi03OU9YWkY3NkxfY21CWVRsWFhCOW9IVVNQRy1ucnlWU0xPcUdNeGU2Vk1UeUpWN2g5T09Mak5MWjJnZGd4QlFkbGRyeWY0S3NxdkVNdjMyVjViYlhrV2lQZ01leWVRUHA0bWJUSmlpaVlXbVJPLXNtcjh6RWtObTZ6YmpqQlRzcExqZFc3OUFwd3pRM3lrTkQwV1BPNnhUYTV5R0hSSjlwNmNWazg3SU5iZDMzRUHSAdcBQVVfeXFMT3NhNFpOdUVTdzE2bUhBaWI2dDRxUk45bVhrSTdYYmxpaEtGLUZqNnMzeWREbGxKci0zb0ZGOTNhMlJQdEQtalZZUFJ2b28wZDVVWVRBZ0pIV3MyelNNM3NoWFoyZmRzeXVxaGZLaWVxYkNtSEg1Tm5lLS1SYTJCNFlLRUR5RTVBc2k5RjNzb2ctX29FU2VrYXBJSDJIRGV4U0ROTENEYUZ2YzBJRzQwSWU1em1xVlo2UHBuZTFoZ0lDaUl1WkNvYU1Bdm0zd0Z2WGs2VDJoM1U?oc=5",
-          "source": "Diario Río Negro",
-          "date": "2026-12-18T19:38:35.000Z"
         }
       ]
     }
