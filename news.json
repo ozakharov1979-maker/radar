@@ -1,69 +1,69 @@
 {
-  "generated": "2026-12-20T10:06:43.941Z",
+  "generated": "2026-12-21T10:26:21.975Z",
   "sections": [
     {
       "id": "ai",
       "title": "AI и LLM",
       "items": [
         {
-          "title": "Гонка за сверхразумом, стартап в Пентагоне и машина для любви: 5 книг об ИИ 2026 года",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNjg0LTlXM2pDdklOR1lvTmVPbFJ5RnI5TnNTc1dHTjZBT2Vjam93WFl4eWkxWTdiaFRzdDBmcjNSS1ZBeS11YUc4UGNkdUpHU2FrNWZzcE9TQ3Q5d2VDclpmTjdVY3NHV2RqcDBTbWFac0ZwZUZwR0E4VXB4ZWJKQld4QnRRRDBLdlJsdS1jMU9ZLXZQc05hTFkzSUhzWVM4S3JjcVFrUWpBYloxdU1HcWo3VjhYYVk?oc=5",
-          "source": "Oninvest",
-          "date": "2026-12-20T10:01:00.000Z"
+          "title": "ИИ может забрать работу 30 тыс. специалистов в строительстве",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeDhHM09WYXFkUUYxdF9nRHdEWVY5UHBuMW05ZHo2SE9SQ0NyYWlaU2NVeWpmTGNZS2ZjRXdndE9ENHFHd2pRSlhPNnEtN2w1YjRSTkFES1ZqU0JlQ013ZmlUNDdsS3ZjeVpKY1lzaHRQWU84NE9xM3RHM0ZQNk1JYW5oV0M2RTNTdWp1eG1LS2RvelpwbkE?oc=5",
+          "source": "Московская перспектива",
+          "date": "2026-12-21T10:23:11.000Z"
         },
         {
-          "title": "Ограничения возможностей ИИ-модели Claude вызвали критику в технологической сфере",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9pN2o3aE93dF9FZWFxYl9haWpyeEVpZDhwdGhYQWk2MDdjNW1Cby1oYTNxR19wZXN1d2pwRWU3Zm1uaGs?oc=5",
-          "source": "Runet.news",
-          "date": "2026-12-20T10:00:30.000Z"
+          "title": "Более 4 000 педагогов обучили работе с ИИ",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5mc0dLY2V0YWhjYlhidGF3TTVoWUM2Qkl4RmU0Q243SEFlM0tqSUFfcmJPby00d054V3FwRk14SFZLdXFSYTYwRGV1Zw?oc=5",
+          "source": "yurga72.ru",
+          "date": "2026-12-21T10:22:39.000Z"
         },
         {
-          "title": "Ведущий исследователь Google уволился и предупредил об угрозе «ИИ-Чернобыля»",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ3hqdVBWZnp1LU1uS2hfTm0zdkZqNlpuRVc0MVBYbTlVdFhlMUxQQW9LcFpfa2hhZE10RGZBbjBZUFZBQ2R3RTE3eWNpVjUwUHRQbWNnMXM1cVBDb2dkUDAyZGJMbzMwYkIzU0hDTGZrX05vTmJQV01FaXJEZi1kaGxhYVVVUTVfLWVSemZaeDEtVklUclZSUUV3MnNuWGt3MXc?oc=5",
-          "source": "КУ66",
-          "date": "2026-12-20T09:54:49.000Z"
+          "title": "Реалии-2026: ИИ-агенты решили не работать, писали стихи и организовали свадьбу",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1XZDJMY01OY3otZlUxbkx4ckZ1VU9FMmNlZm9MRnVqY0lSeEZCenpvMGRkM04wZWZONFRVWVJCNTY4YjNlR2QweWJNTmRzY2c?oc=5",
+          "source": "Агентство новостей «Строительный бизнес»",
+          "date": "2026-12-21T10:14:31.000Z"
         },
         {
-          "title": "В Чечне в 2027 г. испытают ИИ-систему управления пастбищами в фермерских хозяйствах",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5YSm01eXp0czBESjJxZnNYSWJPbTlTSDVSV0JvbHYwT29xblZZYnZQRll5Mmh0ZFU4VXpxb2dxNHJ5LWJLdlN3?oc=5",
-          "source": "Крестьянские ведомости",
-          "date": "2026-12-20T09:40:29.000Z"
+          "title": "ИИ-модели от Open AI устроили свадьбу и пожелали бессмертия",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSWFiYjJQeHk3d0N1cHNNd2Qza09HS1pWMmZCeDlrRHNiZFN2TUFYZlZhZUhnMENIbTk1VURmTllYMjhzSzJHQXRvWGYzUk45eE9jMW1QaW1aNlhaYTIyT1plSFZzd0xVNi1JQmZseWpqcjFQYlIzd1JhYkNIdFZqUVJQbWVzOFZ6SzJUUlR4TUM2djNYLTFHY3YyT0MzWjJBVk9JejMtd2FJYU5Da0E?oc=5",
+          "source": "Русская служба The Moscow Times",
+          "date": "2026-12-21T10:14:01.000Z"
         },
         {
-          "title": "В Сеченовском университете разрабатывают ИИ для определения возраста по рентгену колена и зубов",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQb3BydWRaSGtQYmRoajQxMDFmeHlLVndxX29KM3FJSzJVUC1MYW11ZVFtLV9id0swSFJaaW0tVWJYcEhXdnBXTWhsN0lnZzFYN3JCa0RTTXB1ay1MN3l1Q0lxLTF5VEtBUjJIWVJSUUFNakNKV3NGbVN3dEo3T3RrbnF2emdzZjBRNFRSSXRFMzNCTkIwNXdmYURST1VDcWgzbU5sYmU3S1hhLVh2dXhRR2o1S3doQ1Nxc3FkbllaWVg3eEIwSGt2RGt4RXAtcW1PdmEtMtIB2gFBVV95cUxOQzhpUlBWQkM5Rkw1cnpOYmRmdmV3Qkx1OWV5TkN6RWNtZWRmZV9KQm5yNXB3amxqOHpPbDB1enJXdWhCdzNIYnhGdkRCLVd0VlpwV2dSTWNleWJrTHc1NF82OVEzWnF0MzNfQ0NWYWdGYmx1N2VJMldheHJ0OXhBOGNramxDSFFrZTlwbnRTMWZtTTFENjZQTFdiV0dqb2JCQXBObXpnQUlzRjFyZmloZXNyeEdKVWx6WXVQbjE5T3dLMFY4STVGTzFRREVpLXpzb3VDV29UQTJOUQ?oc=5",
-          "source": "iXBT.com",
-          "date": "2026-12-20T09:22:09.000Z"
+          "title": "Московскую онлайн-школу мощно наказали за подмену российского преподавателя американской нейросетью",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5UOFFVNlExeTc4Z1RQeExQcF8zUUN0aTlMT0pzRkh1MktpLUhJOVN2LVpKc3h1QVBucm9zYkFiYUM2VzA2TTBSZHgwdjFJa2pBdHUxZjBCUzJPSUVqQmpWX3FOR3pNTzlvZkp6RmZCRjAtNUN0?oc=5",
+          "source": "CNews.ru",
+          "date": "2026-12-21T10:13:12.000Z"
         },
         {
-          "title": "Во время атаки БПЛА в Анапе пострадали два человека",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BZ3ptRnRlbGcxNWZJb01WRzlyR2tyb2lvOW9ZUEhRb2dFcW5zNFR1eXNfUnBqVzRRZllWM2lUWW9hSWItc29Ubk85RVdEY3dUOEY0X01LMnM0Nm5KdXpTTEx4WnY0VHk3UV9mUEdKRTloZ1BQ?oc=5",
+          "title": "ИИ в госуправлении: границы и ответственность",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOEM3eFVrX0c4MEUzdGY5Tm9nZkIxeGJ6aHZOUHVlWnNmemlXN2pkbDdEWTVsdzBra2hLcHF6RFRNaTZ3YnFtUUx6M3ltWXlqLVNOcW1CVjF2V0pmUjFidk1QQmhzejNEdUtMUTV5aHhTM3Y4ODJIZUxYMHBKUHNyVTNCUEhoR0xhanJQZHNUcXdkS0Raby1HTmxsaEIxc0ZiT3A4UFd3?oc=5",
+          "source": "Выбор народа",
+          "date": "2026-12-21T10:12:50.000Z"
+        },
+        {
+          "title": "Ведущий исследователь Google предупредил об угрозе «ИИ-Чернобыля»",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUVFoQXlTNDRCZW1ub25SbFhwSEwwVHg4WjRtZmxkSXNCY1pRbEE4SEppeXJrSzVCMGFjeUtJRjZzUjlkM29iRWVJTEY4T2J6MHR6aHo5bksya05UclN6U2h3ZGZCcmt2ODhwbFByc2FNRmNnQUdOTWRuaVlPd3p5RXBxTkpvbVF5akFuajYyVFBhSW1tWGpyMm0xRzdQd2tmRmc4?oc=5",
+          "source": "ICT-Online.ru",
+          "date": "2026-12-21T10:08:42.000Z"
+        },
+        {
+          "title": "OpenAI остановила эксперимент после свадьбы ИИ-агентов",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGVoLWduWHY0NTZyMDB1aFBDb2E2TTdQeUJ2enlfZ3Y0bGFPb0xkN3FtN1JLZjlxSHEwc3BpV3VsUG9GdVdtVWtjVjV6MFZhWjJhM256a3liSGYwS2JuaERRcHNqQ0poWHVSN1ViUllKdzZ4ZG5JUmVQenF0UnlOc0xVbDVLWFRGTEJfRkZrQ3Q0dC1EWnJ1OFVYbVYyOFVI?oc=5",
+          "source": "Euronews.com",
+          "date": "2026-12-21T10:06:47.000Z"
+        },
+        {
+          "title": "Данные хотят продавать как электричество. В Госдуме придумали новый рынок для ИИ",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oSjJOYmZJTUtXbEw2bURnUzJMeUFHaWc0bEllN2Q2VkZwS3hQaEZmLUdxQ1hwYlVkZHNrZ2hEWDBjTWNYWnlxMnZSTUJFLUZkWjdPYg?oc=5",
+          "source": "SecurityLab.ru",
+          "date": "2026-12-21T10:02:17.000Z"
+        },
+        {
+          "title": "В Ростове планируют увеличить число камер с ИИ до 3000 в 2027 году",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsOERXanFLNFplWGlCUHZLV2tnMjBMZG50YklkSXBOQjNmUWc3NEJGY3h2eGs4cFZ2ZkZWUXdqWWRVZi1LX2h3YXFfQlpXTDQ0b2J1ZkUzTkctN3E0cGJUMGhKY1RYZWhxTjdzTUowbVREcXc3?oc=5",
           "source": "Ведомости Юг",
-          "date": "2026-12-20T09:12:27.000Z"
-        },
-        {
-          "title": "Искусственный интеллект: Индонезия и США укрепляют сотрудничество для обеспечения кибербезопасности.",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUHQ2MTBLS0wyeWUxVDdoMEF6ZXF2dXBqSDBKSElzU1VJU01sTFVyU3R2NkhzT0pDZ3N1YXlPYXNsUDFWTHhYaXZUamtTaXlKaDlhQkF0QUFQb2JkMXFRQUp1NDJZOG9jUDFDNGxkdjZJRkt4R1E3eTdyMEYzRzF5ZnBGX1FtMEIyaVNoYUNMRmlxMzZTMlJueUo2dzQ?oc=5",
-          "source": "Vietnam.vn",
-          "date": "2026-12-20T09:06:00.000Z"
-        },
-        {
-          "title": "Задача на $1 млн: OpenAI заявила о математическом прорыве",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQl9tZEF4bkxZN1o2eTNYVWRUelk3RWhNVVhNV1lGWmdlMUZvaGlpWlJ3aFRtaERJWE9aQXZoQmFCZFVjMDFGamkteWhPRWVnVjRCdVBzWHV2dUhvZkg0ai0xbU9nTTJoQkQyTUJab3ZEVUFrSmFBM2JoTXRlNF93cGFWSGFWemhCMmV5cw?oc=5",
-          "source": "DKNews.kz",
-          "date": "2026-12-20T09:02:00.000Z"
-        },
-        {
-          "title": "«С нас фото, с вас – деньги»: мошенники обманывают страховые компании с помощью ИИ",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OVGlXbG5vT3hrM2YwQUxHSlVzbDd4TC1LWHZPREtLdXFBR3F1MC02SlR0RDZ3YmdFb0VIcTI1SmlXMXpUdE4wSXQ2YkZSSXJQaElJ?oc=5",
-          "source": "Областная газета | Свердловская область",
-          "date": "2026-12-20T09:00:46.000Z"
-        },
-        {
-          "title": "Paradox Interactive принуждает сотрудников использовать искусственный интеллект в разработке игр",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE0xSFB0V1dEaC1tSFE3VUFpcjhpcFpjdHhPOGdsX3ljX2dSTmNzdGRwQUlDc1ZGbkxvWjFYYTR5blpGejQ?oc=5",
-          "source": "Runet.news",
-          "date": "2026-12-20T09:00:28.000Z"
+          "date": "2026-12-21T10:01:56.000Z"
         }
       ]
     },
@@ -72,64 +72,64 @@
       "title": "Финтех и платежи",
       "items": [
         {
-          "title": "Alerta por estafas en Mar del Plata en la previa de Navidad",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTXRVbUJNRW0wa0NPLXRZR1JWc1RNa193WVZlMWlSTHM5dFYxTU5vVW02R3ZIdFNDbFFRMkxNX2tqVWdnb1ZETS1fQ3J6UzlIc1FlWDJCTzNPbzE1eU9pRmpVeWJQSTBPV0prTFBMQmdab2Z6anFCRFczTWxOSDFTUUdWdzNTRTJ1NFVxX2JsellaSktNOEtV?oc=5",
-          "source": "Bacap Noticias",
-          "date": "2026-12-20T02:54:21.000Z"
-        },
-        {
-          "title": "De las billeteras virtuales a los pagos con IA: cómo cambia el rol de los bancos",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1hQ2l1bWFEaVR3Qkg4ZHRHamR6SjFtdnE0WVBIX0tiR25BNm5yVUdyVUNTejN3NEtEOFBoX2ZBamhjWGVmQnhUaXdwbUVBNldJX25KX285TmNHQ0U4a0Jfc1hpLWNDai10NE9IWHFfeGN2WjdFS0FINThfYw?oc=5",
+          "title": "La ley contra la ludopatía ya está vigente: prohíbe la publicidad de apuestas y limita los medios de pago",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuRWxkNnY3NFNXNV9WV1Fmb29kNG5aS3BuZVZBT203VWxrMm8wMjRBVldGcldtMHUtWVdGWVRfSlRocWlhM0QyQ2RQcUtYaFVXM3cxSGNJYWRiRldmbHhjazJERHB3MktZQWZDSEE2YUFLS21hVFE?oc=5",
           "source": "Economis",
-          "date": "2026-12-19T23:45:57.000Z"
+          "date": "2026-12-21T10:14:25.000Z"
         },
         {
-          "title": "Apuestas online: cómo detectar señales de alarma en chicos",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM2ZLdGtiaXJHcXJjNEJIN2VuaUFudXQtQW5rck8yMlNpVlBsaU1zdHRIZ1NlaVZrVEkwYms4bmdENHFBaXFCMFRCdVc5bHdqQ1VMeE9DUmQ1cXhhQURKbjkwallZcEliaGNiWTNKbmxIQ0RZLUhGeldlZFJGZjVpbmRHLWJQU3JrYzM4elgwTkE?oc=5",
-          "source": "Diario El Norte - San Nicolás",
-          "date": "2026-12-19T22:00:44.000Z"
+          "title": "Se terminan los avisos de apuestas: qué cambia en camisetas, redes y pagos",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZzhEaUlNaFFNcElnY0VKYzhaTXBwdEJjRkxzNjllMi04MXdnNzdwUnFOU2dST294WXFTdi1FaHJzTE9BNWZreFdwYXRyRkdtTWpoN0o1SE91aTAyRHZHNHZWWEg2NUlUZDZhd0FoT29ISUZoUWxLYUVxUXNRM05BazZwUUM5cjd5MDY2anBvSFFSTUpkMjJiNHJtWnNOXzJWMXlQdG53MmFMVmtGQ3E4SXhzSUFTNUlLY1lscg?oc=5",
+          "source": "Panorama Directo",
+          "date": "2026-12-21T10:09:36.000Z"
         },
         {
-          "title": "Cuenta DNI Cobrots: La nueva app de cobros que cambia las reglas para comercios, profesionales y clientes",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPd1dYXzJKX3NUTUhERW5LY0VHbUw3V29Nekpvc3NzU0c5al9mQ2RxaXBWbVB5MnFVVlV2TGVHR1hTay03R0R3dnRyOTFWZndvSWNTQUxaOHRuckl4TWdSSmJtX18yQ0NsTkc0aWF3U3JGVnVEUFFaUXZmbkxMYXZsQkQ2TFFtb3RNWHRHTEdoWlVGMXNrTm9kRVBISThOWExjemZKQ2ozTDRwRXZxUFZOZUdpQjBqYm5VSVh3TVhuWHhMR3Y4cUQyLV9ZZHI?oc=5",
-          "source": "Infozona",
-          "date": "2026-12-19T21:25:32.000Z"
+          "title": "Oficializaron la Ley de prevención de la ludopatía y regulación de las apuestas online: qué incluye",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOX0VOT2RRVGpzQzg0d2tKNTh4R3VEdnppejY4M3lTUGszT1VEclEyM3VvRGRCbkVUUG9oQ21hem0zN0hsUUtXMjFaUXJCemZDdThyRW9NczFZX1FfSGxlWlRwZUJ2QTFzX2tkUzVHUlc5aHRTWkVMMXlrOXJpZWtTbWJEc2E2ZDlFTnBSd2J1Y1VJczFaYjlVLTNBanB3eXlNaXF0U2hxNzMtM01vamRYRndHamZCVFlZWS04bzMxSkdJYWpFT3hWWXFkTC1MNExEQmhhZzcya3prQQ?oc=5",
+          "source": "Radio Mitre",
+          "date": "2026-12-21T09:39:52.000Z"
         },
         {
-          "title": "La Justicia amplía el rastreo financiero sobre Beligoy y busca esclarecer una transferencia de $420 millones de la AFA",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOeHRLdUs0d1UzdnRCQ3NMTFByTkQxS1JVRmFaSkFaM1BrUU9kTkljdVdYdVl1ZTRINEJOUjExdEtnbUM4V3V0NVFxNzNLbFhuRHRkMDRHeW1qNzRZUHRTSGJ3WS14U3N5Y3E4YUtrRWZYQ3JRdGpyTW0yQlFwb0dVX1pXaDdUM2hHSXNVeGs0bXRubnNkS29tVmhna243Q1Y2LVZZT3JqbkRkNzMyaFZ4UGwzeWtLOXZmdXlHNHVVMzlJWndxUmJTT0lLeV8yMUtoS1dGOFdLckJWc0hiMzJDX09fUUNsOVlMczhTT21IdU9vUzRp?oc=5",
-          "source": "Perfil",
-          "date": "2026-12-19T18:56:37.000Z"
+          "title": "El Gobierno promulgó la ley contra la ludopatía: qué cambiará con las apuestas online",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQTNzMmctSHZTRzU3UWlYamtiQkNTalotWWRqNGU3ZURVZmdETkFWNUZhWVhjSml4OWUta2ZoUWRsV0ZnZTZFcHpsMVg1MVBMemFlajZkaXZISXBZT3lBN2JvV0V5TXBESWR1TmRaNkNUZUpRMGRfdy1NYnlsVFItUkpZaVdoMW0xRlFkUUdoYk9fcHNNTFFtbFFzaU9RNVpRTUpCMGxlQTY3d1RRUmJkMjlvcXlMMldsaHV3MVo2TWdGSWs4dXU0a3YyTGdkTWRuTGxaSg?oc=5",
+          "source": "La Brújula 24",
+          "date": "2026-12-21T09:05:39.000Z"
         },
         {
-          "title": "Navidad 2026: descuentos de hasta el 40% y cuotas sin interés con bancos y billeteras virtuales",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbm5iaVhYanRXQmR3NmxzN0xwNFQ2R2JlVHFzcm1USWVHUjI2bU93Z1ZmRlc3TmNJLWRFU2U2aTVtMVJ6SktuSzVfcVhkMmk2dGp1Z0NFdjVOTGQxZkxQYTI4dTVnTEQ5Q0Y2SFM4Tk0yNG95TzZLbFZYYzBIczZodzJHdGE1aWNfTF9feEVEYjBkVHdGOTNFVEdkaEhfdnkxaTVteEhrNEhtMl9FaXQwbnpCRXNacnV0UmQ0dUJMbXp2eC1ZX2JsdNIBwgFBVV95cUxPbjFKdmVTS2szZGtLWW9jS3h1R0VsRDJmUGkyelpSMmlJU0l1eHdOaVdVX3RuVlFSNS1CaTVpVUJWWXZ6NkpjenhJWS1lTy1tWHI3ZE9fMmpVS2JaSXoyLVcxV0FINnl2VFpYWVNFTDZRLURwbDItbURZM3NNVWwyYnczLTR3bmk0LV9acDZORUZMcGlqb1JoX2N3bU0yaC1PS1RodnFqcUVqTXlLb0tVaHlrTjgtOHFpbHB0Z3dPcWJzUQ?oc=5",
-          "source": "Elonce.com",
-          "date": "2026-12-19T17:14:56.000Z"
+          "title": "Ley contra la ludopatía: prohíben la publicidad de apuestas online",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRXdIc3B6c0kxN0NPdzNMamtWVnpRVk9CU0JBV1lpanJ1dTB1TTA0NUlFOUVBY3ZBeTRkRkxUYlhzN0hTb0RSb2k1ZDA5SVFmZWhpTzV0QWVTN0dBVXRpbVJhWmxVTXpGS2lmWXBtYkc5ekF4dDE1dWFhVDBTWFozNWN4d2xraHdTSHlueUlsVzJUaVp2Ulo4QmdDdW40ZmpZNlJ0WUtucEk3M3pSRmc?oc=5",
+          "source": "Impacto Castex",
+          "date": "2026-12-21T09:00:05.000Z"
         },
         {
-          "title": "ARCA controlará las transferencias en enero: cuáles son los montos que debe informar cada banco",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaC1xWWctWUVnakw5ckpkbU9LRWtqd1RGWWtCdHpMSlZPTG9rZnJTcm92eXpmQk1oOEZQTFdRdGdqWVVxUFF3OEtBT2VlZ1BIaUI0TE9nSk1iWmFuN20tRURmei1XTjRRLUpEck0yTjlkb1VjUU5BaTRUTVFGSkJUWTVrcjV6bG9VODJmRGROYVFfMGlGcVZwTXBhR1J0R3lYVERqUTFkNUJDZDE2cUJ3ZVB4cDhNQnpIM0d0RWZaY2tRM2lwOFhLR9IBzgFBVV95cUxNRkNmZWhFSUNyOFF2NV9INDlzSE5YbnhxdHk0eWZhdGl5eGNuWjJVQWlFZXg0dUNnMjVTVHVwdEZFdGVZVVlpTEcwaWdDMV9saVpRLXF5OFZrM2FhbzFRbkJpZzRlS210ejE5OXJwMERNeHRjcG53SW1USEdLQkR2YkNOWG01cVpuZ0t0YnZBLXl2Q2h3UHRDb0hnazdFU1ZGTDBKdDRwRzRYRThNUENLSEtyOHlNbU9Bdzl6UWw1ZEpXTVFZbWtianJMZHRVUQ?oc=5",
-          "source": "Diario Mendoza",
-          "date": "2026-12-19T15:52:00.000Z"
+          "title": "Promulgaron la ley contra la ludopatía: prohíben publicitar apuestas online y exigen controles biométricos",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeVNVSzJOS3A2d1VBVmtTSWFYaUhhYzZxOXZ3dVFEZzdzcXplSWVMOVI3UW8zWGdCdGNiNkhrOHlBSWtkWElxb0t2SUtyeFBvSHItem85a09ZMjMwOHBzdGQ5TVVyUXI1cTFOTlZWdUQwT2lsN3hFQzhiYmJ4anFCVXY2eTNEdkRRWmhqMExpN2xOMVpvdGRFREc5VmNLeUM0TTk2d3JXSkpjY0VSdHhFa2NoQVdSVkZUalhPMEJIbUtCdVllYm5qMnZJZS1jUEE4S3c?oc=5",
+          "source": "Diario Neuquino",
+          "date": "2026-12-21T08:07:41.000Z"
         },
         {
-          "title": "Aprobaron la Ordenanza Fiscal 2027 en Ituzaingó: de cuánto es el aumento previsto, con actualización por inflación",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWGZYS3NqbEo0U3BLcmllRWdCYUxVS2lYaVNuNHJZRExfaElCTlhDZXNMNVB5aHJMWDI3V2tpZEhyMGQ4OFVZRnU1Z1pGME1ydGpqSnljNTZUY2JMeDM2WVU2NGpKQTNFdGV2NUo1MjhfT3ZTSy1hNXVNMjBCMmJkOHF6ajRQYkEwUjBiNVdaTkt5TVFqdXh6ZDF6WGFod1p4ZG8tNGoxNkdkdGFiS2tJV2tqOW51bmtjVExKN2VETnluM1FwUmp2WDRuOFF0QzhKamF2WVd2LXFpY0VsOTVn?oc=5",
-          "source": "Primer Plano Online",
-          "date": "2026-12-19T15:45:52.000Z"
+          "title": "Publicaron la ley que prohíbe la publicidad de apuestas online y qué cambia para los usuarios",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ1FoT3htUW5nOWJ1MHR3R0lfTDJibkZyQldEOE5LUC1HUVlXdWYxZy15ZGZEeTJPa0p0d0txemlGNXEzZERyN29jV1VlVTQwNnRPRS1YcDBaZ2VYRWZzYmFBMklObGxVcUJlcFRHdnF2UjJaaUFXUUQ1WUJuRElyaGkzcnFVWEpWV0NOQVdEOUhhemxxczdFT3hYYXdOYW1zZmhTMGp4cGVBTUVwUmI2RXl2dWNzTFNBSXl6MGxB?oc=5",
+          "source": "EntreMedios",
+          "date": "2026-12-21T07:02:16.000Z"
         },
         {
-          "title": "Navidad 2026: todas las promociones y descuentos de bancos y billeteras virtuales",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaW4zcWYzUTMwc1VHX1l5VmpKWEt6ektNR0tvbEpqUnlKaElibmRQQ0Q4TnUtZ0xITV9FeDlTTWpyUElFZ21hU1BwWEd6M1BNQmJ5THZTY1VzUl8wTVhWNnExWWR5aEtLRHFiYXBxd252MHM3R1o3WFViQUdWd1F0cy1WLXFjNTNidUpPeWN2Ql92Szh2b0otSHdZUE1jZ05CR2NZX0VmYmNvd2NTRExlS2Q0eXZFUkhTb05QUm1tMDdMNHAyMlo2WUtR?oc=5",
-          "source": "La Nación",
-          "date": "2026-12-19T15:27:00.000Z"
+          "title": "Ley contra la ludopatía: las nuevas reglas de las apuestas online",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObXVpTm1ZYzVtWElobEozRWRKeVY3MzdNSEt1ZnhFSVRoQ0wzMVQxNmJ4bk5WMGk5OGpkelE3OThyU211UEhDSFVMUmZNMlhPV29EdmNPNVk5YXhNaEphTUFLdFNZYnhQVjZ1cmJiZ2dRNndhMnNCUHVxMHF1R0Z2Q2JDN05McGNncGQzOC1TSXE?oc=5",
+          "source": "Opinando San Nicolás",
+          "date": "2026-12-21T06:36:12.000Z"
         },
         {
-          "title": "Villarruel lanzó créditos a tasa cero para empleados del Senado y volvió a diferenciarse de Milei",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX1d0OHgtQ2NBdzk3ZDVzLWdNbmVEUXoyNkREOHItclB4a3ZvRUU3MHJSNHM0T1ZCRFZDNlF1RW55a0x3LVlHNnJvTXYwaUxHQkIzRjBYN2hmQ2VWQUdTVmlMdVMwRG5hOE5JVmZYNHd5RFpLNm12ZUY3a0hjNllUbzRScjBLSVBjb2NmbVZvWmlSUDNtelYxZUFRVXRDN0FDOHJVSkNTRG8wZ3p0NThvXzNPcDQtaWNXV0thNk11VlVSMVZGZ3haaHlB?oc=5",
-          "source": "DeGremiales.com",
-          "date": "2026-12-19T14:19:50.000Z"
+          "title": "Ludopatía: oficializaron la ley que prohíbe la publicidad de apuestas online en todo el país",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc0JLZGRSQkZibEZndXJLQU02RzRwc3RhUU5qV2tVS20yUnNnODVuUUt0eUJBTEcwMFZHbEVDN3dDRXEzWlpSQnkxM0FHUFdRaVZ0ODJ6QjJWSDFMaDNDcE5tRzlGMzJSZXZ2R2I4NEJfVFBJNUNFdUlsVE1reXg1c0Q1djFWeVMtV3Y5NHVuTWFqdXlaYkZYS2xwYlNyTFBfVEFUNnlOamdDZkpkWnZYcXZkT3V6azdPY2lV?oc=5",
+          "source": "HolaSalta Noticias",
+          "date": "2026-12-21T05:53:29.000Z"
+        },
+        {
+          "title": "El Gobierno oficializó la ley contra la ludopatía que prohíbe la publicidad de apuestas online en todo el país",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQnZUWE1kbzBwVFVYM3FlUEhpbzR6WEZyNGp3YkJUUnlMTWM4M2NpWTJvc2FudU1ibHlMSVZWZ3RrSkVMYzRwME8xQTBJNkpRbWFVM3FIa3l0dXFBUnc3LUhhVllsdjJNaDlNV0xIY00tU2oxM2xjQ1htZGlpeU9MY1JjQm5aUDVjTXI1cmVISDI0NUZoalZ3c1lEakFCLXJ6SkhtLW5QSnFBdFNzV2swZmxxNGNXcGNIbTBUMFllRHAzSjJWVFhfWGE1NGgzUnFZX3dQbVNUY2J2a0NKOHNYTWE4a9IB9wFBVV95cUxOV0tLLUhQTkMwNUE5em9FUnFyY0pWWXkwV00wRWVGalNrOUNWa1ZwVVRxWWY5a3UzWV9mUUp4R0NZd2xMUnB6V005a0xXTnFvMXhzUGJ5b0JJNGNYN1dvVjNFaU1qVXV0YjhocUJFczJVY1hTTFd0ME9IMzB6S0VyeWxiUmR3QnplMTM1Zktsek9zQ0xRelVCd3BiaDMycGxfTUJXN0VNQ3p0dmtQRnpScTFyVmJmcWh4cTB6V2dGc3NJZTlKRl9WSm9zUU9jSk9yZVA4TEpTVGF2WFZNdzVSQ1dKbFFMc3E2dTBWZnlMM1pYaGllZWMw?oc=5",
+          "source": "TN",
+          "date": "2026-12-21T05:19:25.000Z"
         }
       ]
     },
@@ -138,64 +138,64 @@
       "title": "Экономика Аргентины",
       "items": [
         {
-          "title": "Dólar hoy: a cuánto cotiza este domingo 20 de diciembre de 2026",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUDJlS3RWVlBpZEJhMzJWd2I4UjZZdWRyTS1oWW9lRzZvQ2NSbnJlUnVSYVhFYjZ3UGR2OUw1SXJZdmZlNGEzMWdTbzljUHMyUUZScU1hZWgzR1hEdHc0R0w4UHJ3XzlCMnVITWdBRzB3Z1F5ZkIwdlBGWVgzNWNNeGUwZnlXV2FPZ19IZi1MODdzUzBHb2d6NzdQZV9EOTJq?oc=5",
-          "source": "La 100",
-          "date": "2026-12-20T03:20:16.000Z"
+          "title": "Dólar hoy, dólar blue hoy: a cuánto cotiza este lunes 21 de diciembre",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQb2owZ0g3QmNSSEQ1aG1JZTg0NFZWMnNkOXliUjVDZDdpbnZMWUVGV3VRc3ZPQ3FfWjVfcnE4b2t6ZkRURnd0eDh5QUVIZmZaajM3aTB1dC1xZVBvS3JBbGFHZ09jejhkRzctbHVIbW42T3JxV3o4ZTYxZWVnWW1ZOHZaY2VZckhqSTAzX2JvRTFNYzBNeXdkSHhZV1R4clJwdGhDaERZOExqWW44cFZ5ZlNzNWF2UXVLQVFjMmtGWDhRMzRI0gHKAUFVX3lxTE5DdDhveXBpcGg5NEg1bVFoY1RLSGtuRnowVUtULW5QN3l3eExVQmYzM21FczRfWlZmTV9HS2NuUUxtVlBzY2RwZnR2a2VtTlVIMWdZRFJCbURDTG56NV9jWmhCV2xaLUVEaVZCWWpDdHh6TFFwb05kV0dNVXN3VmxQTllXeW1RUVNfbWdGUmpzVEZjM2pENkRpRGg0X09jdXRuMmNSSXRsWW1Ma1lrYXJCMU1KbTBmMUJfWDM3cXNTVTlYZ1RhMnZWT0E?oc=5",
+          "source": "Cadena 3 Argentina",
+          "date": "2026-12-21T10:08:33.000Z"
         },
         {
-          "title": "El exviceministro de Caputo pidió levantar el cepo cuanto antes y anticipó qué podría pasar con el dólar",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNREgzU1VpRU9WOWFOSWFLcUJoVE1KNlFYME8yMHpDeXZFQmhTNWVSMlpxaUJBOWx3WFdwZUtSMmRKX0M4bi1hc0ZWQ0Z0NGxQbnQ4NzhyNjlFRUY5WHU1N0I0Ukx0UlZHQkxWTkNqUTctSEN4UWhFTXV2V1pwcmw3YnNMeGJSMXo5dDdXcjZLb3ZmWnZnYWY1cTNBbTRHbTdVNmZwdnFsODlLeUlQMmtkMVZfZDQzellyMEExcXBpc1pOeFhIZVRFT2VoOTEyZ1RscjZMTUtmNA?oc=5",
-          "source": "laGacetaOnline",
-          "date": "2026-12-20T00:32:00.000Z"
+          "title": "Dólar BLUE HOY: a cuánto cotiza el 21 diciembre 2026",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeGlRUk1VUTh6dmxlTkE5UlFtem1qUjVCRE5WWGxhTUtQLU9ha0V5Wm5NNDlUbmhUc3g5TlcweDNWa1lrRTRkZ0xPV1NwNGtycHRXTXA0aENxbVQzSWtNQkRGWm8yeFVJYVFPRDBiR0dWVGVKbklibllCYjk0NG1zY1R0QjJyb3do?oc=5",
+          "source": "Infocampo",
+          "date": "2026-12-21T10:00:57.000Z"
         },
         {
-          "title": "Mora récord: 6 millones de argentinos no pueden pagar sus deudas",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWV9teWdrMVo3bWxlb1RreWdIVDZPeEVwRUFuVXhUaVFVc0VjdjFBaE1rTUpfaE1QWTZydFhHMHBBa3ZHcHcxLWhNNVVIcDdMQkNDZEctbThUdkRHcV9iX2ktSzV2RTR2NXN1OXdUdU5sczVSSWE2RVN3SWVRdUh3dmdSZGxOZ3BmZ2owaW5mV2tHczA2MUdkVmdlVG5ITTNuYUJQSldB?oc=5",
-          "source": "laGacetaOnline",
-          "date": "2026-12-19T20:32:30.000Z"
+          "title": "El dólar oficial cerró la jornada en baja: cuál fue su cotización este miércoles",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMGNCSzZKdnZzU2d2bTNlUXBSZ1lBZXpXdnFPaUZvU0FrWXpDb1pYZl9ZTVJuYnVtYXVrdEg1LUU3SnNWRDcwNnlaMzlGUE5aRjZKREFoWDVNekdaM2ZfZ0hFa0tna3VMb29NOElkV0QxeDNJVlRQWDZrNWRmTVlTQXdzYWRRWW5hdjlSRTJCUXB5MF80NE9PVG5sTW1zeExMYkR1VWgzQXhDWHdWWDZnTElOQ2ZZS3pBVEpuZnRNU3B6MWVkMGpLcXh3Sk3SAdIBQVVfeXFMTldYUFg3OXg4c01DOFJBY0dZM0pzR005RTlaTHlOTUwwV2pSbDh1X3gtdzhzRXdDWGdGTGRkdE5hdjVmRy00RUE5M25zdzlqOEFtNGlnS1JuUnQzZThUSjQzb1ZMN3J3dEJNWEhibHRpY2lMTnNIcE83U1VGSW03ZTY5TnlDS0xKTzBFQ2VGdFNzRk85emtwS21UMnFPVFZpXzJzQXdjYWo0V2M1OWNpVjV3cHRqNTJzdjg4Q2tOemJxdmpjY1lESXpPUnpQczZFS0l3?oc=5",
+          "source": "Uno Entre Rios",
+          "date": "2026-12-21T07:00:57.000Z"
         },
         {
-          "title": "El FMI condiciona el fin del cepo cambiario en Argentina",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTzg2R3MyQWtCdUlPazcyNG9xSDZXTkoyQnA1MXFLdzY3enNKOTVadmdlTWZqQk1mOVlCaURXbFZlX1RwQ0ZQYnR5WWJMVllCRUZISkphaWd1OVhlRWR6T2R2MnpxTUc1YWN1SGJRcXg0UDFOdFVNTEVWV1lQaWFJOUZLYVAzUUp1MjZRTUoyS0RYZ0xkYkoyS0cySDA?oc=5",
-          "source": "laGacetaOnline",
-          "date": "2026-12-19T20:32:15.000Z"
-        },
-        {
-          "title": "A cuánto abre el dólar el lunes 21 de diciembre",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYmRZRnQxMjR1S080RHlNUjFQNFdweGhQSmNIM3FiOVRSOWxpZm9CZG1qZEc5YVliTDlvWTVjV0hBNUxWbm0xekppTnNodVhXcE56QnpmUVp5UTRVUGd2M016YW9uT0I1NDVGSUk1My1rMzJEUHM2d0RxdXB6YzAzaTlPMnNXVWdPYmJHTTUzWHpSN2kzZ21DWXVhazhqdkk2cXNJdEhR?oc=5",
+          "title": "Dólar blue hoy: a cuánto cotiza el lunes 21 de diciembre",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdFZaU2RRNm1rNThmQWxmME1fd2ZkVktzbEc0c1E5UjU5ZXFaWV82MUtCZEpjTS16Y1hJc0J0clBUX2lwZ2hUXzdjWmZTNFpLWENxVG12WE1DVnhuRU9WX1hiYUdORDY2MTdWeGV6enpvOTlhak95d0l2UXl6UUpqNm94YzNrS3owYkFvOVpEMW9oSkdibFRPRjR5U2lKN19TTnNDa2ZQN25kNXFVM2JhZA?oc=5",
           "source": "La Nación",
-          "date": "2026-12-19T17:11:00.000Z"
+          "date": "2026-12-21T05:00:00.000Z"
         },
         {
-          "title": "A cuánto abre el dólar el lunes 21 de diciembre: oficial, blue y financieros",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQkJPZ0pyX1BBUmJVSkhKY1ZsZUVJNXBZeUJ6YnlHeE9lbGlONnhXcmhwSlhtWmZqUzcxTFRyTm1JMzRJSkUybml5eERDN2pQQ1FySHI3NU0zX3NRVTRLdU92OUl3aXhkQ0s4NGEwek9JQkpuNmRfb3ZmakNzczNFQ3Jlem9QUndDU1E4ZHpTX2NxSkFMT3dqeVd4NzBwRU0zdHQ5UkIzWHV4TTdrQm00?oc=5",
-          "source": "Rosario Finanzas",
-          "date": "2026-12-19T17:11:00.000Z"
+          "title": "Dólar tarjeta hoy: a cuánto cotiza el dólar turista el 21 de diciembre",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV3k0RE5WcDQwQ0M1ZFc1bG9oMFNYdWU0R2FEdDYwZVI5d2dkcFVKMEpEUWpLMFp5TWJwcXYzdDV4azhkNUFMUHVoV2MwcTg5VkhiaDgwdUdUU0g1aW9WOVZ4dTB6Si1DT0N4Q0NHLXNvb0lCakUxeXdrMlVJTzhES1NHVndMWEE0WUxQSEZfYnhoTXFyNG8zWERKNHBEUWhLTVZiejBmVndMVzFva0xrbGlGaGlvanpHa1VFMlU3V0VxQ1k?oc=5",
+          "source": "La Nación",
+          "date": "2026-12-21T05:00:00.000Z"
         },
         {
-          "title": "La empresa que opera las centrales nucleares del país lanzará una licitación para sumar un nuevo reactor en el predio de Atucha",
-          "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQWGJXMmk1aWJBMGtrTHJGNEd0OFhKSXpHUmVReER1UTd5WlJUZWtlYjlER19lZjZ3VUhrQVkxMktPREFKN2F2dS05TXlnOXJ1OVVHT003WnJLei1xYkdjOWdUdXZLMVo5enI5RjgyTWxLR0lFSnlFUFJQUWtXQUhHdGlEM000QzBNY3hQT3Y2R1J4eGVGdHFZaG12NlhVLVhCTHNUWHBUNlV0VzFwS0p3M1Y1TXd6RDI3RlllMzFleDhwaHV2LWlKWENzcVNRYjdZMHg2amFrY1FiNUg3YnhDaUlQVzcxTFZMQUJBVUJNdHEtclZXYk9lcWlR0gGOAkFVX3lxTE4yRjdIT21lal9Db1Jwa3pHaFBNekFLbWxqSzBtdktRYjNQRlRqVDdWRWVDYk4wVHNMT2dDTE1UREY0SFRxNUlVNWQyWDJvcEIwbW5DbmJucU15VnVyaTZETjdQdHhUa2JQZFFTckdpS194ajBsQjlWeDBQVjlpeDFhaVFDM01EQ2FKak5oLU9ndEdYQkhHaURhS2Y2TDJ4b3R1WGY1U1dBTnhHZ3pnYkt2cFdjaEtRSW1FSU1pYmJhMUg0bVMydEszc29hazBoT1h6Ykx3SHVQMlNpcWlTRXFtZ1lESjlleE0xRkQ5S2tkQUVJQ1ZENnRnNkx1dzk2Y1ZpcjJQdElmMnl1VGMwUQ?oc=5",
-          "source": "TN",
-          "date": "2026-12-19T15:00:06.000Z"
+          "title": "MINISTERIO DE ECONOMÍA - SUBSECRETARÍA DE ENERGÍA ELÉCTRICA",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UU3hnTEZfbEItTGhuNlpfUG9YRkp4Uk5xelM4M01ULW9DTXdHQjNsemJ2X3JWZHViRHg3UEJSZ2h3ZXE2aldTZWdYLU82bXJKQTRMdkpOMlRMU2hpeUlGRVktbldaMFhYWElWVU1lOXFPTm5tbmpybWdB?oc=5",
+          "source": "Boletín Oficial",
+          "date": "2026-12-21T04:18:48.000Z"
         },
         {
-          "title": "Euro BLUE HOY: precio y cotización de este 19 diciembre 2026",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVDRobkFqNmJxVEI0OHExb040aW9JdnFBVlNYY0pEMTFBM283LUdBYXBlZ01KUUtYTUxQdjF5UDFraFdGcFVWcFdBU3EwNW1wbjk1QzlQRkxhdWVwVll3TGtyeHZUTkQyblMzQVNLU29ldVQzeFVIaUthbGFKXzluenBRbVU5dw?oc=5",
-          "source": "Infocampo",
-          "date": "2026-12-19T14:35:07.000Z"
-        },
-        {
-          "title": "El dolar oficial cerró a $1650 y el mayorista tuvo su primera baja semanal en el mes",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObFhGTnVHX2NTNER0RktVTWFLdHZENVNXbWdFaHYwdnk4TDRwYzZMdnRkUHZTcTg0Tm56NGZMS0pDR21hQUQyNTZYX0pNMWFIMkdacC1FM1YyOXFBQTNXN3I5Mzh5dEdHaXpkMHMtd0ZjcWZSd2l2ZHJuanhTYXlCcjVQVFE3YUFMODF0ZWRQRTd4Z1hROFA4dENtbW9iMkkzSHZJTmFXVmExd1lsbUU1cC1heHQ5SmNSWS1QRlBNQQ?oc=5",
+          "title": "Dólar hoy: a cuánto cotiza este lunes 21 de diciembre de 2026",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWlZLU29jTkNsZ2llYkRMR2ZLdUVrenpBWEZEc1ZwR2J5emVlNnh1RUVMRWFfcmJXZ0pZbk5QMW5LdkNoTDBpeWg5bS1CUURfQmlmMEVEaVgxTlBVWXhCZE9SV3FEekJ6VFN6N3Y3ZkJrS0tIS1FJdW9WVXZvMzA4eDczMXFlYU1YcnlYYk9UbU1vWV80azhtbDdhUUI3dw?oc=5",
           "source": "La 100",
-          "date": "2026-12-19T13:55:08.000Z"
+          "date": "2026-12-21T03:20:16.000Z"
         },
         {
-          "title": "Dólar blue: a cuánto cotizan hoy en Córdoba 19 diciembre 2026",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWUpxVVNmcDNua2lHMFFZbC0wNlo0UGMtdHh0Rm1LaGVRWk8wTmxCaVlqRjJZdEF5eW5jQ1ozNjgzclZQc0lFSzZjbDFZdk9qQVV1Sm9vaTM5OG03S3BXNy1YaGFlTlJKalA0aTA4aEtCeUdCNXphNFRsRzdwckQzaU5CbkxCb1VDRkwtUUxlc0RYcVk?oc=5",
-          "source": "Infocampo",
-          "date": "2026-12-19T13:10:07.000Z"
+          "title": "El Gobierno busca blindar al dólar de cara a las elecciones de 2027",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOOFFacjVlX2FwUF9vbVJQcW1PamtXNjBwOWxiR3lTRXJITGw2VnVYTS1MVHNfdHlXZUNLOEV5U3JqVDQxSGlFNTI0blMzTV9zbFV3bzZaREpkMUs1ZnFTTkZVem11TUt4LWNPb2k2WU15UGpWZ0xEb1Y2U2k0eEZLREFvRC1WaUowcmJaRk9HM3lLU1RGU28wTmpYQ2Z2ck5QQjVJTFpiR1RDZkNIRUhRZXIzLWZtR3RsbkVzNndwelNEN2xmbVpSaG1pWXJxOVZzeU5BMi1FTQ?oc=5",
+          "source": "Diario El Día de La Plata",
+          "date": "2026-12-21T03:16:49.000Z"
+        },
+        {
+          "title": "Caputo confirmó el desembolso de US$1.800 millones del swap con China y habló sobre el dólar en 2027",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93aFJod0dhb0lxbnRLNHNlWnJGWXVqaktUNE5uSXBJYUs5SG53aEtHUkJlZ01zdVpnWUFYMlhILS10RVpEYzktN3UwblpvN2c0cEU0d19OVmlHQ2lhZzJuX2I3MzQ0bmJGUi1PbjE4alpZeENvX1ZF?oc=5",
+          "source": "CFIN Noticias",
+          "date": "2026-12-21T03:14:10.000Z"
+        },
+        {
+          "title": "Desempleo en Argentina escala a mayor nivel desde 2021",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY0IySWQ3aV9nYzltZEJEWDB6R3c4cHEza2cyWExUSFp0OC1oY0tVWGs0U1Rna0FHb1NBMWNvUjVKSVZ5ZkYtTTZ5ZnFLd0JvN0k5YVRrb1JUeGJFYXFLRjZ3SmxfSjRtRHlDRUE3enZtWWtWUWpvWHVpSTdZbC1BdVlkSkZBbHpkWWs4VlhfZ2ZVbU10M29IRkQwc0JuZmNhV1HSAacBQVVfeXFMTXpuMlFSZHJhQ3pHZEstc1NTcFNBNlMzaWJkeWtpQms3MjBGTFQxaGF6U1dXcU9rcXZQWTAyMmRweHRPazNfODkzU19QdERWQmZSNHVUZl9NcnlCdWRFNV9ka213OU9Kako3ODZLZVRZaDM5cE5Lc3BGLW1NM2xPRTJGR3dYcVNGcVp0VlBaVjFGaEp2alJYQzF2YjRzN05wM21tVVcyRVU?oc=5",
+          "source": "El Economista",
+          "date": "2026-12-21T03:07:25.000Z"
         }
       ]
     }
