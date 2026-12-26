@@ -1,69 +1,69 @@
 {
-  "generated": "2026-12-25T10:20:28.505Z",
+  "generated": "2026-12-26T10:08:42.452Z",
   "sections": [
     {
       "id": "ai",
       "title": "AI и LLM",
       "items": [
         {
-          "title": "Индустриальный центр цифровизации Айтеко и ВолгГТУ подвели первые итоги совместной подготовки ИТ-инженеров для промышленности",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUDhRRHhQTTJyX2VIUnVjSVZjcmk1WU94MGxUemFZMURhcHBQSE5yLVVEMGREUGpodzZrZTRpb1UtU29mTDZrcm1kR3IwTlFub0hiTUpDRGJBcDM0NlUwcHppNzdSUVBOY2MzUlU0VklrdVJncDdJS0ItOS1FcVVVYnpoeWdLdFJjX1I4OHltWndORVV4Sk1GTXZGYjRqMks1amlpU2NSc0FKcXhvS1ZyS3kyVVJaQWt0RE5LUktGTGJieEZw?oc=5",
-          "source": "AKM.RU",
-          "date": "2026-12-25T10:14:24.000Z"
+          "title": "«Яндекс» неожиданно высказался о приоритете российского ИИ в ключевых отраслях",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNejBsOVpQUEVGbUtyUW1Wamp4N1ViQlFKdkdycGxhOXNzZllQNWxnUDBJV0cydjktMUQxOUQ1X0xRMC1sekk4MGF2emlxZV80Z1d6bWNwY2ppYkVvQl9ycDI5aGRISG9zZ19say0zTDlPWmxQeVZOY29RbHd1RHN4VVY4TmxCOGZHVlF2OGxyalFtZXBRdFZJeVlQb2pXeVFnWVJWM1Q1cTl4dVcyLVJYcXdNRHBXOU810gG-AUFVX3lxTE5JbnFuZEktazZRS3pYZXlabGVCLXlGeExQa2lmaFFVaXhuUVI0RXFGdjhMcFdPNVZhVUpmbmRiQmhTb284UlBWZjdIanZ0MTBZQl9aWHh0eXpfX1FTNC1SVUlyZjRLTFF5WkxkTnVwSEtXbExrYTdEZGlxb2tyR3ZlMGFTbTZ4dE1lWEFqNE1IT0VfbGRrTmw2amtHOGYzdWRjX2pFS0E5d0NWVk9YMDN0NUVaRUVxNFI5d3ZxSFE?oc=5",
+          "source": "www1.ru",
+          "date": "2026-12-26T09:53:00.000Z"
         },
         {
-          "title": "В России намерены использовать ИИ для проверки ЕГЭ",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOENCMGJXTGRzQk4ySjBndVpMVkdQcWM1Y2tYQWtHRllfMVo1Q0p4QWhsbWUtZ3dJTVBxNk9jcW0wQ3BEZUxNSW1MdFJVYmdaaURoeGViTF9GcUY5eS1XcHV1eUpWYmVrRjQxZkIxMmV6Z3lFZm5xSU5rQkd2QzkxVnZELW56My0yVXBtMzRMZzdlcG1UaERsMkM2RFo?oc=5",
-          "source": "rosbalt.ru",
-          "date": "2026-12-25T10:10:07.000Z"
+          "title": "Треть застройщиков России внедрила ИИ-агентов для рутинных задач",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUmEtaUYxd2tJSzNiNzRWNzQ5X085RzVReUJKT1lpVDRvM0NrUUc4NEJYWjJyOGJGd09wX2dfM1FQMTJUa0NsUVQwY1ZpenRHUG1UdEMtQ01uZ0JEMGt0SkRwT0RhTUhWTXFaYTNMcjNJLUhtZ0VvRDJvazVGWkRQb3BRZmwtUQ?oc=5",
+          "source": "ВФокусе Mail",
+          "date": "2026-12-26T09:26:33.000Z"
         },
         {
-          "title": "Роботакси и ИИ-сервисы могут получить налоговые льготы",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdlpkVEtLX3ZwTnFWanBRSEhIcTh4bG56YkJwa3Fkc3NaNW5OR0xRVHdsRGgtRTh4ak5fbFQ3TXFKWTBGMjZudXdETW5zemNkU1pvQURPcF9XemQwMHAxUUdtbTBVOTFLOWVWN3JKdWZ3b1h1WGYwVC1oT3NCYk1DZElaUzdld2RFSWwtLWRXVzJ6UUZEbDIzMVJVYmktQQ?oc=5",
-          "source": "Мойка78.ру",
-          "date": "2026-12-25T10:08:14.000Z"
+          "title": "Минцифры предложило включить ИИ-помощников в список обязательных программ для смартфонов",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdkRTTUQyMWdRVTJwVVFvXzlvbWxPLU5EcEI2Tk53cHhRNG1HQldSNUhwYlZDQU5BQXlueTFVQWR5Y0xOZUlxdU95MGNsLWdIUkp4NkRJRHhTSml1RXFBWG1sdzVEeTNBeEFwTnVpVHQzcjdVb1lUbEdpdERWdXYtR0tGSEc3MnhSdGdreGx2dHpDa3FYeGpURTBQSnBVcVVfZkxOdmtvS0dZSzJFS3dodmN5a3RoYU1VM1BXLUdCdy03Qk5ocFpPblVWREJCbHFOc09ndTVyTEtTZkU?oc=5",
+          "source": "TKS.RU",
+          "date": "2026-12-26T09:16:00.000Z"
         },
         {
-          "title": "SpaceX открыла запись на Луну, ИИ от OpenAl сыграл свадьбу, Альтман готовится к концу света",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNai0wZjRFb190ckMtSFJxZ1Q5ME80QjB5UXRsMVdhTy1lLWhrS2JEV0IzRUpCT1ZfM3c1UElxSHNSbU5LZVJZZm5qSUtQcFR5R0xINjE4UzRKWm40c19qMHRZTjdyMVR4YjdSSjlsZE5JS1dqc1MwNXBSTWVOVnItNnBsdUhOTXZkSHhoMGRFbzI0Nll6c1d2Tk1wREFUMkVCZnR1aThvS0k?oc=5",
-          "source": "Реальное время",
-          "date": "2026-12-25T10:04:45.000Z"
+          "title": "В России хотят обязать использовать «суверенный ИИ» в медицине, образовании и госуправлении",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUlhLM0JWc09HX1VjNmhDWXhpeWZDSFMxc0hqMGNtQk5xV0dFRWJuV1N5S2hBWmh4WjNsYmNBcFNfWjA0TG52WkxJU2haa1A2QWVubGNhaV8xNjVqZkppU20yNTMzUXU4VGM5TlZTMF80TElXdEFRVDN2blhOeThWSHZtUTJGd1RCZmFkczQyaHI3X0RjMXY5Q1lfM3NFZ19aWkZ2cWJJRjF1aFJqcHBmRE5xZUYxOUJRUXNhbTRhQ3o?oc=5",
+          "source": "Портал РЕПОСТ",
+          "date": "2026-12-26T09:11:15.000Z"
         },
         {
-          "title": "От автоматизации к автономности: технологии, которые приближают заводы будущего",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNDhkOWNzVFZJaGcwT3RIbi03T0tESU8yMzhPWjVaREpQU3c4MkFlX1c0Tk5IUW0yaGZFQWpvaUdNenBubzlIMlpuUWxueU1ZNnZyM09wb0JEV1hlZ2trTlBsZjY2SWZHZUYtYXEwR2xiSFhMZ3hHTUtGS0hxbzdoNTROZjZDQktZc2p6R3czQjNra3p4blFqc1dZeGl1VnlDSGV6cjY0RDZIUE5OVTZuS3F1Yw?oc=5",
-          "source": "Хайтек+",
-          "date": "2026-12-25T10:00:33.000Z"
+          "title": "Кино на выходные: «Искусственный интеллект» Луки Гуаданьино с Юрой Борисовым",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NSUFJdFBJWFpEUjlsaTNYdnhwYTFzRi1Xem9kQ3E2dklWelQtMjByZVNqVEZLQ1ZTX3NMUWlJdktxYXV2ak9pVEFQVlc3VHNOZVd2djVpUzllcjB2cTE5YWI0WXVlVExIWjdLZtIBWEFVX3lxTE5ibm9xNDBldDR4MjNleHhSSkJhenFSSmdaVkhFZWlyM1pRWXlSSnUxNkJHRU9EV19hSjNKenJfUDE2WEtBcHZEUjcxVHNDdFpKMGhodjBMQzk?oc=5",
+          "source": "Хабр",
+          "date": "2026-12-26T09:02:03.000Z"
         },
         {
-          "title": "Кравцов допустил использование ИИ для проверки творческой части ЕГЭ",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5hNGtSaGdZT2laSVFHMXNsN25rZnJObWpkM0FlbU15eEtuWlR2aDhvb0lBUEtxQTZMeUZuMElRWHBPbXR0Yk5hbWVDbUtDR0JUaVdaQV9JU1BWQXFUeDlsZjVxQ25vTThWS0tOa3J6LWFGb0pOemVYWlF5VQ?oc=5",
-          "source": "Ведомости",
-          "date": "2026-12-25T10:00:00.000Z"
+          "title": "Главные слова-2026. Какие термины описывают жизнь в уходящем году?",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbFJjSU5CTEJkSldteHhWZzRWdjUzRzRtWlZJYTVxaGh2Q1lZaXRlUDlUSEF5ZF9GbTVsV3lUWFZKU2dEanZiUV9SYTc5VFRKa3U1Ti1sZjhPUGY0X3oxTWhsWlJSVGw1OWl1VDBJelJsTkRPN0lnNkktYlpuRUE3M2RxeG9JM1pTYU1FZDdWZDhIblVSX0JZLTRta2h1dTlUdEZuOXpFa3VwcGMwWHk3VkNfM09BNXlmWE9pTHJUQkZ0Zw?oc=5",
+          "source": "Финам",
+          "date": "2026-12-26T09:00:00.000Z"
         },
         {
-          "title": "Разработчик восстановил звук винила с помощью камеры iPhone и искусственного интеллекта",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE55MWY0bXlxSU9aTnBWQktfdUNidjh6Z29ybTRScHZ0aWJKWHlsejhpaGo5a2lueUNmVVpLMEFCRnQtNVk?oc=5",
-          "source": "Runet.news",
-          "date": "2026-12-25T09:50:44.000Z"
+          "title": "«Яндекс» спорит с Минцифры по поводу суверенного ИИ",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBuYWNDVVBfQkMtMC1kR2ZLemFiLUk1MmhMYjg4WDU0ay1fMHdIa1dNWE80ZzJna3oyXzJqUk90VUtaSWp50gFKQVVfeXFMTU9rSEhsS3dJeC1BUGVKdU5sUER0ZXhXYTdNZEJNcWdtMDBVZkhTblUyTFhfWlc0YmsxeHcxZzVPR3JuSTZQdjBMeVE?oc=5",
+          "source": "BFM.ru",
+          "date": "2026-12-26T08:46:05.000Z"
         },
         {
-          "title": "Яндекс отказался от регистрации фиолетового цвета в качестве товарного знака",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPREloSXJ4MWItY2pLMFR5OU5ibkhZYXdOTFFOclNDakdyS2NlT2lqYkozbFlFQ1V3S294R203UTBjUjNFQm5CUmJWQ1JNY3ZjYy16SmdvbUNRbkxjbFBhcEtqU1E3eS1LMS1mMTl0RnhqdFpEbVVoc3BsZms4WW1Vb3dteWZGTlhuLVBvMzV1cnZMWC0xQUxnN0tvNHY1c0RPeWpleFozUkNyVHV6Z29HZU1HdWdGN1JNLXJ1azFoZnVxT2h5Qld1cGtR?oc=5",
-          "source": "RB.RU",
-          "date": "2026-12-25T09:45:00.000Z"
+          "title": "Уничтожит ли нас искусственный интеллект? Взгляд через «упрощенную реальность»",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE51dVY4blNZYnVOSWVJVWhCLW9RLVlXbk90WW9oNmxFVENJeWFOTnZNYVRENlhGd0FjVDB4R2s1clBITW9OWHZZMkJXMlZlZm9TQk9rQ3JHeC1JRmZMclY2Y2R1aG9Tc3RKZ2c?oc=5",
+          "source": "Т—Ж",
+          "date": "2026-12-26T08:45:39.000Z"
         },
         {
-          "title": "Минцифры рассмотрит возможность обнуления НДС на доступ к ИИ-платформам в 2027 году",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONmNNckVnM0RyWGRXLUlyRGlpeGtlZEdsRUx3VFpJMlBDNEs0LUY0QnhneTFmS1QxbkJoSGxCbGZSTnFBRXd5RUlCY2FVT2RaY2VUTlUzWkpxeTlDcFFNX1pGdzBieGZ3bklUOWFjRUxtMVhXUDk5b3dyQ3lZek9kLWNaUWpsbkRZWXdlV3BVVUQ2elVWUnRYeVhkSlREMl9pZTZncjc0N0g3WHNiQXpvNnE3SG4yQTA?oc=5",
-          "source": "УралБизнесКонсалтинг",
-          "date": "2026-12-25T09:42:19.000Z"
+          "title": "Нейросеть против скрытых номеров: под Новосибирском установят новые камеры",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUFhIMEFqRmJvX1RNMVhBYU56cjhwZEpfNFRnMWJKMWV6cDZONVZrdUR4dHNnN0F2RElwdlZIRzRmeXBfRVZ4QzJFV2JQdV9FQTUzb3VtU3hlX0VBOEFwdXRZenRZUnRlUXNlNUdRZGd6cElXSllseXpBeDJUS1NVZHVNS2lsdV9WTURTQi00aGpiczJIMDBWRy04cXVCc0tVRFZJNF9LN2xfeFZheGt5bUljakYxLVdLN051U2hyalJQbzhRWFk5ZlZ3?oc=5",
+          "source": "Om1 Новосибирск",
+          "date": "2026-12-26T08:45:00.000Z"
         },
         {
-          "title": "Минцифры рассмотрит обнуление НДС на доступ к ИИ-платформам",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVDdIaTNKLW44eTFVSmUxTlVPdmRkWDFRSlZtODBMakJESWl0M0tNTTg4Q2xNWGRia3hvZDFDbE1ZQ0tuWGtlNjlIajJ3XzZnamFvbkNTUS1ITm91cjhqUk5MUWp3RDdMVVE0WlZ3U1RhWTYtUE9waG5oOWg2SGoyX0pHWS1VdlNfYmlz?oc=5",
-          "source": "Эксперт",
-          "date": "2026-12-25T09:42:00.000Z"
+          "title": "ИИ помог обнаружить вспышку китайского ядерного испытания на снимках «Аполлона-8»",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DWHUyWHpjNVB6UE9uNzhYTU14NjdiN0FIMG5ZSmM5UGRQcWpwY3l0QWZJdG9pQjFmbU40REMtdXJBcFVFOGJKMVVhSWxldXlhNmRZYVJCMkp6WFU?oc=5",
+          "source": "TRT Russian.",
+          "date": "2026-12-26T08:32:52.000Z"
         }
       ]
     },
@@ -72,64 +72,64 @@
       "title": "Финтех и платежи",
       "items": [
         {
-          "title": "ARCA investigará datos de creadores de OnlyFans, YouTube y freelancers que cobren en billeteras virtuales",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYXpKekJNcjdHb1NTNnAzWW45WlVxeFo3OFJ5N0RucmlvMTlPME51c0hld1JVN3U2UHlCbWh0XzRCLU44ekd4UTdZNjVoQVN1NVBNM3M4clF4UFl3U3FhRDZzNEY5UkhhR016M2VSc1hiMlppQ3AzSm9LLUNkTWUtMkZGQzlOOUctMVlHbUNKMW1SWDRSRXk1UmY0aXdLNC1VTFNRZ3hRTGtHN1NTdFVxSHMxdE1JTlF6bWFWUEU5T01EOThC?oc=5",
-          "source": "GN Noticias",
-          "date": "2026-12-24T20:40:00.000Z"
+          "title": "CEDEAR marca récord de inversores y las billeteras impulsan el boom",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcmdUM0VyLWFzR3ViVmNEdDEwVHNmVHRmMGZERHZXTEE0aVpLZnZzZ2NkQWNyT29RY1Zlem82c2ExOUptbDFyc0FndkFodWxvMC1OTzZNLVd4NUk3dG92RjNQeUx5MXVyUWNuSEVocFYzMTlINktka1ZwOFVOc3BIVlRxdUNUYUI3OGN0Ml9pQ1FxNG5kZE1sWGhkSkI5NUNyMjF1SjI2a3TSAa4BQVVfeXFMT0l3bS1IbXZZTjdLaGNpR0lQbmZEV3RpcUJrVEZhdk02bDNWQmJRTlk5RTFPQnZ1ZDU3N19acXBiQ01Ka0U4VUF0VEdTWUlRSkZGckR5bExsZ3pmTWViUHhmMkJwbURxX3M3NmRUODBPWXhfMlBCeV9ueWVGeUM3VzB4ckxZVkg2cm0zRGZJZ0VaRGhNYzc5dXpMaXlhYnRCVGEzclpya0ptOVNPREpn?oc=5",
+          "source": "iProUP",
+          "date": "2026-12-26T06:23:42.000Z"
         },
         {
-          "title": "ARCA amplía el control sobre criptomonedas y billeteras digitales: cómo funcionará el nuevo régimen desde 2027",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTlc1aThSbDNxdDJZX0laeU5Ob0Z2WEp3UHBTN0ptRWo3ZmJUdVJUYlRqRnE3SXMzclZrX3hsRmVraUsyUjVuUVdmYlgxSFJLX24wcEdJb05KM3FPZjlHNS1jd1VUbEJ1bHJMU2VZWHJFZy1DWWMyX3VfZW00OW9ueS1KY2tuclpJcXNId196bFd5VDRIUEFCRUtyVHBueFN4YkxpWG1HVTRHdWRoZ1ZZdUJWSkFIblB2NkRpeDhDVUFLVFcxcUhZR1F3dGZCUTRzQzV5NXZ6Z3hPQkFBX216Q2puVTR3Z0nSAeABQVVfeXFMUEduWXliNzZBRjdBM3RCdVJ4VEsxMFFaZm9BUW41VHNBR2xxcXdHYlppUjNtS2c2a0RCaFZ6blRoOWItbXBiTTVKc0hEeEJtSkJzanVqOVdXOS0yd2VXbU5MNzRJdTJzZnI5dGtsdXRaWFY0Z211TjY0RTJsMFBQeVBNZ010TkV0QWRfTmNZM19WR1ZrQVpTdXlkZ21kLS12R2g1SjZFWG00YzlFUGRaQ0tNdEN3MDA2SloyNGpUbllnaVNUN0d2V0VDY3k1ZnhGTzBBR0tVeWRHM2ZpTXZ3dEk?oc=5",
-          "source": "Diario Crónica, Comodoro",
-          "date": "2026-12-24T20:39:19.000Z"
+          "title": "INTERPOL incauta USD $142 millones y señala a 5.760 sospechosos de fraude cibernético",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQemhZXzBUak1kQnIwNmo4Q05PaC0zN1BYWk9lM1Z5amJvREFaYTdLc185cDVyNWFYdTN0OXBDc1ZWOUNzcHhNaEVLWVFTT2o5XzdZOUxZS2RlaDZENURmQnlvR01TZXVKdDItcTM4ZEFVWVdqaVZNb1FBemdRcmhJMWo1b2xxLXBvSjRuYlg2TzRIYzFfN1FOYjZQN3l3ZHhISUNubkFiTzZiMnAtTnk5ak9USkl4ZGJkWnpUNk54RkEwU1Jx?oc=5",
+          "source": "DiarioBitcoin",
+          "date": "2026-12-26T03:25:01.000Z"
         },
         {
-          "title": "ARCA amplía el intercambio fiscal a billeteras y cripto desde 2027",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZXhHZWt6MDM5SHFhNWVkREN2OGp1ZGROU1JnbzlZdllKWEptRnVsLXFVREFLbUg1OUo4V25sQngwY1hRcVlkM3ZwZlhZQkRmeDNfWTQ4bXY0WUdGWFJRMHlNeU92YnBxZmR1OVAxaDVzTmdtMklOa0RYTG5fYndfem1lX29tYXp3elJodjJRTTA1OF9STlVyQXlHLVk2WGlXenQ4S3JPNGpNQzZQajFRVg?oc=5",
-          "source": "Diario Nuevo Día",
-          "date": "2026-12-24T20:14:59.000Z"
+          "title": "Comerciantes pueden recuperar hasta $200.000 por mes con una billetera digital",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaGh3cU5hWXZ1UndpNGRISFdyVVc5eGUwbHc0ak9BNzRIVE15dUhlcnlqY2ZLaDlZcHZ5WXRzS1JkYkJZTTJhVUFPNVc0bEF0UkRFUldpeWkySnk2Rk1fSkt3bkViS0hrRmxmMmUxalFDZkktQkxZa1VLbXFOUzNqbmpJNTZOV3p3Wmprdk5WRHFpSHQxd01qZl9IRkxsRFhobkN1UFI2UFFuV0dPckE?oc=5",
+          "source": "Diario Huarpe",
+          "date": "2026-12-26T02:57:43.000Z"
         },
         {
-          "title": "Nuevo régimen de ARCA: los cambios para controlar criptoactivos y monedas digitales",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYjRPS0VxWU5YNHdQUVhDV1dGMjhtUTZLNkdyU2wwbndFRmU2cF9qY1NDNkJYbGZrbExQSE5yaUlBQWR3cHZKOXhRaU1MTlY2VDZ6VHY3MGlud1pDOHkyOVdTUTlDVkRkaUtCN0RubENyNXhQbmNEWVRfZ25NU1BUTVA0aUVUajVRZEpTM3ZzVzdaRFNROE9WeTAyUVlkZkZJR2hRN2xZV21PeW5UOFNKQ19mdUR2dXhxZkVvVkYxaS1ycDZVcmtN0gHPAUFVX3lxTFBrQnlpN04yMWNSYjE4VTdPdjNUTHJYNlYtY3ZfdEphN3NCcUtybXR6ZVBES2x6YmJTcHNEZXRyb0RHb20yUFI3SUNfWmtpUURocUxXc0JQaGg0cEIzVzA3S1JLdXQ5ZkRJQzltd0p5WWRQaFNGelBGNnI2anpLMTJ4eHlYYUcyYmFNVzFVck1GX3ktd3lvRUFtS0NFc1ExNlRHM2tDMzhORVlFMTR6XzZpdXdBTWp6VHZlVnIta2c4ZWU4bndBOHN2a0YzWlVrNA?oc=5",
-          "source": "Diario Río Negro",
-          "date": "2026-12-24T20:01:47.000Z"
-        },
-        {
-          "title": "Navidad en Córdoba: las ventas crecieron un 2% impulsadas por las billeteras virtuales y tarjetas",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR01VN3pNTTZfTGFZT2owa1hmbVhkTkd2dGJkV2x6NEVMWlpUNjA2TmFGOEJkMDRFX1lRTkU3bWZtTVlVTGRxWEpxSXNLbDFnNVNTWmFlU3ctdUp1U3p5Mi1ETFc2aFhxNWRmOFVydmJYbEpDem9UUlhCSTRFalgtSGwtUk5zcnVqdmtIVUc0M25WOUJrSUFKbHdYaVJPTUJBUW5lMi1zNzJkcHFYNW9OT29SbDBiT0ZPV25NMGFlNUNPWHltRFowRA?oc=5",
-          "source": "La Voz del Interior",
-          "date": "2026-12-24T17:07:38.000Z"
-        },
-        {
-          "title": "Qué descuentos hay hoy en shoppings para compras de Navidad a último momento",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdzdLeFc2QVhnUmt3Wm1xMER6SEdKZmVORHFqR3gzRmNZYi1qMFI4NFZPUUtsUURBdGZsRXV6MmJDQ2lyN193RGZFMVJTeWxjTHBqdERsN2Fic2lWX2w2bUc3SXJnTWpsUExHU28xVEdJaGtlc2FmM3JVcnlkVkpWZmpneUJTRUx5SktrbGJhWWMxNWFpWU5nVzRKUjFtSDFMa1dkMDFXUFBqSUnSAasBQVVfeXFMTXc3S3hXNkFYZ1Jrd1ptcTBEekhHSmZlTkRxakd4M0ZjWWItajBSODRWT1FLbFFEQXRmbEV1ejJiQ0Npcjdfd0RmRTFSU3lsY0xwanREbDdhYnNpVl9sNm1HN0lyZ01qbFBMR1NvMVRHSWhrZXNhZjNyVXJ5ZFZKVmZqZ3lCU0VMeUpLa2xiYVljMTVhaVlOZ1c0SlIxbUgxTGtXZDAxV1BQaklJ?oc=5",
-          "source": "Minutouno",
-          "date": "2026-12-24T16:11:45.000Z"
-        },
-        {
-          "title": "ARCA amplió los controles sobre criptomonedas y billeteras virtuales",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVTJ6U21CY2VKMndnckhJbHFnZlRfR0F0bElQY1lpangzZXk4MWRsell5VXlYeFk3N2pMNnQ5cFdUN2NOVmd5SWpORGxnRWtVWmkwaEZSYzZlMGhjZXVUZmdNTGdnZGxZVC1rMW9WX1lQS0xxYTkxZWkxSjRYMDZSY1k3ekM3Smw5VlotR1RSY1pCdWF0Z3dYM0tFeVFVQVphVUFCQkpZQ0t4Ylg1bDZfNXRR0gG3AUFVX3lxTFBSd1Jwa2tmb2hVSmNWa2ZjUjI4emZ0ZUJfbFJTWTJWbjZRRFV3OFVCMlExcnlCSVNwWnBNTldUN0lqYkdxdGg2THpLXzJJVFFzdDVhckN6WXpVQW1HYXhxczBvTDBXdU5Mb2xFaTRWSXV3SnF4RDZUbzhKTTBpTXZHQURjRHdPenpnS2w5S3FFSGNNT0toLXJTbzJNQ25ZZ2ZYT0xJUFluMlBCTG1SQTV6bjdBbmlhUQ?oc=5",
-          "source": "Diario Mendoza",
-          "date": "2026-12-24T15:04:00.000Z"
-        },
-        {
-          "title": "Más controles sobre creadores de OnlyFans, youtubers y operadores de criptomonedas",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMklXc0hEeUpFa0RIX3cwaTZES1FaejRmUTRVdEttWEJCRHpucEJvQkllZUp1RnFwVlBKYTlMODRHQkZCME8xa3FwSU9mMkFNaTRMQ0oyOWs3MkF3SWxld1F0M3dCNlN2ejhMMWRQcEZXY3puMzg2VVRwamRWOWFvZDRPWThNSWRlLXgxdGhucWF2WEdKUnNuTWwyc2QxYWxlbm5SMUVzQk92MFExWTV6NmNfWktSNGNkeWtiV3diMnXSAcYBQVVfeXFMUHpmRTlyUjFlVi1WeWx2Z18wTWhNN0RpVHlzRHdOdTR5VTVvanFON2VuU1JLQ2VPeFdfdF9iNmlBa1l2T0o1YnBkVWdxY0VIZ3YyUktkTzFpWnozUzlUZFc0TDJQV1lENC13Yl9hUnZMdEhCU0paNDg0R09QdlF2RGQ4M0xxOGl1NV9ZMFZzSHRFanFQb09MS1BBN1c5eTU1TG54ZnViSmJ6X2Y5X185YUlTU3dwWE5FR0tBXzBwMWNLMWItd0tR?oc=5",
-          "source": "Diario Mendoza",
-          "date": "2026-12-24T15:00:00.000Z"
-        },
-        {
-          "title": "Billeteras virtuales y bancos: cómo eligen los argentinos dónde pagar",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS3dZVWpja2RIRk1uQ1dWTTRxenFMWjdhVC1uNGhPZDRXSVNpNklITTMxX3MycENmNmJZYjJSSEpzeVE2VWRfVldBdkxFaVJqbXNQekhCb0xiZ3JveGlZa0hCZHZOektBaWY0OTNKRUpNdy1MZGRYU0dzTFBjNklkaEsyVFpiWF9DeGFtZjhwbl9yd3NOZC1PcHRCdHNoSVFjNC11aXExclI0Z1Voc3RnRUNUQdIBuAFBVV95cUxNOE9SMXZncERSVTJYRklrNUtrbDI1eHQ5MDNoUnRpd2ZYVTJqQndBS0VFUnowMXNmRG5QMzhUX0l0Zk1lY3Y5ZDV0U2xoZVF2OVJfLVh6T01sT29DWVhuUWFkU2x1QmtrQ2JVSzhPSXo1dFJBM0pUVTNhRDItYm5zaGd6TDMzQUtWX3RSVVVlRGNPaURQekdDR2J0bmFqUThHZ0Z0c21ObTNVMXZMZzc4QjJVbEtSb3Vx?oc=5",
-          "source": "iProfesional",
-          "date": "2026-12-24T14:13:00.000Z"
-        },
-        {
-          "title": "Una jubilada denunció una estafa por WhatsApp vinculada a un préstamo de $200.000",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWlAzd0w2NHpRTy1qQzFsajNzdjJDc3o4SVFXc1RaRVJOOHlhYTlpMWYwVG1wcy1SLUlsZUFtbUwxRHlxV3M3bmEzOWlITm9odktiRldRbVhuMUl0VUVOc3dHZXZNR0lmSkRmbjIxUUpRRjhSR0dteTZwc3hBdXFwUDJzTUJKTVEtQzBhdUFMaFRMRWs?oc=5",
+          "title": "Estafa en San Nicolás: una jubilada fue engañada cuando intentaba solicitar un préstamo de $200.000",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPd2RRalIyb0VjZUsza2k0cWpLbkFNWDVKd0plZ0xOMDZpNjRUSllRcXRRQTJHT21CWlI2bmxqNFl0M0lDLUtoZ1RMdW5BNXRJcVZ1RlR2RlJBN2pxRjRQZTdMMnpRbmtiMXNiNHpiYVZuS1RtMGNTSG1vTFVBdmtVSExmZkpYSXg5NXZ5bWtJR1Q5UlFUTFdR?oc=5",
           "source": "Opinando San Nicolás",
-          "date": "2026-12-24T13:14:00.000Z"
+          "date": "2026-12-25T21:40:00.000Z"
+        },
+        {
+          "title": "Ludopatía: qué cambiaron las leyes en Argentina y en la provincia para prevenirla",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPamdMdVlKWk1KQjdNaW9NblI2dEhaam0wcEZYWEF3SXN0dmpjY01ucnppdC1oZnhnMjFSVWExcnIxbmNTNjJRNTIyaFpPSUhZX2s2Tk1lcE1PeGtFaHhOQ2V1eVZVNmZ0UjQxZERSZF9zNWxma1FCWnVXeHk1aVlkN1F1SnpmMll0NFBYcTlvRFNkZmItZjlDRGUyVDJNZU1Sa2txZDV1bFQzZ2YtQTZDcERCVnBnZlNsMFlmTkdoTzJrZkI3MXVybmZB?oc=5",
+          "source": "Info Blanco Sobre Negro",
+          "date": "2026-12-25T20:42:10.000Z"
+        },
+        {
+          "title": "Milei avala la Ley 27.399 y Año Nuevo nos regala 4 días de descanso por feriados: qué días no se trabaja",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQR2lIX0F4a2JFSUFUR2ltOHJKNF9yQkFOY3V4S1BwSEJTZXZMRHZ1bTl2bGZVQUlaaVVLblROUzlDNFNXM2o5blFsQmFkMzdsMnlPdmlQcUNfVXI4bXVvREdfZDJUZ3k1czQ5ZVB6QjRrUWRUejhRZ2NqVUEzQVRoUHBxWXQ4bXB3dTNzVnJXMzktYVUyMkU0REhMbmY2U2NHRzNmOFZhNF9WM25wRFRUTzRYU2FKQTZxYkNTNEVsWDBKTjVjNElzZGlXVGc5NE1WY0w2cTRR0gHWAUFVX3lxTFBHaUhfQXhrYkVJQVRHaW04cko0X3JCQU5jdXhLUHBIQlNldkxEdnVtOXZsZlVBSVppVUtuVE5TOUM0U1czajluUWxCYWQzN2wyeU92aVBxQ19VcjhtdW9ER19kMlRneTVzNDllUHpCNGtRZFR6OFFnY2pVQTNBVGhQcHFZdDhtcHd1M3NWclczOS1hVTIyRTRESExuZjZTY0dHM2Y4VmE0X1YzbnBEVFRPNFhTYUpBNnFiQ1M0RWxYMEpONWM0SXNkaVdUZzk0TVZjTDZxNFE?oc=5",
+          "source": "Minutouno",
+          "date": "2026-12-25T20:10:00.000Z"
+        },
+        {
+          "title": "La Pampa busca adherir a la ley nacional contra la ludopatía",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNjRORkxDb1JZcWc3SjdvLVZRNDZUUk4tODFId2NtM2ZFUUxSVVdLSUdYQnBCN1lEYWtrel9iTHNuenJVb21BZDZJUVNsMUZLNWxiV0R6ZmpacFpIdmw5UWhTVzVQbV9DSExObENBcFNiMXBQTTFIMUgwWUpXTDlLeHlFaHFpSkd1azhYNjlucHRnLWd2VktmZVBXYWl4MGIzUGYwMmRsVQ?oc=5",
+          "source": "Impacto Castex",
+          "date": "2026-12-25T18:30:03.000Z"
+        },
+        {
+          "title": "Cuenta DNI para comerciantes: cómo acceder a reintegros de $200.000 y ofrecer 6 cuotas sin interés",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRlZfTUxFWXI2YjA2akF5Q0p3bDFYLUVneGRRV3c3ZmVWWDR3c2V4ZkExSjVwTnJjV01wa1JJU1E5U2dnT2pSNTFaSEpUVDcya190XzhuUTFJaTFJTk1UbG1keFd1R1UweUFpUzZWcThGUzZPY1A0VXIzMnJRUllsbEtPUmZBQVFqRTBjSWJLWURBNExWQnBLeEpwZjRTSXJGck5Tb3pNU2ZSNHZFcGV1eDdqaVpKMjRDWl9FRkhzaFlkZWlzay1PRm42Qmt3d0HSAcgBQVVfeXFMTmRWc18yeGxGNmxpWjNhMmxtVUFxbWxRS0ZvYzAzWEQtY1loT2tPMXo5OHFGSkRuVEdOLWZLcko5X3Y5VVZuREU3UmlROGF2cDVlT1BSWDNOdDItbXVaSDVkOVVTbFdfTjJsRTFTbUM0RWlKb0dhNGY0akF2Q0FpVzV4blpacnZHRnVFQnFrSFJMUTNxNVp5Qlo2WVpzMHMzci1sZ3IzV0tzbG5wUl9mSWxUX2JNOF9yTnRCOU1QUE90emRzUVBkN3k?oc=5",
+          "source": "BAE Negocios",
+          "date": "2026-12-25T17:50:00.000Z"
+        },
+        {
+          "title": "ARCA controlará desde 2027 los movimientos de dinero en billeteras virtuales del exterior",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOVRpV3ZqcE5MX1BkMTh3SzRxeGRDSk5wa1FPd2YydzcycW80dTVVV2NDdHdQTk5wQjBldXBDbnJQbDBuanJMU0RsdEZrc1NhdWd4WV9iNFJFOUtUeXBibzlfVV9PZDh1QnpFYW5tTnJ4TGtFRFZHZHNaWlk0a3NjU0J2S0k2TmdEZ1VJRlFYN1ZqdTZOS1NLMHFyUUVyQVVwQmhjYV91eFZrSHJvSWdJNWpmanRxYkx5VWkxa3h5Y1JCTlg1TFHSAb8BQVVfeXFMT192dXNaRzhPS2NCUWZlOXkxbjNSbU5KbU5aa01lZTRTMXVReG1BSkFtTkl3V2JzRlpWR2FCbVpReXgzTnhHakhDdnlvZmlJQVh1OHcwVTg4SXgtTVU5TE9Qelg1WkRWUWM5ajZGenVhZUpGSGhmWFJfTDIzU0xvZ0pOMzdXQklDQlVWNDlmWXVac18wVnNHRWpoZzlJUVlHdHlCUzVPWVBRVU1wS0pmaGhzRHFocFhJdllZcFlZcFk?oc=5",
+          "source": "BAE Negocios",
+          "date": "2026-12-25T17:48:00.000Z"
+        },
+        {
+          "title": "Cada vez más pagos ya no pasan por los canales del banco",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMHNCd2pMZTc0RXBkVzJ4WXdNdGtZYUNtX29qa1lkOTN1c2hnWkFiWV9OaW5xOF94Z3ltOERMczNwNTlLOUx3V1B0bFlZQ2ptYVViVnBRWjJUUlNmcVFrRkg4cG50bm44X2lVaVhoa21YeFNRWDRtVUVWV1hyeUhxSXMyN2VETDZP?oc=5",
+          "source": "TyN Magazine",
+          "date": "2026-12-25T17:25:41.000Z"
         }
       ]
     },
@@ -138,64 +138,64 @@
       "title": "Экономика Аргентины",
       "items": [
         {
-          "title": "El Gobierno cerró el último pago del año al FMI, mientras que las reservas del BCRA quedaron en máximo desde 2019",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNFg2NENPdTVacE9hbFJVUFlNNmdZRHFkbXVMRzF2YVBVRE1yc0d6QUF2SE5RdEtyem11Tm9pRHJ0cDVLUTJxeGNzcEV4VUsxbkFyNnZVVXVpSnVLY2dhRXdocDhnWXA1bmVueXBnOFhOR1B5WldzTFp4ZjJoN1ZSd1A3Q3FjRF9ObVY0VDEySHNNLXEwb2Z0QjZTZ0ZmVWVLaTh1dzBMOTVrTzVnSmVaXzFjanRVYmptdUloaENHUllkYnF6RVlGRWw3amxfN3FhZDdHc2ZhRTR6SGRwazgyQmpBck_SAewBQVVfeXFMTk5MczJvaTAweU5zcUlYbnUxTkZ1MkczR3FMcXBFTGZVWUMzV0hTSkNhQWFDeWM1ck5DY3JMYUhSR28yY3ZyR1loanJfRWtUQ1FvRlZUMkRfaURCVTZRQVBSZGxxbEJCZV9Fb3R0U0dkUFFVNzBMLVN3UWF5dTV0Q3lWdWdKRW14YzN6U2I0WU5ieXI5TG5xNHJCOXF3c0NwazdQNnp3QlplUG5pMVhidXFvZlVJTFYxeVYzV3V2bnVkcHQ2OTVtZmxfQ28tUzNwbjIwNFNZcmhiZDA4UFQzdGE0QVhxdnc4OEgtVlk?oc=5",
-          "source": "Diario Río Negro",
-          "date": "2026-12-25T02:00:00.000Z"
+          "title": "Dólar hoy y dólar blue hoy: a cuánto cotiza este sábado 26 de diciembre",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVjZ6cllnOFdBN0JsekptLUJsTnpwcVlfcWRYNGdCX0xNZUJEbU1CWVpjaG8yR2JsU0E3SGxfVHYxR09zLUZsZE00aHlKWHBadjFBSDdJalZUXzdNUzg3WGFCVUZkYmE3NnFPenR4UDZFSDE5enhDTnVQamx1bG5XYXFZN0FxUmFrXzNhbFJkVTBaZ2ZMN1BYX2NMVVZlMXY3cEpRUmppNnE2UWhBOTFNd2Zhc0E4WXViY0pMNDRyUFVtWUVs?oc=5",
+          "source": "La Nación",
+          "date": "2026-12-26T10:03:00.000Z"
         },
         {
-          "title": "Dólar oficial y dólar tarjeta: a cuánto cotizaron este jueves 24 de diciembre",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbnlBekhVdWl0VTYzM25leE5BVW0yV3NqbGtTNnlXdzJJWkNsQ1VwRlBoWndjWGwySnRPeG81QlJoQkc0NGFCNzlXM2ItUHJyVWNNS2Q3WXBnVmh1Z0pOYkV3S1dQYURZWE51VmVHR0FsSWc2TDF4NGhNb3Z3a2huWGpWdE90WlI3RGRpSUxKcTVrX1lkUWE4X2FpTEg5RWZyUFhwUTluWTlTZTRNLUJHajVJMXZZQnVWSkYzNGZIMjRfY2lMenEwQUd1Tlg?oc=5",
-          "source": "Radio Bicentenario",
-          "date": "2026-12-24T22:17:10.000Z"
+          "title": "Dólar oficial y dólar blue este 25 de diciembre: cotizaciones de referencia en el feriado de Navidad",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOT3N4SzA2UVFhREtmZVRZampsT0xfR3BMTmpJS2ZEZFR6emRIQ0ZXUnAxWEt2VktHVXcyOWpWNlNzYmNyUmhULXNSaDg3Vy12cmtMSDVOdDZmei1UbFR3b0RqTzNjSnpMWkQxTGRldVF3QnpPa2N3ZnlmLWxuTkRiYXBCTjFmOWs1UG5TWHRPWWUzN2Nv?oc=5",
+          "source": "» Cholila Online",
+          "date": "2026-12-25T23:03:44.000Z"
         },
         {
-          "title": "El dólar oficial llegó a $1.630 y las reservas del BCRA se acercaron a los US$53.000 millones",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONGk3U1VMTFZKWngxLTJLSHR0SVB3aWpxWUZDU1hYRmdBSjV3cWQ2TnJnOUFTT0lWOFNHZG0tQVZzRTdxYXhXWmRhVnZSbTg0ZE9XX2RmT3lXaTJpaDhwMExtNktpNGx0d2VuckEyTW9JMEp1dk5YdmpCX04wWEZ0TFFwblRlZGItWkVzRGMwOHZPRG40VHFUNlRLV29pSUh6S1BwNGJ6WlA0Y0E4ZEtpaG1sZkEyQ3hKT0Qta2ItQQ?oc=5",
-          "source": "DataChaco",
-          "date": "2026-12-24T22:08:41.000Z"
-        },
-        {
-          "title": "Dólar hoy y dólar blue: cotización del 24 de diciembre",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeWZHakROUzdVYTlBMkM1VWFDZmJZTFFLa2NwMmp6ZGQtWnNqdHBmSXRVQWJxcE15X2U0d1hNSHhDeGpIUk9EaW5VSFFJclh4VC1ienNreW93d2tFeDdHVnotTlh6M0lnbGMtRnN4ZWNMMEZnSUNzeHluWUFfdWRIdkRBZUN1QjdlZGRKZkxCMjlZeC1oYy1HbA?oc=5",
-          "source": "laGacetaOnline",
-          "date": "2026-12-24T20:32:04.000Z"
-        },
-        {
-          "title": "BCRA dispuso asueto para el 31 de diciembre y los bancos adhieren a la medida",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSlE0WnlsX2ZkcjBibXpabFRXUFpjUnY2c0ZYWDByZWpoZU50di0yY2JKRjQ5bjRCLTR1ZDI4S3RJQ2RWWF9SNEJWNDI0QmtubF8xcmtPbnNSVjlWT1pNU3JwS2ZMUWl3QU44M2Nlc2Z5emlQODRWSHJFQ2VaakdBZHFxcWJlVkk1Z0tXVlhJQnkycFVqNHVqbWJ6WlRmSWNJeUxicmpKanRHNkFWNnhfUHRwYlFOazRM?oc=5",
-          "source": "laGacetaOnline",
-          "date": "2026-12-24T20:31:52.000Z"
-        },
-        {
-          "title": "El BCRA frenó su racha compradora en vísperas de la Nochebuena, pero las reservas subieron a US$ 52.978 millones",
-          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQYTh3VHN4bkR0YmxjRFQ1d3VCdGZ4bnVEdjJDNzBNNWFtbDJkNklFMldwUnBKNXlUc2FqQmxFZy0tZllfSHUyZ2F4T2ZhU1E4Q2J2ZVZVY3ZZblZQWWtfV0pVeXhjTl9vYzM3QkhiWTlXOHp1U1pwNkZFZUxxdkFESjdqQVFEdWV1UGVnQnBETFFNRXhiQ2ZIbnlsc1dUdjVNaGFjZnJ2WTVITXBiTFc4YTZ4aE5ZZkNneW5DNXU3S1ViVFp1cDRTS2tzQVlxOHdLLUpBMGRHTVNvdTN3TnAtdFBqSmlNTXp5S0JqRkFsYTZYd3l2bHFrd25pbjluVjJaZUxFaUY0eHNRZ9IBmAJBVV95cUxQUm1nNXNYZVhGRXEzU2xnc29LZTU3cUI3ck5qU0VEMW1WZU1mRVJNX2J2YXVudWxKMEloYXY3Wktya09USGxremhGMWdnT0hib284eFJoQ0hydzZ0dk5wNkxSUzFXaGpCajNlU24ybl8wN05KcjdhNGFDcU9iaHhJd3B5ZlFqNWJaQkVEeVJyQUM0b2hSY2IwVnBWZ2JLYXRSNGhLME9nNnRSR3JtZzhtTk5jVmtVcHpYcmlZX2xhd1RDZmdqRHZINzZibDVudFhfb1V6NkQ0T09zR0lPaXllaElrSDJsZHJaU1Rhd2hrTVRmTU5qMEFVS1ZTRU9JQVRuX1hVd3NaNnpRNmdObWdPRDBhTFJWZFRm?oc=5",
-          "source": "Agencia Noticias Argentinas",
-          "date": "2026-12-24T20:19:00.000Z"
-        },
-        {
-          "title": "Precio del dólar hoy en Cuba: cotización de cierre del 24 de diciembre",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSEhfcm5Sb0k3YkR5N2VEODBpOVEyZDEta0Z3NUcwTlRtN280ckhOZEFBdUxqeDEya2JEVUdBZk9VVndHWmFsZThMWUZOSnY1MUFteE1aZVE0cUpDeTgtRjlKVkNnR3FOSnV1SW5fN3pSUEhrY3F3Vlg1MVo2M1RQd2J2dXI2bHFpMGFMNGJZTGJqQVNqdTB1OVppeXpkc0pQdVBweTdreVJzdFJPaGxqTHNRUTfSAc8BQVVfeXFMUGhNNlVNa1JMbnJ6UGJoWlA2UHRieXNSeGpmQ2xUTjcteG1uUHM3ZlFPbms2eGJBcnVtaURWNzNrZ2NMbHJ0c0JQeFVIZHpJSUlUeE9UYjViNnpZZlBxS2xFQm0wV3kxczVvU21GTTZqQ25Zam93ZVlOS2daMnFXdGQ5VXBTc0hwYmNNMWdHOEVBai1ZZUxsZFJ6aFZLM0lmMUpJMTQ2UlJzWlphZE1KTEZUTnZDVXlXMzdIbWZzdkFpNXM4V2tBTTZaQ1AzM1FN?oc=5",
+          "title": "Dólar hoy en Cuba: cotización de cierre del 25 de diciembre",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXlCQjR6aVhGOWEwc3ZuTUxxUVZjREVNMDZRbkdpSllDYWJ1LXdmOTF3d0g0eWplYXgyU0g3RC1JVmY5czMxU2d6R3l0NUxwT0RKcm9PUkZlN2RvQ0M0SThib2dPbEJfQlFNY3JuSW9zbm9Zb09Dbnc0X3pBMnhpNmw0SFZMbHRaaXJtYTNyRUh4b3pNcmpZZnFrTV9UaXlIazFOVWNB0gHAAUFVX3lxTFAxZjF2WjJnUm1JSHdzZ2RNMFdMMjhJN1c3MUR2ekdaTDdRNkdzSmlrWkMwUTV3YmZBaGhZekpBSjRiRnlvdzA2TXdLWjVVRjZ4dG5zRHJmQmotSWRlMWhVMW93ZjdzaXloQURTRS1oSGdKZzVGbGNXQU55bU1HeVlkS1BybDI2ek5KNVVhLUIyMHlUWWlrWnRON3ZUdnhsWFZZN3NSV0Y1Y1BmUWlnZmxCN1dORFE1VGFJa3FhWE9FYQ?oc=5",
           "source": "Infobae",
-          "date": "2026-12-24T20:01:00.000Z"
+          "date": "2026-12-25T20:17:00.000Z"
         },
         {
-          "title": "Dólar hoy: a cuánto cotizaron el oficial, el blue, el mayorista, el MEP, el CCL y el Cripto este jueves 24 de diciembre",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQazg1Z0Fxd21wM0RRSHp5VFR1TkhyWUhHZXNKeUNwZE9kcGh3Rnk3RVVpRlRpRUJnMndZRzcwbVBhY0tTWWwzNFZxZEVVd0JiOUF6OC15V0FXbHd5bW1RQnlJeTJuVmhNclY2bzU1OXIzWExOekxrWF8xTzN1LUZMcl9qUW9pdndPLXR3Q2tYMFJHSHZEV2c0WHlQUkVCb3lKb1BBRnd4VndSNVZIOUwtT0pUS0R4OVVOZHg0azVQS2FDMm1semNJajd6VG9TX3VyZ1HSAeYBQVVfeXFMTzMxbG1aYk0yeXJ0a0o4WmxXNXExSk4wbHBZR3JhOFdHZFZSOF9zbV9IeUJqYkZ4TXdCQlI5YmJuVU92WUJNcUFZTmNDOWpkbHBqSFQ4NE93TWRGOWZqSkRvVXc5NEdBaUZjeHU3RHlFNktJclBkSlpuNEtiX3hQQmtpUmdXcnpHck1hRnFkQzlnTkh1VW9jQk9UNnpjSEplN2R1akcydjRMWUpIWDR1REEyYTJ0UVYzRG1xYWVNbG1QQnBSZ0YtMnk1aW5ReERZUHd2SzlYZXlrbmI2cTZCcDI3ZnVFY3c?oc=5",
-          "source": "TN",
-          "date": "2026-12-24T19:55:24.000Z"
+          "title": "Dólar blue hoy: a cuánto cotiza el viernes 25 de diciembre",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZzhDUTlQS2RqSUJrVUV2TVdOV0ZHSm5NdURYQk0zOHB5VnczWHhQT1VCNmRrTlRkWjg2Q200eGRMX1JZRE84RXpOQ19uRzlPaU15RG1ScHdCNUJfbGZ2YzRsUF9iZHdrb2gxNmo1YWZDTGhNcXZkYlZqWVQ3dFhnZTlMY3JxdUU2aXVZOGtBcDRHSmYxbVhuQXRBMVpjSWRNMFRsSENmYktEeEs3Zk5sQWtfbw?oc=5",
+          "source": "La Nación",
+          "date": "2026-12-25T20:00:00.000Z"
         },
         {
-          "title": "Dólar hoy, dólar blue hoy: a cuánto cerró este jueves 24 de diciembre",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVU8yVTlzTnhlT2ZDdVlOY1RibEZRTjk5UkRHemNsdnJvWmlpWDR1eUZYZUtTeDloa1g4UDh4NlgwdFAzbDRjb25tRVNuTTc2N0FTSjJsam9hT1dsU00tWVFIRDhERnNUMV9YNEhKUGtNamtuTnJrdEVoV0xwRmFmdHhXVG5sZWI2Zk9Nd1l2cFlpQVNQaUlDSWhTdjA4cTlFamYtWC1iaTdibEtzdnJiMFg5SlE0Q2U3NnA3dnRSQnM3YUg10gHKAUFVX3lxTFBxeXEwYVV1eTJPOXh3anAwMzE2RExrckJPSnlnRkJQSnVWc1hRcEZnOXRxcnZsUVpPamx1OTlqM2ZkaUlmcko1WXFVajVTTkd3YlJXNFhpSVpmRHdmX29ld09McWhueVg4SkdSdTMtMGhzX0J6Yi1Qa3V1OGhhN0xudWh5S0wwU0tWcFNzdl8yNm44cV8zRHdUS0VaUTNWZkJwUXNBcEVFbEdzZTBBcVltb3BvX1F6TzNzbXAzSVZwdGpKZENzRm5MMXc?oc=5",
+          "title": "Dólar hoy, dólar blue hoy: a cuánto cerró este viernes 25 de diciembre",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWTYwaHF5MS1rUVZid1k0RzM4MG44UkhaUldPMUNiWjYzZWJ2SHBEVEF6Q29hVnhOS0dyZUtfMVg3ZmIxa3dpamo1MHZoQVlsQWtiS3NmMXRKREN5SW50RTlaVVdTWWY4SjFhcHZnZUVzRXV0d2gxQmszSFFBZS1xS2djaFV2MU1ITk5QdkhaV1FqMWJVb2RmOGYyWHdEUmg3YXQyZE4tV1hPcFhPV3d3NnpsMjgxY3paYzJvalZoenlDYVhxSGfSAcsBQVVfeXFMTkNpbU13d2RzMkROVGFIQjh3NlVRdWhlRkRySkQzSk9PZzRFclEyLXFCNEI5VzZzWE1LbHZySVBlZ0M5WGVSeDBHQUFqVllTQWx6WUlYXzlTT1lqNktQWmhBOGhrS2hpY0Jvb1Vad2lnYWtoS0lMSkZBWk9UMkpLeUhUYUpWLWdKTWllUno5dVMwaEg1c1NSTFoxOEpDRGZJTWtWUzRCZDVtQjRzT0EyM1E1NVFjZVB0R2NNSnFYQkd0TndRa0sxOUlZb0E?oc=5",
           "source": "Cadena 3 Argentina",
-          "date": "2026-12-24T19:07:53.000Z"
+          "date": "2026-12-25T19:04:35.000Z"
         },
         {
-          "title": "💵 Dólar hoy jueves 24 de diciembre de 2026: Cuánto cotizó el oficial, blue y mayorista",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb1VNV2dranM3Rk1FcElxZmhvbnE5ZG5DS0FWNHJFNmRFNVlKckx5UER2N01oVmh3WHBrYk9LNXVzREJCUTE4QmplaE0wel9yOEU0ZVZZN1EzZWJjYzZ0OVZkSHNxejIyMndiMzNsa2dsVEdLLVQxSlR2UFRaU181V0FFQ2VVV01GYXpJYmNXTGlJNE45SDhnai1XbUR1Zk1EakxTNk51bFFsaXdIejZWeFIyTlNnRUtF?oc=5",
-          "source": "La Noticia 1",
-          "date": "2026-12-24T18:28:28.000Z"
+          "title": "El Banco Nación confirmó a cuánto abrirá el dólar tras la Navidad",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQW9OTWhzdXprQzNfUnFKQXRaSkxoNnlteng4UWdvSGZESlA4WnZxZ1hoNFN5NDZEYU9XbHFIQUdWa21taGhTVHpKZ3hlT0Y3NzhGY0dNMldDQmp2eExpY2o4SWhDRlozNEFWdm56dVRSOXkwbG8xVUVYaFFwVldBNlM5eTRfenp6Y1E2X1hxNk9weF92Mm9BTmVsc2NDakM5SlBfSmM4aXQ0X2xnNkdNRFJyekI3YmpuUkdTaw?oc=5",
+          "source": "MDZ Online",
+          "date": "2026-12-25T19:00:00.000Z"
+        },
+        {
+          "title": "Confirmado | SpaceX regalará acciones y las depositará en las Trump Accounts a las familias que completen el trámite desde la aplicación oficial, verifiquen su identidad y acrediten el vínculo con el titular",
+          "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQWUpXd0NnTW1fUE9aUUV6ZGtMM0ozc2RDTGxhMlRCRnRXcFpnQzJNdFk3NEdocWo1dnBTZjRUclFGaldPSjFPM0diSWI1aTAzd20wTk11aFg5LVpMOXVwUm5HZU5kZ2FjZzBIX1FEdm9ubDdvb0tYNFhpUW5VQTVBYXFhaDhwTTBiTV9Kbjlpb0ZQd0tOY05xRDlJNmx0RzJ3cGUwOE1yajViek9wVHlJMTUxUHpsSFJSbndrdDRreGlfT3JPUl9zUWtkam84bDBsVlJHNVcxMHlxNGxvX0Y4TnZ6SGFmZGh6aGxVSmNlZng2M3U2aklXcC05V1dkeXVIeHNJZ1A1a184VEFJZEltNTJiVXBRZmVPazNBVjF2SGVXNVZoVVpIclhkWDNVbFBVMkpsaExMb3V4QVZnbXd3Nm02N1AzUkdGcW1fZy11Mm02VDBpRElJZEQ3elVBQnFHS1VodnJ1dFFhRmhsR2Jn0gGKA0FVX3lxTE5HdFJhNkYwNWg4QXhTRW96a3ZUM1Y2TlYyalR0YXhEMUlMTk8wcGNBVXRvR2p1V2pSZkFuN2hFSmVaQ2lZdlppVVZnekZ6SFFabzlHMDNGQ2o1T2twQXFUcWhJTGhwUFZjYjhNemZFemoyV0R4b2pHQ3NxZmZXTF95OVdHZWVyeXAyamJ6VGVxUFZtaURuWkpGQ3RYMlZuOVNPZG5tUHZwODJrLTROdDRCLVBfNGVVYm9IbV9Fb0hITXZkeGthU0RGSUJxWjBhdzd1enA4a3ZuenhQckxwZWVwMWJZYmRybzdlbmZiY00teC1lVUJHSmtBNmNqeWxzYUpZRVVzajVYb05TTHVzamd0UmFRUjBVVTVfamo4REdKclBSTUNEVk9ETlhqaUxCc0hmTlFIelpmWW40bUttZHFGb05hWElBcUEtSmhCN2xteFdkV1FSNnJqU0FYYU1xRzN3OGlDUWNrS2NwT05EX0xRTm5sSUpDemE3NHRlVk50RGs0Mkc2WXp3VEE?oc=5",
+          "source": "El Cronista",
+          "date": "2026-12-25T17:38:33.000Z"
+        },
+        {
+          "title": "Dólar: pese a nulas compras del BCRA, el oficial alcanzó los $1.630 y las reservas rozaron los u$s53.000 millones",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rc3BBS3ZkZ0ltcmNGM210RTZxTEVuQTB0RVlDeGZEeWl4ZUhtenJmSjZqT1pLam43N0FJdHVKTllqLWM1WmVUNlEydlZCU1RMUzVYc2o5LXhwXzA?oc=5",
+          "source": "www.actualidadparana.com.ar",
+          "date": "2026-12-25T14:36:37.000Z"
+        },
+        {
+          "title": "Euro BLUE HOY: precio y cotización de este 25 diciembre 2026",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUjhVaEV2N1V3R1QxQjh1a0RQbTlFSmc0Sm95NGYxaE9qelJiOXNxa2hnMG5PamlmVUlmVHV1X2tsTzhvN013NnZwbll6RENXaVczSzdHYUlHRGFySXBSNlVvREEtSHE5Q1VLQ09BV0huTVZQc0JkdnlIOUJ5RklKNGNqYXoyZw?oc=5",
+          "source": "Infocampo",
+          "date": "2026-12-25T14:35:04.000Z"
+        },
+        {
+          "title": "En el feriado de Navidad, el dólar oficial se cotiza en Bs 11,68",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM0NXeWFSQ1FRN3hDVkJWNWtSdTBDWlV0bldNMUNPaS01U0pGRU1URVU0YnVxcHVVQUFEdl9lSkUyOGlZbGMxN0g0VVJTN2dWeVpDb2NZbnZfLUhvZDIxVjVFNl9QVnE4Y2dHSTBtZkt4Nk1DLXRsVWZ0UGpIVVl1cXdfTnBNQUplUXo3Z0VlNDBFUlF5Skc4UzNCN0FHNlZUNWdGd2UzZzNueWV6SFE?oc=5",
+          "source": "unitel.bo",
+          "date": "2026-12-25T13:50:44.000Z"
         }
       ]
     }
