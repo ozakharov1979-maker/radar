@@ -1,69 +1,69 @@
 {
-  "generated": "2026-12-31T10:22:43.033Z",
+  "generated": "2027-01-01T10:24:53.552Z",
   "sections": [
     {
       "id": "ai",
       "title": "AI и LLM",
       "items": [
         {
-          "title": "Что читали на БУХ.1С в декабре 2026 года: изменения в налогах и спецрежимах, искусственный интеллект в 1С и зачем становиться плохим бухгалтером в новом году",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE55ZlZuV2FyeVdRbW0xUGJxZzRZd3F2R3F6S0JEMUl3M1Q0ZkxYN1Z5VHdJcTVib1ZBczlCMEY2RG9Va3VVdUZLUnB3VC1xeXFxM3ViMHlTTW5QS1FQZ25zMldLbzljUlBHcXZodUc2SHNkaENTbEJTQzRRUmw?oc=5",
-          "source": "BUH.RU",
-          "date": "2026-12-31T09:50:44.000Z"
+          "title": "Глава ИИ-направления Meta* извинился перед сотрудниками за слова о «глупых» людях",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBmcjdVbUpfaHJSN0xCZGNSXzJKVnJnQWZxeXo0eThRNE9WNFVBMDBzUGFsVlh4Y3JrcXdDb0xZNUJraWM?oc=5",
+          "source": "Runet.news",
+          "date": "2027-01-01T10:20:52.000Z"
         },
         {
-          "title": "Эксперт Храмов рассказал, как долго длится перестройка работы под ИИ-агентов",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTkdldlFnRm93OC1oVjBZVHI3SmcwZlRZVFdTend4QUlldTNpZUVMYUYyUjhTdEJGZW44X1ZVdXoybDZEQnNUQ1hRSEtLX2tOT1FrRjl5Ukc4X2IwbHVaNm5xSU1UYUo3YnpaYnp6VVNkVVZEeER5MHlfLVkzYzdLMGRJbmlKMDFKM2UyTU93S1FsSTh5ejh1Z1JqTFB1cU96Z3pkTmpkUlJCcUZSRV9LV2JLTF9qNkprSEtz?oc=5",
-          "source": "Финансы Mail",
-          "date": "2026-12-31T09:36:16.000Z"
+          "title": "«Агентность» стала словом 2026 года по версии Merriam-Webster",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdXpJRF9PVWtzWjJRT3NEeFFQcDcxVkhIWFkxTlMwN0FGQ0xWQzdxYW5oeEZnQ2Q1TE5QR0pZcUxueEtqODZNbk1CWmFnQU1YdGFnY0c0bFhRMnM2OWtlYmJQbmFNeEpaQ0dfZUFBWnozaGlocExIM0lHazBjMzJ6dU5wSHdSSExka2VrN0hEM0o4Mm5XazhB?oc=5",
+          "source": "Компьютерра",
+          "date": "2027-01-01T09:59:43.000Z"
         },
         {
-          "title": "NAVER подключила ИИ-агента Bird к инструментам управления магазинами SmartPlace",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQU09EdGdsZm9PWVpxOVdyb2s1OFdSemQ4czRtS0tWS1piUDV4V0dCbnBVYnJ6SGVvOWdqMTRzVGE3dU1vNG5OU01tTl9SdkNTdXgxWmlPVkxoTjRoUGRhcWZHXzdCN1pNNWZWSjYteEJHdXBLQ21hbHlvVEdpOU1PSlhEclIwQVpFdVVZ?oc=5",
-          "source": "Unite.AI",
-          "date": "2026-12-31T09:36:06.000Z"
-        },
-        {
-          "title": "WSJ: Болгарская фондовая биржа опередила бум искусственного интеллекта",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2RnTDBmTndpcHMtaV91WmlUa3o1X3dhdEFWdnVLNTN6MDduc2dBZHg1RkZzN0ZLME1Rc3hvLXdhd0psVDBzNU1rNXFoYXFRYURPVm1ROWw0eWpSUXZHZW0yMnpqYmpnX0N5YWJ4czhoaVlrRFpuVHNQRnlnYVpoYXRqVV85QWRpNzVZR1doc1Zod2lvcEZ2ek94MXJkUnBOR3o0anhyZ2VrQQ?oc=5",
-          "source": "БНР Новини",
-          "date": "2026-12-31T09:02:17.000Z"
-        },
-        {
-          "title": "Неочевидные итоги года",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9HUHZuQWxibXNPalhudWNHdmhCYS1RZkxMOXFIWHRKSTRDd2RpTzZTYVBjd0JuTmxaWFB2dVc1ZnZuS3JFMC1tSEdSS3JxSkdyR1pPTzVpa0ZHcmFlSHZON0JSX3BxS1VMZHVwRllveETSAXNBVV95cUxObldRandubVVtSFQxcEUxUHhUSVZVQ1ViWjJudl9ZWjZwdUxhbU5KaG96T2pOSGkxMkcxcmt3QUhhemtlenYtTkRtakpiZ0V4T2dwT3g5MUtJaFhiQXh5dkNhZW9TN1NyekVHQTBhMVlnRi00?oc=5",
-          "source": "Радио Свобода",
-          "date": "2026-12-31T09:00:19.000Z"
-        },
-        {
-          "title": "Anthropic заявила о предотвращении кибератаки на фоне раскрытия Google кражи кода моделей ИИ",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZEdIM0g2V2g3VS05NWM2UVRNVGVwTkdvTHFqWmRzZmk3Mkl2NExyWjBNTDFuNHZHaXYwU0lDQ2docjRoeVl1bVF0UlpseWlIaEk3dHJGNG1FeXgwNkFGaHhTN3BKbGVjOVE3cVdEMWNLT1NJaGtPc0l0OUhzYUtpRnBnZkdrQmFRMWVIRUQ5SktiWWlMWHVQd2psOHllNXg4SXBqOGxWZW9vR3c?oc=5",
-          "source": "Euronews.com",
-          "date": "2026-12-31T09:00:07.000Z"
-        },
-        {
-          "title": "Глава Microsoft AI прогнозирует серьезный инцидент с потерей контроля над ИИ в 2027 году - NEWSru.co.il",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10aUhxT1JuVzBaWkY2YmtORHVhZzFzYUpjR194NUVrNTluWEZ5MEhFd2xCNnJzYUdkLWoydW1nMFBfYjMwUGRoclp5NmdaUXRjQnFNLUowSWZMZmtkVHM5UzN0R2VSQndIUkllU1lGZ3pMRXJPclM4VFpJb9IBggFBVV95cUxPdXJuOVZ1SVVtX1EtQ084YVVGWl9TNnFCcWlkOUJNOXFheU4xTUF2bFpyQl95TU1ZNGNWTC1KT3VvMGdMY3hmYXVSNXBkUkl5dUVoZThRZG9rMjdqVHNmRTluZGVMQnVHZDA3dG51cUZXR1hwb3dGMHdCY25OdDJqemNB?oc=5",
-          "source": "NEWSru.co.il",
-          "date": "2026-12-31T08:49:51.000Z"
+          "title": "Прогноз: японский автопром исчезнет через 20 лет",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMXRvNzZKZDJ2dnJ0Z1FDQXZTaFZxbEg4NTctS1h2ZHlEWmJzeFVVQTNmbWFZYlpQRDhXV3R0LW5LS0ZOY2tFN1JxeTU5NHA2NXpGZElHNTNIM29xLUpBQ29OWXd2dVpJaFNKTGtWb2hseU9JMVJ5M2dBMnM4QWdPT3BwVUk5dzhZT0k5UFBRMVkzVzY5VkNocjgwQQ?oc=5",
+          "source": "Motogonki.ru",
+          "date": "2027-01-01T09:56:37.000Z"
         },
         {
           "title": "Искусственный интеллект будут использовать при рассмотрении отдельных категорий дел об административных правонарушениях",
           "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQ1BmclFHc09mZDVaWnJDVWp0czdwN0RKbVk3c0duOHZLOU5tWktQa2dacy1aT29CZHpPTnVUYUtQQVRlal9XbEx2YUUyaTRhSjZpWWdhcVhmY1BabEdEcGFpMVFLdVdreW1IT003eFN6NHZZRVl0THdZbU5sVG1Qd1g1RWJxVHRoaWFsWXU4T0xHN05YMDNUakdjQmgxVDhvSnNLWVVJSWJsZzE1QUtFWUJNWnVkdXBmWkQtWVIyRE5LVUR5Nm9pRDN4WXMwN0NsTlZuMU9JQkxrWjh4V2FoUl92ejNYbVFIdTNYY0czMjV1WVZRTWFOeV9n?oc=5",
           "source": "ЮРЛІГА",
-          "date": "2026-12-31T08:45:33.000Z"
+          "date": "2027-01-01T09:42:04.000Z"
         },
         {
-          "title": "Искусственный интеллект и техногиганты столкнулись с волной протестов в 2026 году",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWFNjUmU1QkRPaF8wOGpCTUxLSk5wMVhsR1EteHNPV0NiaVpQLWJDZWhuSjBsN2JocDVLRUpNa2hGdk9qYlJpLTVobjJ3bVE5aXZBWlh4RWV2RWlGRGVCR0RLTXd3dlBmSkFkbFU4S0FkVmhPRG1NdW1IeGFGQm9PQzU5VWZvTzVNVlRfdXZ3TVhCdTllSnk4UGpzYUNLTkItd2pCcUN4VnlvM1NKNUp2RnpZSFo?oc=5",
-          "source": "Компьютерра",
-          "date": "2026-12-31T08:44:56.000Z"
+          "title": "Четыре человека за 60 дней обучили ИИ-модель на 2,66 трлн параметров, которая обходит DeepSeek V4 Pro",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdDFSTjJsZVlPMHNzMk5lZXQ5ODIwdGxlQjB3LVF5VFJfR0swRi1jelQ2ckhIb0k5TVlwbVJ3ZXpaTFJzRDdyLXdNTks4MmdqdlgwUTZWbVFyMFRzcW1BQVh0aUlfZkpWMUJ3dWg1NmVHalRQR1dUR08yeWxJMGM1QVRyS0RFSzVBUEZZLXA1YllhRmlxUENVSDJDdjg0RjA3Z0ZwZ0hzX3FSdFZwckN2QlRsMTd2UTNPRW5uQ2lMTEpxemFfSjZRVXdPRVplcWNMQm1wa1NheEXSAd4BQVVfeXFMUDNzQkpVTHlKd0pLdVdsaWlRcGEtUFJGRTE3MFlPSjIzSjZEblpjZGNnRWFBZUxaY1VYbGRDUjVUcVh6bWVGUVREY1N3U051U25QbVUwNndMUHBNVjFEdnFjSHdoUzBvYzNmcUNWbFZxdmFWVWs2Y1NnX0kzNkpPVk1fMHZ6TTZybzV2WFhRbmxCc0VBTlVMZkdWSHZsR3JnVmRKUjVsb0kzckdsQ045ODRYS29tSExENjN5eUZBdlJReVppZXVqYzJHT1Y5RE44RXJKZlY5R1o5N0cxaF93?oc=5",
+          "source": "iXBT.com",
+          "date": "2027-01-01T09:31:00.000Z"
         },
         {
-          "title": "Хакер похитил код двух новейших ИИ-моделей Google — Новости мира сегодня NTD",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16RkJ3a0NaemNsQjdwMUljSnVDajZaR21FbTRweEdFLW0wQklOaVhKZk5xUGt5VFgxcldPTFVVZ3VHQ2txc2QzS3k1X3JEQS1IdzA5RWs4MlNWSEpfNi00S0QyV3QzbFU5OUctaDR2SzdpWHg1LVNpNHBuUmJjVjA?oc=5",
-          "source": "ntdtv.ru",
-          "date": "2026-12-31T08:34:08.000Z"
+          "title": "«Искусственный интеллект» с Юрой Борисовым, «Ночной гость» с Гошей Куценко, новый «Отель \"У погибшего альпиниста\"» и еще 12 фильмов января",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBvbloyYlByenQyOGZqNEwwZUktMWFMVDVwNGNTQlc4bmhnMnpGb2pYa2V3YWU3cEs3TFp5T2JYSGZjRlBqSnVqM2ZLVlo4cGlBNkNQT2otdEk4UdIBX0FVX3lxTFBoSUNKMkU3Mk5heDBZVTlmQ24zUnZneDVrTnVGSXVienphNXZESDFUSXRjbnhpZEpLZ2lweHdNcTZ0YVB0T0QycUpTYlhKX0RNX0U3WUdIbXZEUmlVRVYw?oc=5",
+          "source": "Кино-Театр.Ру",
+          "date": "2027-01-01T09:30:08.000Z"
+        },
+        {
+          "title": "Искусственный интеллект раскрывает потенциал в сфере защиты окружающей среды.",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9RSUVxanNnWFd1N0JvT3RRX3VPcGVITjEzQXBwcHlTU29mZ1JlOEtyT0ZQeURxdEo0dDkzeGxfRUczNzRZWmpBYXc2T25kenZIY1VRMFRxSVNkSE91ZWdUNmp1Vnp4OTJ6NnZOSVlaOXBXYzlKc2c?oc=5",
+          "source": "Vietnam.vn",
+          "date": "2027-01-01T09:20:56.000Z"
+        },
+        {
+          "title": "В США рассказали о необычной сделке властей с ИИ-стартапом",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY1NpMWxTemtRb19jSXFvODE2MmdzY1I1bklzWC1uc2Znd2RVamtsNW5MUFdkYVdmSWRFSTl0Ukx0MEdwaEJfdEh2Sm9OdS1LRzB2SWhUd0NkMFg0MEd0QzZ1M190MF9QblkyVG45dmRhR093MUNUVXVYTmNhTlVDdFNyMkVhX2vSAYwBQVVfeXFMUEtHVW1WdDZpMTdpU3dPQ3MxNkt0OGFHWVhEUE04aVdLSlJtcDM0RWh6bVRRVGJFcXJrcVJtVG4wWTczdGVNcEluQXh4Z0FtZ3E5SHJibUhjaDAxQU9mTjY2ZkZ3dVlrUlhnN1ZHRTJCY1RKZk5TUERIVy10SWxGaXdxbWNPbmlrc0tyN3o?oc=5",
+          "source": "NEWS.ru",
+          "date": "2027-01-01T09:18:00.000Z"
+        },
+        {
+          "title": "Доллар больше не панацея: почему мировые капиталы бегут из США в сторону Азии и ИИ",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE13Vy1Eay1jLWJNeGZtd2plZ3JFSTM4Y09MVGtSTEc3cERNUy14U1RLMmlwdmlJNjBldkpFUHo3R3NsaGE0Szl5UzVJblpXY25qYXRsdDUtWG5jSDZBczBibmhrUnk1am96eW0xV1JCVmpRRmk0blliMw?oc=5",
+          "source": "Правда.Ру",
+          "date": "2027-01-01T09:08:00.000Z"
+        },
+        {
+          "title": "Разработана универсальная архитектура для создания нейросетей на основе мемристоров",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZzBsQ2x2MzZrOEg5RjRLSElFZWZCUElzLXdOdzZWb21XNW5XTkl5b3A4Q0NoT2RSemRtUWNPZkZMbUZFSkZSbVQ5d2ZwS2R1MjQycERLbklLaU9uZWJsd19ha2VtdkM1cWtwRmhtaTdRZlFreXozcGgwLXkwbzhqUkRsVXlwX1pMY3lQRDNrcUExWld2MTdydFZuSUYtU05nUUVEUDNKQ3pCbnAxUmJVT3IzM2FaYjAzT3dLSE5CaFF6eFJqeXJXTDRWYkxGM0dGZUg5MHNma1g1eUctNHh3em10QzVYbWc?oc=5",
+          "source": "Научная Россия",
+          "date": "2027-01-01T09:03:26.000Z"
         }
       ]
     },
@@ -72,64 +72,64 @@
       "title": "Финтех и платежи",
       "items": [
         {
-          "title": "Mercado Pago quedó en el centro de una estafa de $100 millones en 53 tiendas virtuales",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZmVFOTZ6dFVyWVhIalRWam9CbFdRMWRncnFfcVJxU0IyYUdPdG85dF9DQnMxaG9rN2lIel9vTV9NZWNPZnZvV001eXZzdV9SdVVGdGJ6d1JacWg0Y0tWOF9IQzI5VGlvZnpscl9sWGRGWXk3RUxUYkdqQmxYbGVBSHJ4bG15N2ZZRmZKcTdIZ19vWmUtWHNta0FvelMwQjgyUlA4WGp0Qy1SOVJwZWfSAbMBQVVfeXFMTmRSUGVNcW1Idk5zak0wZkJKVnpDZzhjeWpjZ2dDWjIzUDlFcmNORGlJMnpNNmdjV0JsdElIZFdabU4wRW1zLXJjM1YxWURJSzdTUS02SnFINGhSWEEtUEUzeWZHRm1TYjFLWVpTclhHYUVFck1rakc1a3ozbTcybGZoeHhpS0QySEJUUjdqRkZnVk45eE81RHFPT0VYM1pmMFUtQkVqN1N5WThRMkpHR25WVWc?oc=5",
-          "source": "Urgente24",
-          "date": "2026-12-31T09:16:15.000Z"
+          "title": "ARCA: deroga el nuevo régimen de información para billeteras virtuales",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUE1rQ3EtemsxWC1SeFZrRUZmam9GLWFFQ0dQY0wzb0Zfb1dLbWtOWFhrMHFZR1RNTVE4Q2ZuYTR6SE9JWEpPYzlaY1JXa1R5N3VYMXVlTTNIRHI2ZE5vd3ZRQkcwSHg2N0o0X01pNDRFaEl6NHNVOVJyUjJJTGR5bTFhb2JiWU9RYXY2RW5RZElsVnYyWjdqVDc2OGh4dWVnVkV6NnpNd9IBrAFBVV95cUxQRm16MW43bmd2RnFxT3J5SnhKWGRoZVJuelI3aVh6eFJBQXNRcHFMdlBwcE8wd0VpaVUybWFGTFFUcjVSS2c3UThBVm5fUGhUVXBHR3RNYWNRbUxmUjdKTjl0ZXVRUEcwS21DSkVlemcwczZUX044c1BDN09IMjJEQVRWWVBtZjEyYTcwWU9rcGhSaTZuaXcwSHBMWjRqSjV3SW95ZG9YT3lWOFVD?oc=5",
+          "source": "iProfesional",
+          "date": "2027-01-01T05:13:05.000Z"
         },
         {
-          "title": "ARCA frenó cambios sobre cripto, pero siguen los controles locales",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPS0thWGpDbWdhY0ZsdXV4Yk00aHZZOGxPbzBPZmx5SFJXT1Y0TWowT3JPejlRbTc3UFJ0dmFsMXBPX29iT3JKS0FhYkpYWnN5dnVpN1JtNE5icE90azdPa0lVNzdJOTRtOU0wS014ZEZkNGpmZ2hkNF9NVmVMTVR2Q3hsSGZoWXlKc0VaMHkxc3NnS3lmY0dxNFQxYU1RSnBU?oc=5",
-          "source": "Opinando San Nicolás",
-          "date": "2026-12-31T03:41:00.000Z"
+          "title": "Cómo comprar con tarjetas de crédito después del bloqueo de Prisma por el ciberataque",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORnkybE9jZEN6VjhGV1ZDSHRrbEtRSUdWZjBLS0tlcVg5WGtsV3lSMkdTZnJhSzE3b3hXWEhPZFdOcVVQRVd0cFJVSmFfLW02QzdpNWc1UlczaFJBSmdqSmlOYmRJZjlJM2VFVTJZb0pSTVVpZ3ZvMGFfMUtXbEI0eHVBMG5wM1ZFcnJORG80N2hoR0JtYkpNS2dObUY0RmZIbXFYVEw5R2s3VkZZNEZxMlJfSmwwd9IBtgFBVV95cUxORnkybE9jZEN6VjhGV1ZDSHRrbEtRSUdWZjBLS0tlcVg5WGtsV3lSMkdTZnJhSzE3b3hXWEhPZFdOcVVQRVd0cFJVSmFfLW02QzdpNWc1UlczaFJBSmdqSmlOYmRJZjlJM2VFVTJZb0pSTVVpZ3ZvMGFfMUtXbEI0eHVBMG5wM1ZFcnJORG80N2hoR0JtYkpNS2dObUY0RmZIbXFYVEw5R2s3VkZZNEZxMlJfSmwwdw?oc=5",
+          "source": "Minutouno",
+          "date": "2026-12-31T23:35:51.000Z"
         },
         {
-          "title": "Verano 2027: bancos y billeteras ofrecen descuentos de hasta 60% y 12 cuotas sin interés",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQncybTdNb0Y4S2czSXF6eldxNHMwVzZuWEw1SnAtSGFwRVU4aFFleHhhRHFMQVBVQy12Z1VoTnM2MXFuN3pIZzJCSWRQbFFMOHM0SmM2YnNRMldpc0QyalQ2SGZGcTYxRTg5RU5teTBGeW1tb3U1VWlNQXBuUXhidmhDMFQwUHRSOHFwYkNfMW5SRWxlSVl1UjFISkQtNWZFdHNfSGhlYzF4NUk3SGJ3c2lNWnNMTUZIaGZMZDRpWThhZ0XSAcgBQVVfeXFMT2QzNjU3LXlYVWt3OUlxLUNmNGNKWHoyekw4NVh4LU13WnJhUWY3QmtvMF82SlpYd0ViTTQ4YzdvZ3l5cE9yM0otdEd3T0xnN0RXWWJlTWpYVmpzVnlQOElreklHNHl4LUV0S2JReFVVWVBQZS1yRWlFOWx6WFVvU0Fkb1ZGazNjWlFVMUFCdkt2ZUpNOHJ6THJkbTJHd0lXb3hTMHFfQjQxZUtBZ1hNd2ZoWVU2UU5yZzRiNldOaFZpcHpsTVJETGM?oc=5",
-          "source": "Ambito",
-          "date": "2026-12-31T00:48:00.000Z"
+          "title": "Reportan que un ciberataque a Prisma expuso datos de un millón de tarjetas de crédito y débito",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPT2xCb0tZNUtfbGhYY3kwQ0VldWJpaG9mMVVySU5YY3dYZFdqZFZTd2NOaDg5S0xIQVpoUDFvYkY0ZUVyLWUwZnkyRUdfQktEUzFUNVphTmhoQi1IdU1ISzhJYVFncm1pYnVQWmZnY2ZnZW5leGpGSzU2OVNNY2dPRTgxaDJzbXBMc2JBakc1UV8tUTNld2s2UHJqdUxCNkNIR21md2FnR2hjV3VldjUycHNKdTh3SDJySVgydzkzaUoxUU9oRHRrT0FZN1dBVDNDN3ZkMWhUREFiaUtFQ00wNGVKTU5DaS04VnB5SDBR0gHuAUFVX3lxTE9PbEJvS1k1S19saFhjeTBDRWV1Ymlob2YxVXJJTlhjd1hkV2pkVlN3Y05oODlLTEhBWmhQMW9iRjRlRXItZTBmeTJFR19CS0RTMVQ1WmFOaGhCLUh1TUhLOElhUWdybWlidVBaZmdjZmdlbmV4akZLNTY5U01jZ09FODFoMnNtcExzYkFqRzVRXy1RM2V3azZQcmp1TEI2Q0hHbWZ3YWdHaGNXdWV2NTJwc0p1OHdIMnJJWDJ3OTNpSjFRT2hEdGtPQVk3V0FUM0M3dmQxaFREQWJpS0VDTTA0ZUpNTkNpLThWcHlIMFE?oc=5",
+          "source": "Rosario3",
+          "date": "2026-12-31T22:08:00.000Z"
         },
         {
-          "title": "Caputo obligó a ARCA a dar marcha atrás con los controles a billeteras virtuales",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPYlB3SDFzQTBmQ3VvaFZCd2hFUHlPTUhJZUpjbTI2ZU80RTVwOTdkSnZRbm4xZkhDc1R6TTNYZDREb2t2RWFsSkZMeUFQNHYtZVBvYnJGenVRU2dwb2otbERvYXhxeDBSNTV5eWNtanZ6ZlpNaXNKbk5KY0dqVUN1UGJ1Y3ZQeHJzMk5RV3ZNWi1ybFJYenJzb3ZkaTF1eVp5MDYyeGpxSWxkTWhtcEk3UWZMT1MwQ1pkOVdpZzk4S2VvaXZFY3VuSW9RdUFUcVhm?oc=5",
-          "source": "Identidad Correntina",
-          "date": "2026-12-31T00:05:49.000Z"
+          "title": "Chascomús: Bancos, billeteras virtuales y tarifas de luz encabezaron los reclamos y consultas en la OMIC durante 2026",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMU1VSHN3RnVRdGNlNGk5RkVlcHVSb0t0UGl1X1gzRzc0YzNic0dTY2xyY3NZTmp6YkxEM0xNLWFuQUpuMWhYdmZKd1BPWGNDUExULWhtM2ZreWRVcWkzcmM5czFraG11Z2lidnhZSnhYQy11THFnMUxiY1F5WmJBYUdlSjl1d05OU1NYQnVKUnAxWk4xU2NXVkVLSTRUeTJNX0NUNFRiaGN1a1lpS3dnaTRDZUxkYTdzQVBNcWlfdVZyUUZiSU4xNm9ERGIyX2o3MGtwVFA5dnQ?oc=5",
+          "source": "El Cronista | Chascomús",
+          "date": "2026-12-31T21:45:00.000Z"
         },
         {
-          "title": "Marcha atrás en control a fintech",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMRV9EY0ZDbEgyRnhiN3NYME5hX24tdF9Kc2pRaXZ5T00xTjZVaG9OVTcwM2VnM0FaRHdWbzVBbUw3QmVXUXhKTWJpV2FqZFBLcElmTUc1SWN4blgtdS1ONVV2cnN6UnNRaDVvZDcyV09jYzBKampoTGlZNi1UUQ?oc=5",
-          "source": "Página|12",
-          "date": "2026-12-30T22:01:00.000Z"
+          "title": "Transferencias bancarias y billeteras: los cambios que prepara el BCRA para 2027",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORHhFUmMwWlN3NEt1cDRHSGhsR09kWE9UNG1BM1h6WS1kakdhNUEtV0dTUnhMS3RWSC1jdzF5cV8wUFRDenZUYjRKUF9hcURjVVpDV3RmSW1LMmUyOGFlTUhLU19fdzRXNjNsam9NSzZkNi1BSEM3VUNabWw5M3U2R0lUVnlHUGhnamc?oc=5",
+          "source": "Infozona",
+          "date": "2026-12-31T18:10:00.000Z"
         },
         {
-          "title": "ARCA derogó la ampliación de controles sobre billeteras virtuales y criptoactivos",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR0NkTzRWSXNzMEgwZ0p5b203VHEtOFJCNVFqVnpEWTlSZnpmNnhDSDFfNDhJQ1BONVNEWnlJbENjNHpUWU1fLUhpWDdPUVRpT2NTcU9lZXhETm5NWC03TnZ3Ym1lZmIyRmV6M3pEc1ZQRTVGdHJMVzlHd1dZLVQ4LXZQR0ZnMXl3Y3VlTEZra0tUTWxBVDVqWDg3RHNEbmQ4VG5UOTFKbkRFQnZVYmhvcDBxZzBPcWVrZlBqUS1Md1pRS0tkdEhkVDFkaGVKX2VFOFhHb0dEc9IB3AFBVV95cUxONG44TWhKVVFkRkRhUlg3LUNxc2lsMmJTTzZDTkpnemI5dHBWXzFPVG9GclNkTjl4Q0dCNEpxLWJBVkpBUW1vTDBidmM5X2Y4cjJxY0FwM0NJQWpaM1pIUmxTSkhRU0xReldHOHhKcm5aX08xcDRncjJtVjFCN28yRUtHZnZJZzJRQzZIMktwc2hPTmx2WmhIMFJzZ0pnQ2RQOWcwV05UWkNxMVJveTlPZldTcGVkOGFfSUptN3pESGJ4UW1JdGlhTkc3M0c5am1DSnFWR1Q3cUxyUll4?oc=5",
-          "source": "Cadena 3 Argentina",
-          "date": "2026-12-30T20:12:11.000Z"
+          "title": "ARCA ahora dio marcha atrás con los controles a billeteras virtuales y criptoactivos",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTTRTbTB6bEx3bVM4bUFmd0VGU1RoU2xxa0ZDV1FHbmNYZEZhZmtUenh4eERuZ2ZrUHREeWR2bEZaLXVZaEQyZEZiVGNrUlR0YXVZRTdrVUdSRkxVdjA4Z3lJYm40LXdwUnhCcFlSQlNENlA5S3prNFBPZEtLckM4RlZVVlVvaEo0RF9td1lwM3pMSDQtdVZZX0lPLXVMRExZaGZXLUVOVjhpS3d4RThPYkk2b9IBuAFBVV95cUxQWkl5ZTN6TU1nRnloN0tiTndEblNmbVR3b0w2NHU5OGhldldTYUF6NUU3QkswbHY2WlcyM3N0UEltdWVJUTJBcFZtc0FicDFYMFg5dHBmY1ZvSjVLUWMyc3Rvd3B5a0ZYYlpEb04tc1VGWUw4RVVYVmFtR0lnZlZCeTRadk4wNldybmo1WEFCUER5N1NZS0UyUERMMDVMV0YtczgwYmpLcTFRQVZUaS0wWlFFQU1DT3Nm?oc=5",
+          "source": "Infonoa Salta",
+          "date": "2026-12-31T17:06:41.000Z"
         },
         {
-          "title": "Ripio: ataque hacker y alerta en las billeteras virtuales",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRDJYZkVKVXd6V1lHVkxrYnBDbnRwbmoyRm5CMUtWdjRTemJxX1NOWnhQcG1ZRkpZODljMHVfSlBLVEk2NzJCc29POU1kUzBBRnhDT0Z5ZmZYb2Nrc3Q5bE9EUkFhTlJDeW9PM3k3ZEs0c01UcWktNzRvVlJUdldqSW81dTBXaVh2T1hMTElZQTlfMmI4SEYxLXlNcEcyd2JyanZnbHo0X1plUkEzX2o1OHJQZDUtQQ?oc=5",
-          "source": "Flipr.news",
-          "date": "2026-12-30T19:48:36.000Z"
+          "title": "Billeteras virtuales, kioscos y movimientos millonarios: las claves del megaoperativo antidrogas",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNG1sXzJOcGt4SkdTWHFZa3Zka1NZU3pYSGpuVXJsM1RQbnEwaWtFSnI2cVgyVXF2MTNTajdPUTdFMTdfeUtrOThFVHl6RWZFdjNiMjNwY3NROFJGTHBkanE1UVdxZzY3THNRdW95UzR5M2kwQWItd0sxM2RZZFlnNGdLVGowY1ZrSmZKenNQX2hYeTh0NjZERl9aTEhEcFFCWGVGUDNpelpxNnFWdTJWLVNQNEowZ2lBMlI5UmFaTmNVaEcwanFBekFTX2ZkNXhvWlhIS0ZQZUdMU3lLMWfSAd4BQVVfeXFMUDRtbF8yTnBreEpHU1hxWWt2ZGtTWVN6WEhqblVybDNUUG5xMGlrRUpyNnFYMlVxdjEzU2o3T1E3RTE3X3lLazk4RVR5ekVmRXYzYjIzcGNzUThSRkxwZGpxNVFXcWc2N0xzUXVveVM0eTNpMEFiLXdLMTNkWWRZZzRnS1RqMGNWa0pmSnpzUF9oWHk4dDY2REZfWkxIRHBRQlhlRlAzaXpacTZxVnUyVi1TUDRKMGdpQTJSOVJhWk5jVWhHMGpxQXpBU19mZDV4b1pYSEtGUGVHTFN5SzFn?oc=5",
+          "source": "Diario La Provincia San Juan",
+          "date": "2026-12-31T16:31:00.000Z"
         },
         {
-          "title": "El gobierno nacional obligó al titular de ARCA, a derogar los nuevos controles a billeteras virtuales y criptoactivos",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNdF9jZlVjb29XakRfVDhxTjJIclBqTDQ1T1R3anZ0MTZqZkJZcHhUeHlmZTgyLVhQdUVaM01vckFxbzR1VGZabS1aRVdlb2NKNlJkWmhFUFJTbW84dXlmR3VnRnkxSFJIT1BOQnhRM09uRTFhTlRuNV83a2hSNWRPVGFmUnRNcTRLVVUxZmhpYVBjNHVua1VZQldOUmNYaFVVa0NDLW5fRGxYd3M5d0JUaDk1bW1kV1M5cnN1UVJfN294Zk9rVnF4UGRIcmljYXA1eEVPdi15VHQyYmNXMjZyOXFIRWdVTGZkVHFr?oc=5",
-          "source": "Tucuman24",
-          "date": "2026-12-30T18:00:27.000Z"
+          "title": "Verano 2027: todos los descuentos de bancos y billeteras virtuales para ahorrar en las vacaciones",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRGFhQTY4VWlKY2JtWWVaY0luMERla2hpOW1td096X01kcXQtRkk3SEpqOVhYNHE4YmVMbE5zS3lmMWZxOW9lOHNxRTlGempXSnRhSXRReVNVRnZiMGlMTnhZZkpZNXRqYzljeklWU0dxaHBJVG5GWFpnd3VwYUtpUUgyZmZReVFqbDF3RW5uRWVWZkp5Zkd0aEV5MlBoTzBXOGNxUWdhUHlfUGlKdl92V3ZoSl9OM2V2V0tFNGtMT3p0THlQc2xkaEJ6emZXYTliLU5vWmhVZFVLUXpVMWRPUVFfem9GNkNFR1d0b2VBcEthSjQyU3c?oc=5",
+          "source": "Es Nota",
+          "date": "2026-12-31T14:31:20.000Z"
         },
         {
-          "title": "Promulgan la ley contra la ludopatía: qué cambia para las apuestas online",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTUY4RzdINXVsZHFMSFoyS0QxckdIWE1yaG1vbEpmZU5jUkNjLWVoQ3l6TkVHSEsyd0lINGx5UDdXaXoyWG5ZM09vejJJNXhSV0l3eElnX2JyUG04QVRNZkFEbFA2VnFGSkh3QVdwaWVwdmliV1FtRURhaG1jMVlhb01XZ0lTMkp4UnllaWJOQzliNFc2X3IxbUlXYUM0cHFINHdWOVRjbVVMY2t6TzFQZ0hQamJiaWdfOFBDNDNYX2jSAcABQVVfeXFMT01GOEc3SDV1bGRxTEhaMktEMXJHSFhNcmhtb2xKZmVOY1JDYy1laEN5ek5FR0hLMndJSDRseVA3V2l6MlhuWTNPb3oySTV4UldJd3hJZ19iclBtOEFUTWZBRGxQNlZxRkpId0FXcGllcHZpYldRbUVEYWhtYzFZYW9NV2dJUzJKeFJ5ZWliTkM5YjRXNl9yMW1JV2FDNHBxSDR3VjlUY21VTGNrek8xUGdIUGpiYmlnXzhQQzQzWF9o?oc=5",
-          "source": "Mendoza Post",
-          "date": "2026-12-30T17:35:58.000Z"
+          "title": "ARCA eliminó un nuevo control sobre las billeteras virtuales: qué cambia para los argentinos",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPcDNQRXJJakFBZzk0WTJPcTlDNWh4WnBFYTVxcGN5d1JMY0o2b044TUxKeUJuMTl5SEZ0T0l6YzhZNWVTUGhwaUlKa1g5TTZ5Qm1xYnlsaVl5UXNHV20wX1BnZlF1SVhUUENkUkt5R0l1Mk0wRUF6YlU5RFJvbFJZLWRRV184ZUVRcDVVQndVcUg5N1F6WjM0UnozbmdQYjNGclkxdGpWSy1EZ1hoUmFvZ25qQkRpNXlRMFUzcWZvdEN1dTdFdU1EbtIBzgFBVV95cUxPNm1MOVhHam5lNVNKUV8ySEZSYUU4NkpYMWEzOXJwckR6QnJKREx2SmtwMWxCN3J3SVBfbTlQX3NNU2ZJSzdmUzY0RkE0T0hzQ29ENFNjUXFkNGtYRlNUMGUxYlZiQk0zRTJrWjNUbXdCRWl0WGNjSjdWYVVzV1pZYUFDR3FjS1VnNlpNVTNOUjRVOE9lNWVlSEFiTlUxLXZ1TlJvcnBUOFotMmlISV85Zl9YOExNb1AyOEJhcXp0ZjVMTHNKaWUycEJNVVdvQQ?oc=5",
+          "source": "Sitio Andino",
+          "date": "2026-12-31T14:15:00.000Z"
         },
         {
-          "title": "ARCA suspendió los nuevos controles sobre billeteras virtuales previstos para 2027: qué cambió",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQOUJXQjJxZExYeUE2bGVLRTZLSGJIYjRYSFItdUlQTktjVVhydUl5NHpETXRQZEx5Qlg3RFpOUG5Zb19ySklqOERZZGJOVWh2dWdDZWZjWVZzeHQ5RTVRaDRXcUNoS29USC1LWDFnaDkwT293RVU1a29Bb3hsZ0FJUDRGOXBOQ0NJVkl3NC1WeGZkbmFESFp5N1hva0YxMVFCVVFNbXFNc2xwR08wUTg1WTQ2clR5b21DblQwOWN2SGxVVVNoMU9TMFRxd0lEMVNuN0ZYWmZaSdIB3AFBVV95cUxQcXJlV2dfZGY2ZnZ1eG1GVHBGeEdXcmVFZUpNXzJKcnN5X2Q2Qkg2WURJSUtlcjZDR18xLTc2WlJjNWNERExvUDQ1a1FuUllaTjhkRW0wdHFEXzNxZVpOaWpSY0pQYW9VSUdpOWhUTGRjblltUHFRQnFzaHZsRmhyd1d4ZU1nRlFKcTVaa2xGSFJzY2M5YkxpdjJ6ejY5a1o5enVpRkN4WVFINE5nS2hma1VlTlNGQ09LMzJGbTJWM19RR0lFRDNUY2c5Mkw1VXNfT3lwRkxhVlFmRlZq?oc=5",
-          "source": "La Gaceta",
-          "date": "2026-12-30T16:55:32.000Z"
+          "title": "Transferencias en enero de 2027: qué pasa si enviás más de $2.500.000 y desde qué monto los bancos y billeteras virtuales informan a ARCA",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOUIwa1RacDlQeTk1Z1c1LVpmVklzMUlDLXd0UVg4M0s4QWhnbFM5V2M1dE93U2Y4VFFCb1YzanRCU3pBaUstNG1Md0w2WW1wb3l0a2RoU28ycmhyY0Zwb09McElfY2J2NER3VHR6Wm51ZXVYQm1WSHVoUDd4UjI0ckhSakE5MWhoOHFYZktGTVE2VHI3SkV3cnJBUW56NFNPeVgzVHBYdU14Wk1yODZZY1NhZlh4S0dEZkJzQmd4dlBDdHhGd2lpcWRJNjdYLU5xbVdENVc5ZVo4QkVIVzZxWnVuX0Z2cVowakw5c1dqMnBndGxhVmZ6Q0xJbjBiNnlzTXZ4Y2xIZ1F0Zw?oc=5",
+          "source": "Canal26",
+          "date": "2026-12-31T12:20:00.000Z"
         }
       ]
     },
@@ -138,64 +138,64 @@
       "title": "Экономика Аргентины",
       "items": [
         {
-          "title": "Carlos Bianco critica las políticas de Javier Milei",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSFlFaXdRYVFQQXViakhlTV84OFdOTjc3dXhiX1BjeGlaU1d5T2NIU3hYQzBFakUwR0wySTgyTUpURG9tMTlIRVROTGtGRXdUa0FoQ05NN2t3REhFVmdPZzBmWHJpX1BWbGJzM2o0Qmp2RkNkSjBWVmRyZ2oxbmp1MURNdVNKU1FBLXVvVE9lUDZZRG02ekE?oc=5",
+          "title": "Dólar blue cerró a $1715: a cuánto cotizan el oficial y el paralelo al 31 de diciembre",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM2VDblNablpRTTFWdGxnV2xOV0VlSUNoV1R6d3ZoeHlHSTVTbkU4UzU3ZDNrTldFRl9LaFpfMHlQbE9xMG91MVFsSk5jNThfdFR5ajVjWTJRdHdFSF8zSms5UldWbGhENk0yWjAzeXZqUWtHbl9nTUpsT0JDbGRLUUk0Wkg4cmlQS3pBVy1MakFtbjBrN2lOTEtlWWRzbzVxSmtTeDhXcndoamxXY2JlWFVraw?oc=5",
+          "source": "Prensa Libre Online",
+          "date": "2027-01-01T09:30:31.000Z"
+        },
+        {
+          "title": "Economía de Milei: dólar atrasado, bonos en baja y riesgo país",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeHQtU2kwYnNLcFQ3eHdSNzZoOU5nMk1RckRlSjRJbjhidndRcTJBazF1YmJ3U3I4enkyWVphSmx5WGl2ZVFTc0RwdFA2VFpWT1dIYlpQZXAyMVk0c3laNExfcm40bExwcGZRbU5qbzZNTF9GaDFybFFKenl4aEF1S1BoMnZRZjhtdUJqNlcwanQ0TjFRd19iQnRrV1EyOWY0QnZtYm5mb00tQQ?oc=5",
+          "source": "Impacto Castex",
+          "date": "2027-01-01T06:00:01.000Z"
+        },
+        {
+          "title": "Dólar hoy: a cuánto cotiza este viernes 01 de enero de 2027",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTmQtWkNGZVp3SGNMUVpyUGhDV09BNjRRUW9tVWhnSjZaREJBNldMWlctN0RISEc1Njcxa0N4WmNjNmktQ0I5MXk0NjVwZm9ocXBtbTZpYTBxOG5YM1FVMXVuYTBHSDNvdnVpZEVsRUVwR1JtVUU4Y3lPSTE5VXVOUDMtdW80TlZmSTdyX2tqVl8wNURRSHlBOWZwTQ?oc=5",
+          "source": "La 100",
+          "date": "2027-01-01T03:20:16.000Z"
+        },
+        {
+          "title": "Bolivia 2026: ajuste a medias, poca estabilidad y nada de crecimiento",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb1dVZkZaSFkwdnNSeHpSSmdCLVJDSzBaVjMwY01oeG1Rd1VwX1gyQVIybXEzV3NqajNPaEV1S1p2SElvVXhKM3pZYXZVRDQwYmdtd2YzaFVfNmxXV3ZFWjNRZk0zbkhrS1B1alJ1eF9nT1FYd2NrT2x5RHhHMERwdUVDU3lZajZiTFRhTldlMkJFS3VGVXJ1R3JjUQ?oc=5",
+          "source": "Publico.bo",
+          "date": "2027-01-01T02:27:31.000Z"
+        },
+        {
+          "title": "Créditos más baratos: el BCRA eligió quién operará el nuevo registro",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPczlrX0hUYW9RbG5BS3QteHFPM1EzM2NDSlBlNlFKdVJpbWZyN3NlRHBlbUV1aHN0UFNRM3NBNG1tY3FHZG04eTgyOHFFUEFSMVlWWEFCeHlyRF9qVFU5NldCR1lCS214bk9XNWpYR1NJWTVVZ1ptYnBaZk1SSDBIRGpzdVNUWUplakFEUVFaZkV6bGlUMVB3ZWViOTVSNmRIRDJrU0VmRlE3b05OS1pfTGVRVlBieTNSdWFZS3ViT2p1YzByQlR3QW5jbw?oc=5",
           "source": "laGacetaOnline",
-          "date": "2026-12-31T03:32:55.000Z"
+          "date": "2026-12-31T20:32:17.000Z"
         },
         {
-          "title": "Dólar hoy: a cuánto cotiza este jueves 31 de diciembre de 2026",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY21xTDluYUh1Q2pvSjUzNEUyWjBvQzB4ZnRMcmtNVnByX014YWY0S2VXM0dBa1VwMkttR0hkbC1RclltNkNWRDc0ZDZwY3hpMjh6UU14ZHNiUkJoektHWVRQeWRfRFZfdkhDUmczRXJ5X3kxc080eHI4MHpjejUtZmJnZWNlYmV6WlVacWpIM2l4ZkczdWotUDNhZWhtR2s?oc=5",
-          "source": "La 100",
-          "date": "2026-12-31T03:20:16.000Z"
+          "title": "Dólar hoy, dólar blue hoy: a cuánto cerró este jueves 31 de diciembre",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa0NLTFB3VURma1p2WFdCbkpuLUFkazJWR3g0eHJDSzBaUkdiTVdJOXduTVlEUTZCbkdwcmNzbDVVNVhmTldPeHRac2lHbjlnczhGZzdKQ0J6aVRhTXgtUTFEQ0I1blUwRlFxMDAwOE9OVjItYXhXeU5WMGtiM05PRUxBaHlnWGNRTFdCYl9VckJPcTlxb05RZUhkYnlEeUhUZmxqbGpxZ3ZmdU11cVd3cFNqSzlzaF81aDJrbUZyaFhNTnh10gHKAUFVX3lxTE00M3VWSzZ4NFljVm9DNm0weHRtV1BoT19ockhxTWYzTmh2ZU1MMlItandpazFUNDVUT0dmNTZYUHZjRTVwRnJreGlkWkFWTWJqOE9HOU5pTWp5Y1JtQUhNSERoanJwZEVWbDQwWGxFemVmdEFwQkNrbktkTk1MdFRyOEk4UmlFcGlNSGQ3VWV3T3JKbXQ2WVhxaV9OU3ZaQXlaZnkwUTZQX0VfLURKX2NTZnJoR28zM2FnWmRtMnhub3RPb2puZ0syM2c?oc=5",
+          "source": "Cadena 3 Argentina",
+          "date": "2026-12-31T19:07:31.000Z"
         },
         {
-          "title": "El riesgo país terminó 2026 por encima de los 800 puntos y el Merval cayó 24%: cómo cerró el dólar oficial",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOTV1VEw0VkJTazZsb0ZNOEFNUmt2aGJQbDdLT0VjaVZFVXJJZkZ6bE53TUk0RnN1WnQtSkFlRGdaaTlSaVBnd1hPQklFc1BEWUxRS1VHNXotSHB2aG5GVzBLazRocGFBRFN0YmpyRF85RmRSbzVOb0FpVGhWcW9oZmJ5djRpdG9aSGt3Z1l5MnFqR0xrMEpsSndNN1piV20tNl9tdDcxUU9IVXA2VGVUOUVJeDBzR0VJbU95X1FHdmtWNzc4aEVCZXhhcl9rd0pFT2lsVzgyb1BtaWpWUjUtRQ?oc=5",
-          "source": "Canal26",
-          "date": "2026-12-31T00:30:08.000Z"
+          "title": "Dólar barato e importaciones: el riesgo económico hacia el 2027",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQX0FFbjBVU25mYW01TVVfY0lpcWFvUWtoYU9TQTBjTmZrMHNOYncyNEF0VmpMM0ZmWkZjZ3poRFRlWlVYblhZT3FZY29XVEdETDBNQkV3Q0ZlUm5Hd0s2OTZpVXk4bW1kb3ZlM1JqbE9lS01nYUFsN1RlbXJfaUNDc3U2Y3cwR0p6RXZneTBpQVNlLUZneTdn?oc=5",
+          "source": "Radio Buenos Aires AM 1350",
+          "date": "2026-12-31T18:55:24.000Z"
         },
         {
-          "title": "Dólar oficial hoy y dólar blue: a cuánto cerró este miércoles 30 de diciembre",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQODNuSmluVDZyZWpuSlNOdHpMRGMxaXVQYlh0aUlZYTZUSGhtV29KLVhPbzU4ODhnQWlGblJ0U20ya01qd1FySHBWdWdYSk9wcGg2VWhkZF9VOEJNY2c2S3NfNTZESTlpNmpGQTU5dzh6MHVYdFgxRmlmYU5JdW5DTGJfMDlIU0xPMndQbE0xeW5JNkJwTnFtQWFHNmp6eEY1Q1M1dGJsVjg4T0JGVDVadTU3NWdCZw?oc=5",
-          "source": "MinutoYA",
-          "date": "2026-12-30T23:46:46.000Z"
+          "title": "El dólar oficial subió 11% en 2026 y quedó muy por debajo de la inflación",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS1pzdkhUa1loaHpkUnJkY3lGUGFkcXBpZmhad3I2MEtHc2hTUkJ3MERXV3FyYmwwdk05WlpITnlvek9QX2JCVkoyRUgzS09UbExCeHJ0eGtPX3JSZUV6MEs4ODdrUmhYMkZVWk84aXZJX0pablh6YjFnUlc3UW5KQVFxTEdYU19rWDFhTnFEWDZSM2d1VHNQOUZZc21VQ2RVTkx5NS1Hbm5rQdIBqgFBVV95cUxPS1pzdkhUa1loaHpkUnJkY3lGUGFkcXBpZmhad3I2MEtHc2hTUkJ3MERXV3FyYmwwdk05WlpITnlvek9QX2JCVkoyRUgzS09UbExCeHJ0eGtPX3JSZUV6MEs4ODdrUmhYMkZVWk84aXZJX0pablh6YjFnUlc3UW5KQVFxTEdYU19rWDFhTnFEWDZSM2d1VHNQOUZZc21VQ2RVTkx5NS1Hbm5rQQ?oc=5",
+          "source": "Mendoza Post",
+          "date": "2026-12-31T16:33:09.000Z"
         },
         {
-          "title": "Dólar hoy: a cuánto cotizaron el oficial, el blue, el mayorista, el MEP, el CCL y el Cripto este miércoles 30 de diciembre",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMHV0bTJ1MzVvZjV6eXlwdXk4ZVNJWlFHQ0FCemlLMjR5aC0wNVZncDF3NDJfUGJGQ19hY3lsSWNFRDV0bkFGbWlzT2pUQUF0M2xJanBZLTl6VGw3SzRwbk1ab0RiWVZOV1V2ZnNmaUNsMW9MamZUd2xKOXhDdFVuZk9GWHFWbUFBcGwyUXk1azl5bVR2ZDgzUDYtZks5VjFVVS1hYzcxd0JfWDZacXJ6MzZYeUtvVF9uTHkzQll3VDRucG5maXNKV1Y3WnY3S2Vpb0xaTkxR0gHqAUFVX3lxTE9mZEtrdTVqYU9pNHNlRjV2SXAwMC1ySjBuOTJtbXpWWGdYQ29IZjM1QmVjekdxampIeUV6R2VKT2tkMDV3MzJGaTU3LUtlanR1bUhCeS15bG9vR1RIZVd4cXVpeGlPNS1LeC1oTzhYaVBobVhDQ0JJZnNYRllIRXctdkZCclJ3V1g0Z1ZYeGx2bV85TkVYRlVkRmtRMmlSYU1LZElFNnhiYTBjSnpPWU56NGtPMUlRVzlrNWZONXV5cmxlQzh6ZGFFbHNDWTFJLW1RQjM5TXNtcEZTRzRqb09YX1c5cmlXTWVYZw?oc=5",
-          "source": "TN",
-          "date": "2026-12-30T22:31:43.000Z"
+          "title": "Dólar oficial subió 218,9 % en 2026 y cierra el año en 950 bolívares",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdzNJV0lQRFN4SnlvMXBrQmxPUEZNVzE1MW9yMmtORmVKLVVabWFrNW5jMnhTRTRIZnVuLXlFdUZONVk2d2Z2aEF1a2ZfbHNjOHFwY1R2YXdUQ2NVMTU2aVc1QTdVOF95U0pCSG1TcXI3V2FCRXZOU295WHN1akdVMzhHcFNnaWlpTW5WWDNYWUxhNjdwTkpINnNSY0Y?oc=5",
+          "source": "El Pitazo",
+          "date": "2026-12-31T15:40:03.000Z"
         },
         {
-          "title": "Dólar oficial: la divisa subió casi un 12% en el año y las reservas del BCRA superaron los US$50.000 millones",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdl8zOG5tNERUcmd5T19YQkFjQ3dRREdqTUdtNUR4d3lVS2kyT29kbUNoUVJQcEhhNF9oN0xKcEUweWFncmtnelR3bHdXWWl1X21MVlExUHJEV1JDX0VMenlBX2JST0ZXNEtFR0JzUmFTMC1NWnVZbDgtN3lMck1PZk5tcmZCR0pXOTNUMGdsSW9Rd0NEeW1fckJpTjZINVc5UVk4QkhETmV6VUpzX1I0dzAwYTh3eGpQWWF2ZG1JNS1xc2k2UXRlTDA0TWNuOFV2Uzd6V01xeVE2NzZF?oc=5",
-          "source": "La 100",
-          "date": "2026-12-30T22:20:36.000Z"
-        },
-        {
-          "title": "Dólar oficial y dólar tarjeta: banco por banco, a cuánto cotizaron este miércoles 30 de diciembre",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNb0I2aXZ0LU9pVnV6cVlMdUxQOHR3NF9RZFM4MlVYYzRjSV93M3BKZUpEdlFsT055d3RuTUItVThsMi16dDhqRGxkTkZFNDZ0ak9OT2lFM29IdzZmYS1ObG4yZ3pSc0dWYnRCb3VvdzRrcDF0SUt5U01yX1NJXzU3alhYSUVBcDNtZDlmVDFWSEZtYTAtcDA2SVlJYVl0RkhiX3JGdndBM3VMLVVJYUwzQVhnQV9PdmlBcThYQzVzRWg3YzN3dkM2RnFET27SAeABQVVfeXFMT0hSalFEVUlBVnhKTjVhMzdzYUdqR1dBSEtOUGE0bWFxbUZWTjVpUS1HQTdyaGhxZzhlR0s0SThveUMwX1B3M2t1d0dPQW5fTUotZFJzcWotcjViX3BUNy12NjlFZU5LTDl4Z1JzOUY4N2FaTG81a29YSjJINlhYVXo5UXRsMGRmQnluRzMwVlk5RDZDTVJRU256NXRkMlJ2V1p0bmJRZk8tN1VTVkN1TVpfT2lobjdVYjlibXNzS2lZeVl4M0JiZkVvYkQ3Q2xpWjJpR2VaZXI5R1hXMVJmbmg?oc=5",
-          "source": "TN",
-          "date": "2026-12-30T22:12:37.000Z"
-        },
-        {
-          "title": "Dólar blue hoy: a cuánto cerró este miércoles 30 de diciembre",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObjF5dUh1ZmJENE1sVTlpelR2LXhEU3A0Z2pnczd4aHppRmZJWVVPUzl5cGF6bEJGNC04bXNJRzM4RG82cnBLRlRTWC1PQjg5bGI1VGpHSDlUS1JxWWRXbHNpemh0NmhabXV4bVM1Tzl1WENYeUpBSnZoaXF6RS1RaWhOVHFEcHkxVl9wRGlQQy1wZUdFN2tkMUNndjVBSlhValB3ZlVoREQ?oc=5",
-          "source": "Aire de Santa Fe",
-          "date": "2026-12-30T22:11:20.000Z"
-        },
-        {
-          "title": "Dólar oficial se ubica en 950,77 bolívares hasta el 4 de enero de 2027",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVUlZS1ltUnBjVl9TdjlCMk5ZSEpZMk95UzRNMkEwcWd2LWVmY1RTRENCS3pYVTNvakstcnZSMmZ1OWQ4X1ExQXFHdHBrWTdiNmxVYURZU25SM1I3Tm9pcmJjSUZQZXg0Q1V2ZGNNMVFyZDFhQS1JZUVqdG5kQkxfdGcyNzNhMUFQdVhGX3JJRGZzcWwtS3IyX1IxcHhkLU5GWEJnWTF0TQ?oc=5",
-          "source": "El Regional del Zulia",
-          "date": "2026-12-30T22:02:08.000Z"
-        },
-        {
-          "title": "El dólar oficial aumentó casi 12% durante el año: ¿qué pasó con el \"blue\" y el mayorista?",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRmdxX1pMRm9IdUU2bDh1MTRPWHk4TDJFNjNTOWlZNXgzTXV2bjMzeWZnX2xla2hnS2dnUnNWYkdvYjFWRDRRdXdCMzg1LWdPdE16Nl9BSDFKYlJMYnhwVjd5TVNSNklaTFBEbk5rOERFcFRyakZVdG9pazkwS2o1YzBDZjU0eHN4SWdxWVBQY2FMcDRESGVycGdCUmo3YmlRZkZFakFOOGFoUjlrWXBPdlkzdzRUMUwtRlNTUVRjRmtScTkya2xhSNIBzgFBVV95cUxOU1Nzc3ljOEs0cktacXRteDJkeXM1a2U4bEVSXzhOR2VsbUdTZnphSVJHWE1SS3FJSjVoX2VWaHZ4Vnc4eThiM1ZXSDZsenVlZVNmV1RleTc4ZnhEd0FRUldKdUc2WlpjMHR6MV9rLWoyeWdmWndXUGVuZF9ocFVwMmdtTUsxR3ZNUDhwYkdrY1E0QWhyUjQ5Q3JuZFIxOHkxSHZqdHBxVEgyUWdONFRCRGl6QzhkYUtvZGV2S0Rnc0ktWG13cHlaZFBMNUI2UQ?oc=5",
-          "source": "La Gaceta",
-          "date": "2026-12-30T21:28:48.000Z"
+          "title": "Es oficial: ANSES confirmó el calendario de pagos completo de enero 2027, ¿cuándo cobran jubilados, pensionados, AUH y SUAF?",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTmJsSGc2RTAwbVo3TXl6bmM4dm0zZ3M0TG5sb0RfWnJhSzhpVWxrdE4wNlYyRlR4YlFLbDM5UzNNaENPdnl2TmFyYmxodHIxR1NkY3YzaUFPQks1VEx0R3RBc3RZWERfdUFBVktzdVlqWFJYWmpvV2pPMHFJbngtd2ZDY1QtQ3lOMnV4RTU0bG9HbkZtaDFnM0pfYUdCdHdicnhrZ2NTNnYzT0NfSjhRU0pkVDUwZ2t0UzZoLVRhRnhsS2t6TXoyX3UzWmNoWWVyMWI5RGN1U2h3ZU5tRkMwLTAtQWVTNFRjeTdPbWtBMWZfcnVj0gGPAkFVX3lxTE0yam42OVVyZGNNYy1pRDFKVzBhbzNLaUUwSTZZbGVZaU9ZX25jenRkRFVnRHlwYVduTGZLeW5hbkNocmlxS3JTTHZLSWFhNXEtNXFvM3J6QVRsMGlpS3VsSDU2VnBNckxiRTFRR3RNNFZEcVZRUGNGS2QxX1ROYUt2dUdYUFViQl9aOVZpaVR0T29icGJScDQwMjhqam91elpmRFctR1d4dXhsdVB5QlZBXzlVUENlN25KMWl5cm5zWmhCMDNjTUlWQ19VUHN5Q0ZqNDZXYTYzNUVGRjhkc2pyWE9tejhZLXFCUkxjQkZmNVlsNjh5WThENmJibHY1WlJUaGNMWmlfaXFvRXkwd1k?oc=5",
+          "source": "El Cronista",
+          "date": "2026-12-31T15:29:02.000Z"
         }
       ]
     }
